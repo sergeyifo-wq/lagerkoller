@@ -1,0 +1,207 @@
+{
+  "id": 5,
+  "title": "Wo das Geld im Betrieb steckt",
+  "short": "Kapital & DuPont-ROI",
+  "intro": "Die Bäckerei schreibt Gewinn. Trotzdem ist die Kasse knapp, weil drei Kaffeehäuser erst in sechs Wochen zahlen und im Lager Mehl für einen ganzen Winter liegt. Vor der Tür steht ein Verkäufer mit einem glänzenden neuen Transporter. „Rechnet sich sofort“, sagt er. Anna holt den Bleistift.",
+  "problem": "Wie verändern Ergebnis und gebundenes Kapital gemeinsam die Rendite?",
+  "goals": [
+    "Vermögensbestände von Aufwendungen und Zahlungsströmen unterscheiden.",
+    "Einen DuPont-Baum von den Ausgangsdaten bis zum ROI berechnen.",
+    "Bei einer Investition den Einfluss beider Rechenäste erklären."
+  ],
+  "pit": "Weniger Vorrat bedeutet noch keinen kleineren Vermögenssaldo. Bleibt das frei gewordene Geld auf dem Bankkonto, wird zunächst nur umgeschichtet.",
+  "teach": "Ein einziger Sitzplatz im Kaffeehaus kann am Tag zehnmal Umsatz bringen. Wie oft er neu besetzt wird und wie viel je Gast übrig bleibt, sind zwei verschiedene Hebel.",
+  "sections": [
+    {
+      "head": "Die Bilanz ist eine Momentaufnahme",
+      "body": [
+        "Die Aktivseite zeigt, wie die verfügbaren Mittel verwendet sind. Zum Anlagevermögen zählen längerfristig genutzte Güter wie Ofen, Fahrzeuge und Gebäude. Zum Umlaufvermögen gehören etwa Zutaten, fertige Ware, offene Forderungen und Bankguthaben. Die Passivseite zeigt, wie diese Mittel durch Eigen- und Fremdkapital finanziert sind.",
+        "Im Modell gilt Anlagevermögen plus Umlaufvermögen gleich Gesamtvermögen. Es entspricht dem Gesamtkapital. Eine Bilanzgröße bezieht sich auf einen Stichtag, ein Gewinn auf einen Zeitraum. Für den Vergleich werden in der Praxis häufig durchschnittliche Bestände verwendet. In den Übungen ist der vorgegebene Vermögenswert maßgeblich.",
+        "Kauft die Firma bar einen Ofen, sinkt der Bankbestand und der Maschinenbestand steigt. Der Kaufpreis wird bei mehrjähriger Nutzung üblicherweise über Abschreibungen auf die Nutzungsjahre verteilt. Beschäftigte werden für ihre Arbeit bezahlt. Die Löhne sind Aufwand der Periode. Die Menschen selbst sind kein Vermögensposten. Trenne also den Einsatz eines Produktionsfaktors von seiner Erfassung in der Rechnung."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Wo die 180 Geldeinheiten stehen",
+        "rows": [
+          [
+            "Anlagevermögen",
+            "150 für dauerhaft eingesetzte Mittel"
+          ],
+          [
+            "Umlaufvermögen",
+            "20 Vorräte + 10 Forderungen + 0 sonstiges = 30"
+          ],
+          [
+            "Vermögensseite",
+            "150 + 30 = 180 gebundene Mittel"
+          ],
+          [
+            "Finanzierungsseite",
+            "Beispielsweise 80 Eigenkapital + 100 Fremdkapital = 180"
+          ]
+        ],
+        "note": "Die zwei Seiten erklären dieselben 180. Wer sie addiert, verdoppelt das Kapital irrtümlich."
+      },
+      "recall": [
+        "Erhöht der Zahlungseingang auf eine Forderung den Gewinn erneut?",
+        "Nein. Der Erlös wurde schon erfasst. Nun wird die Forderung durch Bankguthaben ersetzt."
+      ]
+    },
+    {
+      "head": "Wie der Gewinn entsteht",
+      "body": [
+        "Die Gewinn- und Verlustrechnung, kurz GuV, sammelt Erträge und Aufwendungen einer Periode. Ziehst du im vereinfachten Kursfall die Kosten der verkauften Produkte vom Umsatz ab, erhältst du die Bruttomarge als Geldbetrag. Ziehe dann die noch nicht enthaltenen sonstigen variablen und fixen Kosten sowie die angegebenen Steuern ab.",
+        "Variable Kosten verändern sich im betrachteten Bereich mit der Beschäftigung, etwa Zutaten je Kipferl. Fixkosten wie die monatliche Hallenmiete bleiben für eine bestimmte Kapazität zunächst konstant. Bei höherer Menge sinkt ihr Betrag je Stück. Wird eine zweite Halle nötig, kann ein Kostensprung auftreten.",
+        "Achte auf die gewählte Gewinnstufe. Ein betrieblicher Erfolg vor Zinsen und Steuern kann erheblich vom Jahresüberschuss abweichen. Das Bäckereibeispiel berechnet die betriebliche Wirtschaftlichkeit ohne Zinsen und Steuern, den ROI dagegen mit dem Jahresüberschuss. Im Handelsblatt ist Wareneinsatz bereits in der Kostenposition enthalten. Dieselbe Rechnung darf ihn nur einmal abziehen."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Beispiel in Tausend Euro",
+        "rows": [
+          [
+            "Umsatz",
+            "1.200 Erlöse der betrachteten Periode"
+          ],
+          [
+            "Bruttomarge",
+            "1.200 − 500 für verkaufte Produkte = 700"
+          ],
+          [
+            "Vor Steuern",
+            "700 − 350 weitere variable − 250 fixe Kosten = 100"
+          ],
+          [
+            "Gewinn nach Steuern",
+            "100 − 15 = 85"
+          ]
+        ],
+        "note": "Die Bruttomarge beträgt hier 700 Tsd. €. Als Anteil am Umsatz wären es 700 ÷ 1.200 = 58,33 %."
+      },
+      "recall": [
+        "Woran erkennst du eine Doppelzählung?",
+        "Prüfe, welche Kosten in der Bruttomarge oder den variablen Kosten bereits enthalten sind."
+      ]
+    },
+    {
+      "head": "Zwei Äste, eine Kontrollrechnung",
+      "body": [
+        "Return on Investment setzt den in der Aufgabe gewählten Gewinn ins Verhältnis zum eingesetzten Kapital. Im DuPont-System erweiterst du den Bruch um den Umsatz. So wird sichtbar, ob das Kapital häufig umgesetzt wird oder ob an jedem Euro Umsatz besonders viel Gewinn hängen bleibt.",
+        "Die Umsatzrentabilität ist Gewinn geteilt durch Umsatz. Der Kapitalumschlag ist Umsatz geteilt durch Gesamtvermögen. Multiplizierst du beide, kürzt sich der Umsatz heraus. Rechne den ersten Ast intern als Dezimalzahl und den zweiten als Faktor. Am Ende multiplizierst du den ROI mit 100, um ihn in Prozent zu nennen.",
+        "Mit 85 Gewinn, 1.200 Umsatz und 180 Gesamtvermögen erhältst du 7,0833 % Umsatzrentabilität und einen Umschlag von 6,6667 pro Periode. Der direkte Quotient 85 ÷ 180 kontrolliert den Rechenweg. Der Baum setzt Umsatz und Kapital ungleich null voraus. Bei null Umsatz ist die Marge undefiniert, während die direkte Rendite bei positivem Kapital noch berechenbar sein kann."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Der DuPont-Baum zum Nachrechnen",
+        "rows": [
+          [
+            "Ergebnisast",
+            "85 ÷ 1.200 = 0,070833..."
+          ],
+          [
+            "Kapitalast",
+            "1.200 ÷ 180 = 6,666667..."
+          ],
+          [
+            "Verknüpfung",
+            "0,070833... × 6,666667... = 0,472222..."
+          ],
+          [
+            "Kontrolle",
+            "85 ÷ 180 × 100 = 47,22 %"
+          ]
+        ],
+        "note": "Runde erst die Anzeige. Eine als 7,08 % notierte Marge entspricht in der Multiplikation 0,0708."
+      },
+      "recall": [
+        "Warum ist ein Kapitalumschlag von 6 kein ROI von 600 %?",
+        "Er misst den Umsatz je Kapitaleinheit. Erst die Multiplikation mit der Gewinnmarge ergibt die Rendite."
+      ]
+    },
+    {
+      "head": "Wie Logistik die Rendite bewegt",
+      "body": [
+        "Geringerer Ausschuss senkt bei gleichem Verkauf die Materialkosten und erhöht den Gewinn. Kürzere Lagerzeiten können den Kapitalbedarf senken. Ein besserer Service kann gleichzeitig höhere Erlöse, zusätzliche Kosten und mehr Sicherheitsbestand auslösen. Zeichne jede Veränderung in den passenden Ast ein, bevor du über die Gesamtwirkung urteilst.",
+        "Vergleiche die drei gerechneten Geschäftsmodelle bei gleichem Umsatz. Der Handel verdient im Kursbeispiel 15 auf 180 Kapital, der Frachtführer 20 auf 105 und der Spediteur 40 auf 100. Die Spedition hat zugleich die höchste Marge und den schnellsten Umschlag. Das ist eine Aussage über diese Zahlen, kein allgemeines Branchenranking.",
+        "Ein kleinerer Nenner kann einen sinkenden Gewinn rechnerisch überkompensieren. Wird Lagerkapital abgebaut und zur Kredittilgung verwendet, fällt die Bilanzsumme. Kosten neue Eilfahrten einen Teil des Gewinns, rechne beide Effekte mit. Ergänze das Ergebnis um ein Servicekriterium. Eine durch Fehlmengen erkaufte Rendite kann die Kundenbeziehung gefährden."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "ROI in Prozent bei je 1.000 Umsatz",
+        "rows": [
+          [
+            "Handel",
+            "8.33"
+          ],
+          [
+            "Frachtführer",
+            "19.05"
+          ],
+          [
+            "Spedition",
+            "40"
+          ]
+        ],
+        "note": "Die zugehörigen Umsatzrenditen betragen 1,5 %, 2 % und 4 %. Erst der Umschlag erklärt den Abstand vollständig."
+      },
+      "recall": [
+        "Kann ein Unternehmen mit der kleineren Marge den höheren ROI haben?",
+        "Ja. 3 % Marge bei zehn Umschlägen ergeben 30 % ROI. 5 % bei vier Umschlägen ergeben 20 %."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Die Bäckerei aus der Vorlesung",
+    "lead": "Alle Angaben in Tsd. €. Umsatz 1.300, Material 300, Personal 400, sonstiger betrieblicher Aufwand 100 und Abschreibungen 50. Ein negatives Zinsergebnis von 100 und Steuern von 50 kommen hinzu. Das Gesamtkapital beträgt 2 Mio. €. Gesucht sind die betriebliche Wirtschaftlichkeit und der ROI nach Steuern.",
+    "steps": [
+      [
+        "Gleiche Einheit",
+        "2 Mio. € entsprechen 2.000 Tsd. €. Die vier betrieblichen Aufwendungen ergeben 300 + 400 + 100 + 50 = 850. Zinsergebnis und Steuern bleiben für den ersten Aufgabenteil außen vor."
+      ],
+      [
+        "Betrieb beurteilen",
+        "1.300 ÷ 850 = 1,5294. Ein Euro betrieblicher Aufwand bringt hier rund 1,53 € Ertrag. Der betriebliche Erfolg beträgt 1.300 − 850 = 450 Tsd. €."
+      ],
+      [
+        "Gewinnstufe wechseln",
+        "Vom Betriebserfolg gehen 100 Zinsbelastung ab. Das Ergebnis vor Steuern liegt bei 350. Nach 50 Steuern bleiben 300 Tsd. € Jahresüberschuss. Die Marge beträgt 300 ÷ 1.300 ≈ 23,08 %."
+      ],
+      [
+        "Rendite kontrollieren",
+        "Der Umschlag beträgt 1.300 ÷ 2.000 = 0,65. Die ungerundete Marge mal 0,65 ergibt 0,15. Die Abkürzung bestätigt das Resultat mit 300 ÷ 2.000 = 15 %."
+      ]
+    ],
+    "result": "Die Wirtschaftlichkeit von 1,53 und der ROI von 15 % passen zusammen. Sowohl Bezugsgröße als auch betrachtete Ergebnisstufe unterscheiden sich.",
+    "transfer": "Ohne Gewinnänderung und bei nur 1.800 Tsd. € eingesetztem Kapital steigt der ROI auf 16,67 %. Der Zuwachs beträgt 1,67 Prozentpunkte."
+  },
+  "terms": [
+    [
+      "Anlagevermögen",
+      "Vermögen, das dem Betrieb dauerhaft dienen soll, etwa Fahrzeuge und Maschinen."
+    ],
+    [
+      "Umlaufvermögen",
+      "Vermögen wie Bestände, kurzfristige Forderungen und liquide Mittel."
+    ],
+    [
+      "Kapitalbindung",
+      "Mittel, die zum Beispiel durch Vorräte oder offene Kundenforderungen vorübergehend gebunden sind."
+    ],
+    [
+      "Bruttomarge",
+      "Im Übungsbaum der Geldbetrag aus Umsatz abzüglich der Kosten der verkauften Produkte."
+    ],
+    [
+      "Kapitalumschlag",
+      "Umsatz der betrachteten Periode geteilt durch das eingesetzte Gesamtvermögen."
+    ],
+    [
+      "Return on Investment",
+      "Im Kurs der vorgegebene Gewinn geteilt durch das zugehörige Gesamtkapital."
+    ]
+  ],
+  "summary": [
+    "ROI = Umsatzrentabilität × Kapitalumschlag = Gewinn ÷ Gesamtkapital.",
+    "Euro und Tausend Euro angleichen. Gewinnstufe prüfen und Kosten nur einmal erfassen.",
+    "Mehr Gewinn oder weniger gebundenes Kapital können den ROI erhöhen. Rechne Nebenwirkungen mit."
+  ]
+}

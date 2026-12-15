@@ -1,0 +1,207 @@
+{
+  "id": 14,
+  "title": "Wann bekommt die Torte ihren Namen?",
+  "short": "Push, Pull und Risiko",
+  "intro": "Auf der Torte steht „Alles Gute, Helga!“. Der Abholschein sagt „Helga und Helmut“. In der Vitrine warten zwölf weitere Helgas aus Marzipan. Die Grundtorte wäre leicht zu verkaufen. Die Beschriftung hat den Kreis möglicher Käuferinnen soeben empfindlich eingeschränkt.",
+  "problem": "Welche Schritte dürfen vor dem Auftrag beginnen und wie hält das Netz die versprochene Lieferzeit trotz Unsicherheit ein?",
+  "goals": [
+    "Den Kundenauftragsentkopplungspunkt in einem Ablauf markieren.",
+    "Vier Kombinationen von frühem und spätem Festlegen am Beispiel erklären.",
+    "Bündelung und engere Zusammenarbeit nach Kosten, Nutzen und Risiko beurteilen."
+  ],
+  "pit": "Eine Kundin kauft eine fertige Torte von der Theke. Der Verkauf ist auftragsbezogen. Das Backen auf Verdacht bleibt dennoch ein Push-Prozess.",
+  "teach": "Im Wirtshaus kocht der Koch einen großen Topf Suppe vor. Ob Frittaten oder Grießnockerl hineinkommen, entscheidet er erst mit dem Bestellzettel in der Hand.",
+  "sections": [
+    {
+      "head": "Der Auftrag verändert den Ablauf",
+      "body": [
+        "Push heißt hier, dass eine Prognose oder ein Plan den Prozess auslöst. Die Backstube produziert jeden Freitag zwölf neutrale Tortenböden. Pull heißt, dass ein konkreter Kundenauftrag den nächsten Schritt anstößt. Erst mit der Bestellung füllt die Konditorin einen Boden mit Marillencreme und setzt die passende Verzierung darauf.",
+        "Der Kundenauftragsentkopplungspunkt, kurz CODP für Customer Order Decoupling Point, trennt diese Bereiche. Zeichne den Warenfluss von den Zutaten zum Kunden. Markiere den letzten frei verfügbaren Vorrat vor dem ersten auftragsspezifischen Schritt. Hier sind es die Böden. Welche Person die Ware später erhält, bleibt bei der Herstellung der Böden noch offen.",
+        "Ein früher CODP nahe am Lieferanten erlaubt viele Sonderwünsche. Alle nachfolgenden Arbeiten verbrauchen einen Teil der zugesagten Lieferzeit. Ein später CODP nahe beim Kunden macht die Abgabe schnell, bindet aber Kapital in weitgehend fertigen Varianten. Prüfe bei jeder Verschiebung, ob Bearbeitung, Warteschlangen und Transport ab Auftrag noch ins Zeitfenster passen."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Was löst der Auftrag als Erstes aus?",
+        "rows": [
+          [
+            "Make to Stock",
+            "Eine fertige Torte liegt bereit. Erst die Entnahme folgt dem Auftrag."
+          ],
+          [
+            "Assemble to Order",
+            "Vorbereitete Böden und Füllungen werden jetzt kombiniert."
+          ],
+          [
+            "Make to Order",
+            "Nach der Bestellung startet die Herstellung aus vorhandenen Zutaten."
+          ],
+          [
+            "Engineer to Order",
+            "Die Bestellung löst schon den Entwurf der Sonderform aus."
+          ]
+        ],
+        "note": "Auch ein Einkauf kann auftragsbezogen erfolgen. Bei Purchase to Order wird die Zutat erst nach dem Auftrag bestellt."
+      },
+      "recall": [
+        "Die Torte ist fertig. Nur das Namensschild fehlt. Wo liegt der CODP?",
+        "Direkt vor dem auftragsbezogenen Beschriften, sofern bis dahin jede Torte jeder Kundin zugeordnet werden könnte."
+      ]
+    },
+    {
+      "head": "Zwei Entscheidungen ergeben vier Strategien",
+      "body": [
+        "Wer vor dem Auftrag fertigt oder verteilt, spekuliert auf den Absatz. Das lohnt sich bei gut planbarer Nachfrage, großen Serien und knappen Lieferfristen. Verrechnet sich die Bäckerei, hat sie insgesamt zu viel oder zu wenig Ware. Dieses Mengenrisiko besteht sogar bei einer einzigen Sorte. Stimmen nur die Anteile der Sorten nicht, spricht man vom Sortimentsrisiko.",
+        "Aufschieben heißt Postponement. Trenne zwei Fragen. Wann lege ich die Variante fest? Und wann ordne ich die Ware einem Absatzgebiet zu? Ein neutraler Tortenboden im Bezirkslager lässt die Rezeptur offen, der Stadtteil steht schon fest. Eine fertig gefüllte Torte im Zentrallager hält nur die Wahl des Bezirks offen.",
+        "Die späte Differenzierung ermöglicht individuelle Produkte aus preisgünstigen gemeinsamen Serien. Das ist die Idee der Mass Customization. Allerdings muss die Filiale dann vielleicht Personal und Geräte für die Fertigstellung bereithalten. Stell den vermiedenen Abschriften die zusätzliche Arbeit, mögliche Eilfahrten und den Verlust durch zu lange Wartezeiten gegenüber."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Welche Festlegung wartet auf den Auftrag?",
+        "rows": [
+          [
+            "Full Speculation",
+            "Fertige Varianten liegen schon in den Bezirken."
+          ],
+          [
+            "Logistics Postponement",
+            "Fertige Varianten warten zentral auf die Zuteilung zum Bezirk."
+          ],
+          [
+            "Manufacturing Postponement",
+            "Neutrale Böden warten in den Bezirken auf die Fertigstellung."
+          ],
+          [
+            "Full Postponement",
+            "Neutrale Böden warten zentral. Variante und Ziel bleiben offen."
+          ]
+        ],
+        "note": "Prüfe am Produkt die Variantenbindung und auf der Karte die räumliche Bindung. Damit kannst du jedes Feld herleiten."
+      },
+      "recall": [
+        "80 Marillen- und 20 Nusstorten liegen bereit. Gefragt sind je 50. Was ist schiefgegangen?",
+        "Die Gesamtmenge von 100 stimmt. Das Sortimentsrisiko hat sich verwirklicht. 30 Marillentorten bleiben übrig und 30 Nusstorten fehlen."
+      ]
+    },
+    {
+      "head": "Warum der Umweg günstiger sein kann",
+      "body": [
+        "Füllt eine Großbestellung ein Fahrzeug, kann die direkte Fahrt ohne Zwischenumschlag günstig und rasch sein. Viele Kleinsendungen lassen Plätze leer. Konsolidierung fasst sie zu größeren Einheiten zusammen. Die Kosten pro Kiste sinken, solange die bessere Auslastung den Mehraufwand für Sammeln, Warten, Sortieren und Weiterverteilen überwiegt.",
+        "Bei der zeitlichen Bündelung wartet das Lager bis zum Abfahrtstermin oder bis genug Aufträge vorliegen. Diese Bestandsbündelung kostet Zeit und Platz. Bei festen Abständen zwischen den Abfahrten und gleichmäßig eintreffenden Aufträgen beträgt die mittlere Wartezeit ein halbes Intervall. Räumliche Bündelung findet etwa im Fahrzeug statt. Eine Tour fährt mehrere Lieferanten oder Empfänger an. Bei der Umschlagslagerbündelung treffen mehrere Ströme zusammen und verlassen das Terminal neu sortiert.",
+        "Im Nabe-Speiche-System verbindet ein zentraler Umschlagpunkt, der Hub, viele Außenstellen. Beim Cross-Docking geht Ware von der Anlieferung nach Zuordnung und gegebenenfalls Sortierung direkt in die Auslieferung, ohne reguläre Einlagerung. Verspätet sich ein Zubringer, kann die Ware die Anschlussfahrt verpassen. Entscheidend ist deshalb auch der Fahrplan."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Drei Backstuben beliefern vier Märkte",
+        "rows": [
+          [
+            "Direkt",
+            "Jede Backstube erreicht jeden Markt. 3 × 4 = 12 Verbindungen."
+          ],
+          [
+            "Über eine Nabe",
+            "3 Zubringer und 4 Abgänge ergeben 3 + 4 = 7 Verbindungen."
+          ],
+          [
+            "Differenz",
+            "5 Verbindungen entfallen. Jede Sendung durchläuft jetzt die Nabe."
+          ]
+        ],
+        "note": "Gezählt sind mögliche direkte Teilstrecken in Lieferrichtung. Die Zahl der Fahrten hängt von Kapazität und Takt ab."
+      },
+      "recall": [
+        "Ein Wagen holt morgens Brot an drei Öfen ab. Welche Bündelung erkennst du sicher?",
+        "Räumliche Fahrzeugbündelung. Ob zusätzlich auf eine Mindestmenge gewartet wird, geht aus der Beschreibung nicht hervor."
+      ]
+    },
+    {
+      "head": "Wie eng sollen Partner zusammenarbeiten?",
+      "body": [
+        "Integration stimmt die Arbeit an Schnittstellen aufeinander ab. Das reicht von loser Kopplung mit viel Freiheit bis zu gemeinsam geplanten Prozessen. Die Bäckerei und ihr Zusteller vereinbaren Abfahrtszeiten, passende Kisten und die Pflicht, bei einer drohenden Verspätung anzurufen. Damit regeln sie zeitliche, sachliche und verhaltensbezogene Fragen. Ein Zeitpuffer lockert die Kopplung. Dann verschiebt ein kleiner Verzug beim Backen nicht gleich alle Ausfahrten.",
+        "Ein kostenbasierter Netzeffekt entsteht, wenn die gemeinsame Leistung weniger kostet als die Summe der getrennten Leistungen. Ein nutzenbasierter Netzeffekt entsteht, wenn das verbundene Netz mehr bietet, als beide alleine zusammen bieten könnten. Plötzlich ist über den Partner auch eine Frühzustellung in Krems buchbar. Die Abstimmung selbst kostet ebenfalls Geld.",
+        "Mehr Spezialisierung, ein einziges Lager oder nur ein Zulieferer können Kosten sparen und zugleich Ausfälle verschärfen. Auch lange internationale Wege und zusätzliche Verkehrsträger schaffen Abhängigkeiten. Schätze je Ereignis die Wahrscheinlichkeit und den möglichen Schaden. Neben dem Durchschnitt zählt, wie lange ein Ausfall dauert und wie rasch die Leistung wiederhergestellt werden kann."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Wenn der Zubringer im Stau steht",
+        "rows": [
+          [
+            "Erkennen",
+            "Die Ankunftsprognose überschreitet das Zeitfenster am Hub."
+          ],
+          [
+            "Melden",
+            "Der Fahrer informiert die Disposition vor Abfahrt der Anschlusstour."
+          ],
+          [
+            "Reagieren",
+            "Ein anderer Wagen übernimmt die dringenden Kisten."
+          ],
+          [
+            "Auswerten",
+            "Prüfe Kosten, verpasste Termine und Zeit bis zum Normalbetrieb."
+          ]
+        ],
+        "note": "Resilienz zeigt sich bei der Erholung nach einer Störung. Eine Ersatzroute hilft nur, wenn sie im Ernstfall verfügbar ist."
+      },
+      "recall": [
+        "Ein Ausfall droht mit 5 % pro Jahr und kostet 8.000 €. Wie hoch ist der erwartete Schaden?",
+        "Für ein mögliches Ereignis pro Jahr sind es 0,05 × 8.000 € = 400 € im Jahr. Der einzelne Ausfall kostet weiterhin 8.000 €."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Ein Hub für das Frühstück in Krems",
+    "lead": "Sechs Cafés brauchen ihr Gebäck spätestens 75 Minuten nach Bestellung. Direkte Fahrten kosten insgesamt 210 € pro Morgen und dauern höchstens 50 Minuten. Über einen gemeinsamen Hub kosten die Fahrten 138 €, der Umschlag 36 €. Bei verpasstem Anschluss entstehen 300 € Zusatzkosten für eine Ersatztour.",
+    "steps": [
+      [
+        "Zeitfenster nachrechnen",
+        "Ab Bestellung dauern Zusammenstellen und Zubringer 25 Minuten, der Umschlag 15 und die Zustellung 30. Das ergibt 70 Minuten. Im normalen Ablauf bleiben nur 5 Minuten Puffer."
+      ],
+      [
+        "Grundkosten vergleichen",
+        "Mit dem Hub zahlt die Bäckerei 138 € + 36 € = 174 € pro Morgen. Im störungsfreien Fall spart sie gegenüber den Direktfahrten 210 € − 174 € = 36 €."
+      ],
+      [
+        "Ausfälle einrechnen",
+        "An 8 % der Morgen ist genau eine Ersatztour nötig. Sie hält die Frist ein. Ihr erwarteter Aufwand beträgt 0,08 × 300 € = 24 €. Zusammen sind im Mittel 174 € + 24 € = 198 € fällig."
+      ],
+      [
+        "Kritische Quote bestimmen",
+        "Der Preisvorteil von 36 € ist bei 36 / 300 = 0,12 aufgebraucht. Muss an 12 % der Morgen eine Ersatztour fahren, liegen beide Alternativen im Mittel bei 210 €."
+      ]
+    ],
+    "result": "Bei 8 % spart der Hub im Mittel 12 € pro Morgen, sofern die Ersatztour verfügbar ist und alle übrigen Kosten sowie der Service gleich bleiben.",
+    "transfer": "Was gilt bei 15 % Ausfällen? 174 € + 0,15 × 300 € = 219 €. Die direkten Fahrten sparen nun im Mittel 9 € pro Morgen."
+  },
+  "terms": [
+    [
+      "Kundenauftragsentkopplungspunkt",
+      "Übergang vom prognosegetriebenen zum auftragsgetriebenen Teil der Prozesskette, abgekürzt CODP."
+    ],
+    [
+      "Spekulation",
+      "Festlegung von Mengen, Varianten oder Zielgebieten auf Basis einer Prognose vor dem konkreten Kundenauftrag."
+    ],
+    [
+      "Postponement",
+      "Bewusstes Aufschieben einer Festlegung, bis bessere Informationen oder konkrete Aufträge vorliegen."
+    ],
+    [
+      "Konsolidierung",
+      "Bündelung kleinerer Sendungen zu größeren Transportlosen, etwa durch Sammeln nach Zeit oder Ort."
+    ],
+    [
+      "Dekonsolidierung",
+      "Aufteilen einer gebündelten Sendung auf einzelne Empfänger oder getrennte Weitertransporte."
+    ],
+    [
+      "Resilienz",
+      "Fähigkeit eines Netzes, nach einer Störung rasch wieder das erforderliche Leistungsniveau zu erreichen."
+    ]
+  ],
+  "summary": [
+    "Vor dem CODP steuert die Prognose, danach der Kundenauftrag. Die Restzeit muss zum Lieferfenster passen.",
+    "Fertigstellung und Verteilung sind zwei getrennte Entscheidungen. Beide lassen sich aufschieben.",
+    "Vergleiche bei Bündelung die Transportersparnis mit Zusatzkosten für Umschlag, Warten und Ausfälle."
+  ]
+}

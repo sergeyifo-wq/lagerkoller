@@ -1,0 +1,211 @@
+{
+  "id": 1,
+  "title": "Wirtschaften mit knappen Mitteln",
+  "short": "Wirtschaften & Ziele",
+  "intro": "Im Kaffeehaus am Ring sitzt eine Reisegruppe. Um acht sollen 120 Kipferl am Tisch liegen. In Favoriten ist noch genau ein Ofen frei. Anna aus der Disposition könnte stattdessen die feinen Mohnweckerl fürs Stammgeschäft backen lassen. Der Ofen kann viel. Gleichzeitig an zwei Orten sein kann er leider nicht.",
+  "problem": "Nach welchen Kriterien soll Anna den knappen Ofenplatz vergeben?",
+  "goals": [
+    "Bedürfnis, Bedarf und knappe Mittel an einem Vorgang unterscheiden.",
+    "Sachziele und vier Arten von Formalzielen präzise formulieren.",
+    "Eine Maßnahme aus wirtschaftlicher, ökologischer und sozialer Sicht prüfen."
+  ],
+  "pit": "„Mehr Gewinn“ beschreibt keinen Lieferauftrag. Wer Leistungen und Erfolgskriterien vermischt, kann am Ende auch die falsche Größe optimieren.",
+  "teach": "Ein Sachziel ist der Bestellzettel auf dem Küchentisch. Formalziele sagen dir, mit welchem Aufwand und unter welchen Bedingungen das Essen auf den Tisch kommen soll.",
+  "sections": [
+    {
+      "head": "Vom Hunger zur Bestellung",
+      "body": [
+        "Ein Bedürfnis ist ein empfundener Mangel. Hunger kann man mit einem Apfel, einem Frühstück im Kaffeehaus oder einer selbst gemachten Jause stillen. Auch Werbung kann einen Wunsch wecken. Solange unklar ist, welches Gut jemand in welcher Menge will, lässt sich daraus kein Backplan ableiten.",
+        "Bedarf ist ein konkretisiertes Bedürfnis, das nach der kaufkraftbezogenen Abgrenzung mit Kaufkraft gedeckt ist. Tritt der Wirt damit am Markt auf, wird die Nachfrage sichtbar. Hier bestellt er verbindlich. Für ihn sind 120 Kipferl der Bedarf. Für die Backstube sind Mehl, Zeit und Bleche der daraus abgeleitete Einsatz.",
+        "Wirtschaften heißt, begrenzte Mittel planvoll zur Bedürfnisbefriedigung einzusetzen. Knappheit ist relativ zu den möglichen Verwendungen. Ein leerer Ofen am Nachmittag behebt keinen Engpass am Morgen. Anna erfasst zuerst die Alternativen, prüft die verfügbaren Mittel und wägt die Folgen ab. Was die beste aufgegebene Alternative eingebracht hätte, sind die Opportunitätskosten der Wahl."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Wie aus einem Mangel ein Produktionsplan wird",
+        "rows": [
+          [
+            "Bedürfnis",
+            "Die Gäste möchten frühstücken."
+          ],
+          [
+            "Bedarf",
+            "Der Wirt braucht 120 Stück und kann sie bezahlen."
+          ],
+          [
+            "Auftrag",
+            "Er bestellt die Menge für acht Uhr verbindlich."
+          ],
+          [
+            "Disposition",
+            "Anna reserviert Ofenzeit, Zutaten und ein Fahrzeug."
+          ]
+        ],
+        "note": "Das Gebäck ist für das Kaffeehaus ein Input. Für die Bäckerei ist dieselbe Ware ein Output."
+      },
+      "recall": [
+        "Warum ist eine Reservierung noch keine Lieferung?",
+        "Sie bindet Kapazität durch eine Entscheidung. Die physische Leistung muss erst folgen."
+      ]
+    },
+    {
+      "head": "Was liefern wir und wie gut?",
+      "body": [
+        "Das allgemeine Sachziel eines Unternehmens ist, Kunden durch Güter oder Dienstleistungen zu versorgen. Ein spezielles Sachziel grenzt das Leistungsprogramm ab. Kipferl & Co. stellt Frühstücksgebäck für Wiener Kaffeehäuser her und liefert es vor der Öffnung an. Auch die Dienstleistung der Zustellung kann damit selbst Bestandteil des Produkts sein.",
+        "Formalziele beschreiben, nach welchen Maßstäben das Unternehmen sein Programm verwirklicht. Wirtschaftliche Ziele betreffen etwa Ergebnis und Rentabilität. Technisch-organisatorische Ziele betreffen die Anpassungsfähigkeit. Hinzu kommen soziale und ökologische Maßstäbe. Mehrere können sich unterstützen, voneinander unabhängig sein oder einander behindern.",
+        "Eine prüfbare Antwort benennt Zielgröße, Zielwert, Bezugsgröße und Zeitpunkt. „Schnell liefern“ lässt jede Auslegung offen. „Im Mai mindestens 98 von 100 Aufträgen vollständig im zugesagten Zeitfenster zustellen“ erlaubt eine Kontrolle. Ob eine Vorgabe eine Leistung beschreibt oder ihren Erfolg bewertet, entscheidest du aus dem Zusammenhang."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Ein Auftrag, vier Maßstäbe für den Erfolg",
+        "rows": [
+          [
+            "Wirtschaftlich",
+            "Pro Tour mindestens 60 € Überschuss erwirtschaften."
+          ],
+          [
+            "Technisch-organisatorisch",
+            "Bis 6 Uhr noch 10 % Mengenänderung zulassen."
+          ],
+          [
+            "Sozial",
+            "In diesem Monat keine ungeplanten Zusatzschichten."
+          ],
+          [
+            "Ökologisch",
+            "Im Quartal höchstens 50 g CO₂ je zugestelltem Stück."
+          ]
+        ],
+        "note": "Das sind selbst gewählte Zielwerte. Jede Zahl braucht eine einheitliche Abgrenzung."
+      },
+      "recall": [
+        "Welches Ziel beschreibt das konkrete Leistungsprogramm?",
+        "Das spezielle Sachziel legt fest, welche Produkte oder Dienste für wen erbracht werden."
+      ]
+    },
+    {
+      "head": "Drei Perspektiven auf eine Mehrwegkiste",
+      "body": [
+        "Nachhaltiges Wirtschaften erhält die Möglichkeit künftiger Generationen, ihre Bedürfnisse zu decken. Die wirtschaftliche Perspektive fragt nach dauerhafter Tragfähigkeit, die ökologische nach der Belastung natürlicher Systeme und die soziale nach den Folgen für Menschen. Eine einzelne grüne Kennzahl kann die Entscheidung deshalb kaum tragen.",
+        "Eine robuste Kiste ersetzt viele Kartons. Sie bindet Geld und muss zurückgebracht, sortiert und gereinigt werden. Für den Vergleich zählt die gleiche erbrachte Leistung, etwa 1.000 unbeschädigte Lieferungen. Eine Kiste, die früh verschwindet, hat zu wenig Umläufe. Ein schwerer Behälter verändert zudem die Belastung des Zustellteams.",
+        "Unternehmen gestalten die Abläufe, die Politik setzt Rahmenbedingungen und die Gesellschaft beeinflusst Rückgabe und Nachfrage. Im Kursbeispiel Sonnentor lassen sich langfristige Abnahmezusagen, alternative Verpackungen und Weiterbildung unterschiedlichen Zielen zuordnen. Erkläre jeweils die Wirkung. Eine Zusage kann Erzeugern mehr Planungssicherheit geben und zugleich die Versorgung stabilisieren."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Vergleich je 1.000 intakte Lieferungen",
+        "rows": [
+          [
+            "Ökonomie",
+            "Kauf, Schwund, Spülen und Rücktransport zusammenrechnen."
+          ],
+          [
+            "Ökologie",
+            "Material, Wasser, Energie und zusätzliche Wege erfassen."
+          ],
+          [
+            "Soziales",
+            "Gewicht, Hebevorgänge und verlässliche Dienstpläne prüfen."
+          ],
+          [
+            "Entscheidung",
+            "Rückfahrten nutzen und das maximale Kistengewicht begrenzen."
+          ]
+        ],
+        "note": "Ein Zielkonflikt wird greifbar, wenn du Nutznießer, Belastung und Ausweichmöglichkeit benennst."
+      },
+      "recall": [
+        "Wann wirkt eine Rücknahme ökologisch günstiger?",
+        "Viele Umläufe und ohnehin freie Rückfahrten verbessern die Bilanz. Waschen und Schwund bleiben einzurechnen."
+      ]
+    },
+    {
+      "head": "Warum Einkauf, Backstube und Tour zusammengehören",
+      "body": [
+        "Die allgemeine Betriebswirtschaftslehre untersucht Probleme, die vielen Betrieben gemeinsam sind. Spezielle Betriebswirtschaftslehren vertiefen bestimmte Funktionen oder Branchen. Beschaffung, Produktion und Logistik sind funktionale Sichtweisen. Eine Branchenperspektive würde etwa die Besonderheiten von Bäckereien insgesamt untersuchen.",
+        "Beschaffung stellt geeignete Einsatzgüter bereit. Produktion kombiniert und verändert sie zur gewünschten Leistung. Logistik gestaltet und steuert Güterflüsse samt zugehöriger Information über Zeit und Raum hinweg. Distribution bringt das Ergebnis zum Abnehmer. Ihr logistischer Teil reicht von der Auftragsbearbeitung bis zur Übergabe.",
+        "Ein günstiger ausländischer Anbieter kann längere Vorläufe mit sich bringen. Zölle, Lieferunterbrechungen oder neue Kundenwünsche ändern die Abwägung. Digitale Bestelldaten können den Bedarf früher sichtbar machen, falls Artikelnummern und Zeitbezug zusammenpassen. In der Prüfung führt ein guter Gedankengang von der äußeren Veränderung über ihre Wirkung zu einer Entscheidung mit benennbarem Nachteil."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Wenn plötzlich alle Dinkel wollen",
+        "rows": [
+          [
+            "Absatz",
+            "Die Kaffeehäuser bestellen sechs Varianten statt zwei."
+          ],
+          [
+            "Beschaffung",
+            "Kleinere Abrufe je Sorte erschweren Mengenrabatte."
+          ],
+          [
+            "Produktion",
+            "Mehr Sortenwechsel verringern die nutzbare Ofenzeit."
+          ],
+          [
+            "Logistik",
+            "Getrennte Fächer verhindern Verwechslungen beim Laden."
+          ]
+        ],
+        "note": "Eine Preisersparnis im Einkauf kann durch Rüstzeit, Lagerung und Fehler mehrfach aufgezehrt werden."
+      },
+      "recall": [
+        "Weshalb ist Logistik eine Querschnittsaufgabe?",
+        "Der Weg eines Auftrags verknüpft mehrere Funktionen. Eine Stelle allein kann die Zusage selten einhalten."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Wer bekommt den letzten Ofenplatz?",
+    "lead": "Beide Aufträge brauchen das einzig freie Zeitfenster. Der Wirt zahlt für 120 Kipferl je 1,20 €. Je Stück fallen 0,50 € variable Kosten und einmalig 24 € zusätzliche Fahrtkosten an. Mit Mohnweckerln blieben im Laden nach allen zusätzlichen Kosten 54 €. Die Ofenmiete ist heute in beiden Fällen gleich.",
+    "steps": [
+      [
+        "Leistung prüfen",
+        "Der Wirt verlangt 120 Stück vor acht. Prüfe, ob die Menge in einem Durchgang fertig wird und die Fahrt noch rechtzeitig endet. Erst dann ist der Auftrag überhaupt eine Wahlmöglichkeit."
+      ],
+      [
+        "Geld vergleichbar machen",
+        "Die Kipferl bringen 120 × 1,20 € = 144 € Erlös. Für Zutaten und weitere stückabhängige Kosten gehen 120 × 0,50 € = 60 € ab. Vor der Fahrt bleiben 84 €."
+      ],
+      [
+        "Fahrt einbeziehen",
+        "Die zusätzliche Fahrt kostet 24 €. Vom Auftrag bleiben 84 € − 24 € = 60 €. Die unveränderte Ofenmiete beeinflusst die Wahl heute nicht. Langfristig muss auch sie gedeckt sein."
+      ],
+      [
+        "Alternative bewerten",
+        "Der beste entgangene Beitrag beträgt 54 €. Anna gewinnt gegenüber den Mohnweckerln nur 6 €. Das ist der Spielraum für unerwartete Mehrkosten der Kipferllieferung."
+      ]
+    ],
+    "result": "Bei sicherer Lieferung und gleichen übrigen Folgen gewinnt der Wirt den Ofenplatz. Die knappe Differenz von 6 € macht das Ergebnis empfindlich.",
+    "transfer": "Steigt die Sonderfahrt auf 32 €, bleiben 52 €. Jetzt sind die Mohnweckerl um 2 € attraktiver, solange keine anderen Verpflichtungen bestehen."
+  },
+  "terms": [
+    [
+      "Bedürfnis",
+      "Empfundener Mangel, den verschiedene Güter oder Dienste lindern können."
+    ],
+    [
+      "Bedarf",
+      "Konkretisierter Wunsch nach einer bestimmten Leistung, üblicherweise mit Kaufkraft verbunden."
+    ],
+    [
+      "Sachziel",
+      "Inhalt der Leistung, die ein Unternehmen erbringen will."
+    ],
+    [
+      "Formalziel",
+      "Maßstab, nach dem die Verwirklichung des Sachziels bewertet wird."
+    ],
+    [
+      "Opportunitätskosten",
+      "Entgangener Nutzen der besten nicht gewählten, tatsächlich möglichen Alternative."
+    ],
+    [
+      "Nachhaltigkeit",
+      "Heutige Bedürfnisse so decken, dass auch künftige Generationen ihre Bedürfnisse erfüllen können."
+    ]
+  ],
+  "summary": [
+    "Von einem Bedürfnis führen verschiedene Wege zum konkreten Bedarf.",
+    "Sachziele bestimmen die Leistung. Formalziele liefern die Maßstäbe für ihre Erbringung.",
+    "Vergleiche gleichwertige Leistungen und begründe die Wirkung auf Wirtschaft, Menschen und Umwelt."
+  ]
+}

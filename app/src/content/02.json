@@ -1,0 +1,211 @@
+{
+  "id": 2,
+  "title": "Vom Auftrag zur Entscheidung",
+  "short": "Ebenen & Funktionen",
+  "intro": "Der Einkauf hat die Butter billiger bekommen, die Backstube meldet einen Produktionsrekord und die Fahrer haben ihre Touren verkürzt. Am Telefon fragt der Wirt, wann endlich das Frühstück kommt. Alle Abteilungen freuen sich über ihre Zahlen. Mit Ausnahme der Abteilung, die jetzt ans Telefon gehen muss.",
+  "problem": "Wie bringt Anna die Einzelleistungen zu einem verlässlichen Kundenprozess zusammen?",
+  "goals": [
+    "Funktion, Funktionsbereich und Prozess an demselben Auftrag erklären.",
+    "Güter-, Geld- und Informationsflüsse in beide Richtungen verfolgen.",
+    "Strategische, taktische und operative Entscheidungen sicher begründen."
+  ],
+  "pit": "„Dispositiv“ bedeutet, über den Einsatz von Mitteln zu entscheiden. Auch eine sehr kurzfristige Umplanung ist dispositiv. Der Zeithorizont ist eine andere Frage.",
+  "teach": "Im Theater verteilt der Besetzungsplan die Rollen. Das Regiebuch legt fest, wer wann auftreten muss. Ein perfektes Solo hilft wenig, wenn der Einsatz verpasst wird.",
+  "sections": [
+    {
+      "head": "Arbeitsteilung hat einen Preis",
+      "body": [
+        "Eine Funktion ist eine zusammengehörige Aufgabe, etwa den Mehlbedarf ermitteln. Ein Funktionsbereich bündelt verwandte Aufgaben organisatorisch. Im Einkauf arbeiten die Personen, die Angebote einholen, Lieferanten auswählen und Verträge abschließen. Kleine Betriebe können mehrere Funktionen in einer einzigen Stelle vereinen.",
+        "Arbeitsteilung zerlegt eine Aufgabe und ordnet die Teile verschiedenen Stellen zu. Adam Smith beschrieb den Produktivitätsgewinn durch Spezialisierung. Wiederholung schafft Routine und verringert Wechselzeiten. Frederick Taylor untersuchte und standardisierte Arbeitsmethoden systematisch. Standards erleichtern auch heute Übergaben, solange Ausnahmefälle geregelt sind.",
+        "Zwischen Spezialisten entstehen Schnittstellen. Kommissioniert das Lager in ganzen Paletten, der Fahrer braucht aber pro Stopp einzelne Körbe, muss er beim Laden neu sortieren. Das spart im Lager Arbeit und verzögert die Zustellung. Ein gemeinsames Etikett mit der Stoppreihenfolge stimmt zwei Spezialisten aufeinander ab, ohne ihre fachliche Spezialisierung aufzugeben."
+      ],
+      "visual": {
+        "type": "compare",
+        "title": "Vier Fragen an dieselbe Backstube",
+        "rows": [
+          [
+            "Funktion",
+            "Was ist zu tun? Die Tour zusammenstellen."
+          ],
+          [
+            "Stelle",
+            "Wer trägt die Aufgabe? Die Disponentin im Frühdienst."
+          ],
+          [
+            "Funktionsbereich",
+            "Wo ist sie verankert? Im Versand."
+          ],
+          [
+            "Prozess",
+            "Was passiert bis zur Übergabe quer durch die Bereiche?"
+          ]
+        ],
+        "note": "Ein anderer Zuschnitt der Organisation ändert noch nicht automatisch den Ablauf eines Auftrags."
+      },
+      "recall": [
+        "Welchen Nachteil hat starke Spezialisierung?",
+        "Mehr Übergaben erhöhen den Abstimmungsbedarf. Teilziele können den gesamten Auftrag verzögern."
+      ]
+    },
+    {
+      "head": "Der Weg durch das Organigramm",
+      "body": [
+        "Eine funktionale Struktur bündelt Fachwissen und erleichtert die gemeinsame Nutzung von Maschinen und Personal. In der Prozesssicht folgst du dem Kundenauftrag durch alle beteiligten Stellen. Du suchst den Auslöser, die Leistungen zwischen den Stellen und den Zustand, in dem das Ergebnis für den Empfänger wirklich nutzbar ist.",
+        "Bei einer auftragsbezogenen Beschaffung und Produktion löst die Bestellung erst den Kauf bestimmter Zutaten und anschließend die Herstellung aus. Die Auftragsbestätigung muss deshalb die Beschaffungszeit berücksichtigen. Backt die Firma Standardware auf Vorrat, kann sie schneller liefern und übernimmt dafür das Risiko unverkaufter Ware.",
+        "Sales and Operations Planning, kurz S&OP, gleicht erwarteten Absatz mit Beschaffung, Produktion, Beständen und Kapazitäten ab. Vertrieb und Betrieb prüfen etwa gemeinsam, wie eine Aktionswoche abgedeckt wird. Erst die gemeinsame Mengenplanung macht sichtbar, ob das Versprechen überhaupt in die Öfen passt. Über Unternehmensgrenzen hinweg kommt die Abstimmung mit Mühle und Kunden hinzu."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Eine Spezialbestellung läuft durch vier Bereiche",
+        "rows": [
+          [
+            "Vertrieb",
+            "Menge, Zeitfenster und Rezeptvariante eindeutig erfassen."
+          ],
+          [
+            "Beschaffung",
+            "Verfügbarkeit der speziellen Saatenmischung bestätigen."
+          ],
+          [
+            "Produktion",
+            "Mischen, backen und zur richtigen Zeit bereitstellen."
+          ],
+          [
+            "Distribution",
+            "Körbe in Stoppreihenfolge laden und Übergabe quittieren."
+          ]
+        ],
+        "note": "Eine gemeinsame Auftragsnummer hält Zusage und Warenbewegung über alle Übergaben hinweg zusammen."
+      },
+      "recall": [
+        "Welche zwei Pläne verbindet S&OP?",
+        "Den Absatzplan und die dafür nötige betriebliche Versorgung mit Kapazität, Material und Bestand."
+      ]
+    },
+    {
+      "head": "Ein Geschäft auf drei Ebenen",
+      "body": [
+        "Auf der Güterebene fließen Material, Produkte und sachbezogene Leistungen. Mehl gelangt von der Mühle zur Backstube und als Bestandteil eines Kipferls ins Kaffeehaus. Auch die leere Mehrwegkiste zählt als physische Bewegung. Die Richtung der Güterbewegung kann sich somit umkehren.",
+        "Auf der Finanzebene beobachtest du Ein- und Auszahlungen. Das Kaffeehaus bezahlt die Bäckerei, diese bezahlt den Lieferanten. Kreditaufnahme, Tilgung und Entnahmen gehören ebenfalls hierher. Eine Rechnung enthält eine Zahlungsforderung und Information über den Geschäftsvorfall. Die Bankbewegung folgt unter Umständen erst Wochen später.",
+        "Die dispositive Ebene umfasst Informationen und Entscheidungen, die den Leistungsvollzug steuern. Bestellungen, Liefermeldungen und Bestandsdaten fließen in unterschiedliche Richtungen. Die Leitung plant, entscheidet und kontrolliert die Wirkung. Daraus entsteht ein Regelkreis. Liegt die Istmenge unter dem Plan, muss jemand die Ursache prüfen und einen neuen Einsatz veranlassen."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Dienstag geliefert und Freitag bezahlt",
+        "rows": [
+          [
+            "Dispositiv",
+            "Montag schickt das Café Menge und Liefertermin."
+          ],
+          [
+            "Güterebene",
+            "Dienstag bringt der Fahrer zwei volle Körbe zum Café."
+          ],
+          [
+            "Dispositiv",
+            "Die Empfangsbestätigung meldet einen fehlenden Korb."
+          ],
+          [
+            "Finanzebene",
+            "Freitag überweist das Café den berichtigten Betrag."
+          ]
+        ],
+        "note": "Geld und Ware bewegen sich oft gegensinnig und zeitversetzt. Information begleitet beide Bewegungen."
+      },
+      "recall": [
+        "Ist der digitale Lieferschein selbst ein Güterfluss?",
+        "Er beschreibt eine Lieferung. Der physische Korb gehört zur Güterebene, die Meldung zur dispositiven Ebene."
+      ]
+    },
+    {
+      "head": "Wer plant wie weit voraus?",
+      "body": [
+        "Strategisches Management entscheidet langfristig über die Richtung und die grundlegenden Möglichkeiten des Betriebs. Eine regionale Expansion verändert Märkte, Kapitalbedarf und Risiken. Taktisches Management konkretisiert diese Richtung mit mittelfristigen Programmen und Ressourcen. Operatives Management steuert den einzelnen Auftrag oder Tag.",
+        "Begründe eine Zuordnung mit Reichweite, Bindungsdauer und Umkehrbarkeit. Eine Standortwahl kann bei einem neuen europaweiten Netz strategisch sein. Die Auswahl eines einzelnen Abholraums innerhalb eines beschlossenen Rollouts kann taktisch sein. Das Kursbeispiel Storebox illustriert diesen Unterschied zwischen Expansionsziel, Standortprogramm und täglicher Kundenbetreuung.",
+        "Das Rechnungswesen liefert Daten zu Mengen und Werten. Controlling verbindet Planung, Kennzahlen, Abweichungsanalyse und Maßnahmen. Methoden des Operations Research vergleichen Alternativen unter Nebenbedingungen, etwa Touren mit Zeitfenstern. Die Entscheidung bleibt bei der verantwortlichen Führungskraft. Ein Modell kann vergessene Bedingungen wie eine gesperrte Rampe kaum erraten."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Ein Ziel wird Schritt für Schritt konkret",
+        "rows": [
+          [
+            "Strategisch",
+            "In drei Jahren Frühstückslieferant für zwei Städte werden."
+          ],
+          [
+            "Taktisch",
+            "Für das Winterhalbjahr Fahrzeuge und Personal einplanen."
+          ],
+          [
+            "Operativ",
+            "Heute den Lieferwagen mit dem Platten ersetzen."
+          ],
+          [
+            "Kontrolle",
+            "Die Termintreue mit dem Soll vergleichen und nachsteuern."
+          ]
+        ],
+        "note": "Kontrolle findet auf allen drei Ebenen statt. Sie ist keine vierte Hierarchiestufe."
+      },
+      "recall": [
+        "Woran erkennt man eine strategische Entscheidung?",
+        "Sie bestimmt längerfristig, welche Leistungen und Märkte möglich sind, und bindet wesentliche Ressourcen."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Die verfrühte Erfolgsmeldung",
+    "lead": "Die Backstube verspricht dem Wirt die Lieferung bis 8 Uhr. Im System ist der Auftrag um 7.30 Uhr grün. Tatsächlich hat um 7.30 Uhr erst der Ofen gepiepst. Anna misst 12 Minuten bis zur Übernahme, 17 Minuten Fahrt und 6 Minuten für die Übergabe. Die Stadt ist an diesem Morgen ausnahmsweise staufrei.",
+    "steps": [
+      [
+        "Grenze festlegen",
+        "Für den Wirt zählt die abgeschlossene Übergabe. Der interne Status „fertig gebacken“ misst nur das Ende eines Teilprozesses. Beide Ereignisse müssen getrennt erfasst werden."
+      ],
+      [
+        "Rückwärts rechnen",
+        "Ab Ofenende vergehen 12 + 17 + 6 = 35 Minuten. Die Ware ist um 8.05 Uhr übergeben. Aus der Zusage folgt rückwärts gerechnet ein spätestes Ofenende um 7.25 Uhr, noch ohne Puffer."
+      ],
+      [
+        "Hebel wählen",
+        "Heute stellt der Versand die leeren Körbe schon vorher bereit. Wenn die Übernahme dann nur sechs Minuten dauert, gelingt die Übergabe um 7.59 Uhr. Die Fahrt muss niemand beschleunigen."
+      ],
+      [
+        "Verantwortung klären",
+        "Die Disposition kontrolliert ab morgen die bestätigte Ankunft je Auftrag. Mittelfristig vereinbaren Versand und Produktion feste Übergabefenster. So werden die Einzelziele aufeinander abgestimmt."
+      ]
+    ],
+    "result": "Der Ablauf gewinnt sechs Minuten und erfüllt die Kundenzusage knapp. Eine Minute Reserve reicht bei schwankender Fahrtzeit aber nur selten.",
+    "transfer": "Soll die Fahrt auch fünf Minuten länger dauern dürfen, muss das Ofenende bei sechs Minuten Übernahme spätestens um 7.26 Uhr liegen."
+  },
+  "terms": [
+    [
+      "Funktion",
+      "Sachlich zusammengehörige Aufgabe im Unternehmen."
+    ],
+    [
+      "Funktionsbereich",
+      "Organisatorische Bündelung verwandter Aufgaben, beispielsweise der Einkauf."
+    ],
+    [
+      "Güterebene",
+      "Sicht auf die reale Leistungserstellung und die Bewegung der Güter."
+    ],
+    [
+      "Finanzebene",
+      "Sicht auf Zahlungsströme und die Finanzierung des Betriebs."
+    ],
+    [
+      "Dispositive Ebene",
+      "Information, Planung, Entscheidungen und Kontrolle zur Steuerung des Betriebs."
+    ],
+    [
+      "S&OP",
+      "Abstimmung von Absatz, verfügbaren Mengen und Kapazitäten über Abteilungsgrenzen hinweg."
+    ]
+  ],
+  "summary": [
+    "Organigramme zeigen Zuständigkeiten. Prozesse zeigen den Weg zum nutzbaren Ergebnis.",
+    "Ordne den physischen Vorgang, das Geld und die Information einzeln zu.",
+    "Begründe Managementebenen mit Reichweite und Bindung. Der Name der Abteilung reicht nicht."
+  ]
+}

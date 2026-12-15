@@ -1,0 +1,127 @@
+# 01
+Noch vor dem ersten Kaffee|Hedi hat Hunger. Ob Semmel, Porridge oder Kipferl, ist ihr noch egal. Wie heißt dieses Gefühl in der BWL?|Die Art der Lösung ist noch offen.
+Jetzt wird’s konkret|Hedi hat genug Geld und will genau ein Mohnweckerl. Wie heißt diese Stufe vor dem Kauf?|„Etwas essen“ hat jetzt Menge und Sorte.
+Was liefert ihr eigentlich?|„Wir beliefern jeden Morgen vier Hotels mit frischem Gebäck.“ Welche Zielart beschreibt diese Leistung?|Die Aussage legt das Angebot fest.
+Das Maß aller Semmeln|„Pro Tour soll mindestens ein Gewinn von 40 € bleiben.“ Welche Zielart setzt die Messlatte?|Der Gewinn bewertet, wie gut sich die Tour rechnet.
+Der letzte Platz im Ofen|Die letzte Ofenstunde geht ans Hotel. Alternativ brächte ein Café 75 € oder der Markt 50 € zusätzlichen Beitrag. Was kostet der Verzicht?|75 € zählen. Beide Alternativen zugleich gingen nicht.
+Mehrweg mit Nebenwirkungen|Die Box spart Abfall, erhöht aber die Kosten und belastet beim Heben den Rücken. Welches Leitbild verlangt alle drei Perspektiven?|Ökologie, Ökonomie und Soziales gemeinsam prüfen.
+
+# 02
+Ein Job, viele Hände|Eine Person bestellt Mehl, die andere kontrolliert die Lieferung. Wie nennt man in der BWL eine sachlich abgegrenzte Aufgabe wie das Bestellen?|Bestellen bleibt eine Aufgabe, gleich wer sie erfüllt.
+Ein Türschild für viele Jobs|Bestellen, Lieferanten auswählen und Konditionen verhandeln sind im Einkauf gebündelt. Wie heißt diese organisatorische Einheit allgemein?|Das Türschild steht für die zusammengefassten Aufgaben.
+Wo fährt der Sack hin?|Ein Stapler bringt Mehl von der Rampe zum Vorratssilo. Auf welcher Transformationsebene verfolgst du den Sack?|Der physische Weg des Mehls ist entscheidend.
+Die Mühle will Geld|Die Rechnung ist freigegeben. Jetzt gehen 600 € vom Bankkonto ab. Auf welcher Transformationsebene liegt die Überweisung?|Die Zahlung verändert die verfügbaren Geldmittel.
+Hedi plant um|Ein Anruf meldet 30 zusätzliche Gäste. Hedi prüft freie Öfen und ändert den Backplan. Welche Ebene steuert hier das Geschehen?|Die Entscheidung löst erst später den Güterfluss aus.
+Versprechen mit Ofenprobe|Der Vertrieb erwartet 9.000 Stück pro Monat, die Backstube schafft 8.000. Wie heißt der gemeinsame Planungsprozess zum Abgleich?|Sales and Operations Planning macht die Lücke sichtbar.
+
+# 03
+Tausendmal derselbe Ofen|Er steht seit Jahren in der Backstube und arbeitet in jeder Schicht. Welche Art Produktionsfaktor ist der Ofen?|Er geht in keine einzelne Semmel ein.
+Wohin verschwindet das Mehl?|Eine Lieferung Mehl wird vollständig zu Teig verarbeitet. Zu welcher Gruppe von Produktionsfaktoren gehört das Mehl?|Als Hauptbestandteil ist es hier ein Rohstoff.
+Maschine statt Handgriff|Eine Formmaschine ersetzt zwei Stunden Handarbeit. Menge und Qualität bleiben gleich. Wie heißt der Austausch von Faktoren?|Bei gleichem Ergebnis ändert sich der Faktormix.
+Das Rezept rückwärts|Für 80 Stück braucht die Backstube 4 kg Mehl. Wie heißt die Faktorgröße je Stück und wie hoch ist sie in Gramm?|4.000 g ÷ 80 Stück = 50 g je Stück.
+Die letzte Stunde zählt|Mit vier Arbeitsstunden entstehen 320, mit fünf 380 Stück. Alles andere bleibt gleich. Was bringt die fünfte Stunde als zusätzliche Leistung?|380 − 320 = 60 Stück. Der Durchschnitt wäre 76.
+Drei Stationen, ein Tempo|Pro Stunde schafft die Formerei 180 Stück, der Ofen 160 und der Packtisch 130. Was bestimmt die maximale Rate der Linie?|Der Packtisch begrenzt die Linie auf 130 Stück/h.
+
+# 04
+Teuer, aber pünktlich|Ein Taxi bringt das Frühstück noch vor acht ins Hotel. Welche Zielgröße kannst du bereits beurteilen, obwohl die Rechnung fehlt?|Das konkrete Terminziel wurde erreicht.
+Zwei Wege, ein Frühstück|Zwei Touren liefern dieselbe Ware gleich pünktlich und zuverlässig. Eine kostet 20 €, die andere 35 €. Welches Kriterium spricht für die erste?|Bei gleichem Ergebnis spart die erste Tour 15 €.
+Zwei Leute am Packtisch|Zwei Personen packen in je drei Stunden zusammen 480 Kisten. Welche Mengenkennzahl berechnest du pro Personenstunde?|480 ÷ (2 × 3) = 80 Kisten je Personenstunde.
+Rechnet sich die Tour?|Die bewertete Leistung beträgt 765 €, die Kosten 500 €. Welche Kennzahl erhältst du, wenn du die beiden ins Verhältnis setzt?|765 ÷ 500 = 1,53. Pro Euro Kosten entstehen 1,53 € Leistung.
+Was bleibt je Verkaufseuro?|Bei 3.000 € Umsatz bleiben 240 € Gewinn. Wie heißt dieser Gewinnanteil und wie hoch ist er?|240 ÷ 3.000 × 100 = 8 %. Das sind 8 Cent je Euro Umsatz.
+Und zurück fährt er leer|Der Wagen fährt 12 km mit 3 t, 8 km mit 1 t und 20 km leer. Welche massenbezogene Transportgröße ergibt sich?|3 × 12 + 1 × 8 + 0 × 20 = 44 tkm. Gefahren sind es 40 km.
+
+# 05
+Vier Räder für fünf Jahre|Die Bäckerei kauft einen Lieferwagen für die nächsten fünf Jahre. Zu welcher Vermögensgruppe gehört er?|Er dient dauerhaft der Auslieferung.
+Drei Posten, eine Gruppe|Am Monatsende liegen Mehl im Lager, Geld auf der Bank und eine offene Kundenrechnung im Büro. Was verbindet diese drei Bilanzpositionen?|Vorrat, Bankguthaben und kurzfristige Forderung gehören zusammen.
+Der Kunde hat Zeit|Das Café zahlt künftig erst nach 60 statt nach 10 Tagen. Wodurch fehlt der Bäckerei bei gleichem Umsatz länger verfügbares Geld?|Die Forderung hält den Betrag 50 Tage länger fest.
+Vor Miete und Verwaltung|Im Kursbaum stehen 9.000 € Umsatz und 5.600 € Kosten der verkauften Produkte. Wie heißt der verbleibende Geldbetrag?|9.000 € − 5.600 € = 3.400 €. Weitere Kosten folgen.
+Wie oft dreht sich das Geld?|Ein Betrieb erzielt 900.000 € Jahresumsatz mit 300.000 € eingesetztem Kapital. Welchen Faktor liefert der zweite DuPont-Ast?|900.000 ÷ 300.000 = 3 Umschläge im Jahr.
+Die beiden Äste treffen sich|Der Umsatzrentabilität von 5 % stehen drei Kapitalumschläge im Jahr gegenüber. Welche Gesamtrendite ergibt sich im DuPont-Modell?|ROI = 5 % × 3 = 15 %. Der Umschlag ist ein Faktor.
+
+# 06
+Vom Anruf bis zum Kaffee|Ein Hotel bestellt. Anna erfasst den Auftrag, die Backstube produziert, die Tour liefert aus. Wie heißt die ganze Folge aus Kundensicht?|Ein Auftrag löst die Folge aus. Das Hotel erhält Gebäck.
+Vier Minuten Arbeit, echt jetzt?|Die Kiste kommt um 7.10 Uhr an und geht um 7.55 Uhr hinaus. Sie wird nur vier Minuten bearbeitet. Wie heißt die gesamte Zeit und wie lang ist sie?|45 Minuten. Auch Warten und Wege zählen mit.
+Was verlässt die Backstube?|In 90 Minuten gehen 180 Kisten durch das Versandtor. Wie heißt die Rate fertiger Kisten und wie hoch ist sie je Stunde?|180 ÷ 1,5 = 120 Kisten pro Stunde.
+Die halbe Stunde im System|Im stabilen Betrieb verlassen 40 Kisten je Stunde das Lager. Im Mittel bleiben sie 30 Minuten. Welche Regel liefert den mittleren Bestand?|40 Kisten/h × 0,5 h = 20 Kisten.
+Jeden Freitag ein Handgriff|Das Team rückt erst die Etiketten näher, testet danach ein neues Fach und misst jede Woche die Wirkung. Welche Verbesserungslogik ist das?|Der bestehende Ablauf wird Schritt für Schritt besser.
+Keine Zettelwirtschaft mehr|Drei Abteilungen erfassen dieselbe Bestellung. Ein Team entwirft den Ablauf von Grund auf neu und schafft die drei getrennten Übergaben ab. Welcher Ansatz passt?|Der gesamte Prozess wird neu gedacht.
+
+# 07
+Wer gehört zum Frühstück?|Getreidehof, Mühle, Backstube, Lieferdienst und Hotel sind über Waren, Daten und Geld verbunden. Wie heißt dieser Verbund?|Er umfasst auch die Beziehungen der beteiligten Stufen.
+Die Mühle plant mit|Bäckerei und Mühle tauschen Absatzdaten aus und legen gemeinsam Liefertermine und Mengen fest. Wie nennt man diese übergreifende Steuerung?|Beide Betriebe optimieren den gemeinsamen Ablauf.
+Montag wie Dienstag|Eine Mensa nimmt jeden Tag fast dieselbe Menge ab. Die Partner standardisieren Abläufe und streichen überflüssige Wege. Welche Ausrichtung passt?|Stabile Nachfrage begünstigt geringe Prozesskosten.
+Heute Krapfen, morgen Torten|Ein Schauspieler lobt im Radio die Torten. Die Bestellungen kippen binnen Stunden. Die Partner tauschen Kapazitäten und stellen rasch um. Welche Ausrichtung zeigt sich?|Schneller Wechsel bei Menge und Variante ist entscheidend.
+Die Welle trifft die Mühle|Die Gäste kaufen nur 3 % mehr. Die Filiale bestellt 10 % mehr, die Backstube ruft 25 % mehr Mehl ab. Welcher typische Effekt deutet sich an?|Die Ausschläge werden stromaufwärts größer.
+Freitags bebt das Lager|Täglich werden 20 Säcke gebraucht. Um Bestellkosten zu sparen, erhält die Mühle freitags eine Bestellung über 100 Säcke. Wie heißt dieses Vorgehen?|Fünf gleichmäßige Tagesbedarfe ergeben einen großen Abruf.
+
+# 08
+Auf gut Glück gebacken|Um fünf liegen 200 Semmeln im Regal. Noch hat kein Gast eine davon bestellt. Welche Fertigungslogik steckt dahinter?|Die Prognose startet die Produktion. Reste trägt der Betrieb.
+Erst nach der Unterschrift|Ein Hotel bestellt verbindlich 80 eigens geformte Brote. Erst dann setzt die Bäckerei den Teig an. Wie heißt dieses Produktionsprinzip?|Der konkrete Auftrag löst die Fertigung aus.
+Alle Kisten an die Rampe|Nach dem Backen werden die Bestellungen je Filiale geprüft, etikettiert und für die Tour bereitgestellt. Wie heißt dieser Bereich in der Bäckerei?|Hier wird aus fertiger Ware eine versandbereite Lieferung.
+Mehr als eine einzelne Fahrt|Ein externer Partner betreibt für fünf Jahre ein kundenspezifisches Druckerlager samt Versand und Rücknahme. Welche Dienstleistungsform liegt vor?|Ein langfristiges Bündel ist auf diesen Kunden zugeschnitten.
+Der Drucker lernt Wienerisch|Im Lager legt der Dienstleister ein passendes Kabel und eine deutsche Anleitung bei und macht das Set verkaufsfertig. Wie heißen solche Zusatzleistungen?|Das Set gewinnt durch die Anpassung Kundennutzen.
+Pünktlich laut Vertrag|Ein Vertrag fordert 98 % der Lieferungen vor neun Uhr. Er enthält Messpunkt, Zeitraum und Ausnahmen. Wie heißt diese Vereinbarung?|Die Abkürzung lautet SLA. Qualität wird überprüfbar.
+
+# 09
+Der Auftrag an die Dispo|Wege planen, Wagen steuern, Kisten bewegen und den Empfang kontrollieren. Welcher betriebliche Aufgabenkomplex verbindet das alles?|Die Information begleitet die Ware vom Start bis zum Ziel.
+Hedis fünf Brillen|Hedi bewertet den Kundenwert, das Gesamtsystem, alle Kosten, den Service und die Effizienz. Welche Logistiksicht liefert diese Leitgedanken?|Die Denkweise bestimmt, wie einzelne Aufgaben gestaltet werden.
+Einer muss alle anrufen|Der Einkauf bestellt große Lose, das Lager ist voll und der Vertrieb verspricht Stundenservice. Welche Eigenschaft der Logistik verlangt Abstimmung über alle Bereiche?|Die Aufgabe reicht quer durch mehrere Abteilungen.
+Drei Achsen für eine Kiste|Ein externer Dienstleister übernimmt die Lagerung von Waren. Welches Modell ordnet die Entscheidung nach Aufgabe, Träger und Fluss ein?|Lagerung, Dienstleister und Güterfluss bilden drei Koordinaten.
+Hedi hat die Wahl|Die Disponentin darf Beginn und Ende der Schicht selbst festlegen. Wie heißt so eine von ihr veränderbare Größe?|Innerhalb ihres Spielraums kann sie den Schichtbeginn ändern.
+Die Brücke bleibt gesperrt|Der Fahrer kann eine neue Tour wählen. Die Sperre der Brücke bis Freitag kann er nicht ändern. Was ist die Sperre in seinem Entscheidungsmodell?|Die Sperre ist vorgegeben. Die Route bleibt wählbar.
+
+# 10
+Eine Kiste mit Talent|Eine neue Kiste hält das Gebäck dank ihrer Lüftung länger knusprig. Wie heißt der Nutzen, der aus dieser Eigenschaft selbst entsteht?|Die Konstruktion hilft der Kiste, ihren Zweck zu erfüllen.
+Zwei Stunden Stille|Der Ofen steht acht Stunden bereit und läuft sechs. Welche zeitbezogene Kapazitätskennzahl kannst du berechnen und wie hoch ist sie?|6 h ÷ 8 h = 75 %. Die Backgeschwindigkeit ist noch offen.
+Sechs Stunden Vollgas?|In sechs tatsächlichen Backstunden wären 900 Stück vorgesehen. Es entstehen 810. Welche Kennzahl vergleicht beide Mengen?|810 ÷ 900 = 90 %. Für beide Werte gelten dieselben sechs Stunden.
+Gewinn mit Preisschild|Nach Steuern bleiben operativ 24.000 €. Das eingesetzte Kapital kostet 18.000 €. Welcher Wertbeitrag bleibt nach Abzug der Kapitalkosten?|EVA = 24.000 € − 18.000 € = 6.000 €.
+Ein Talent wartet im Depot|Unser Team kann Touren blitzschnell neu planen. Noch ist daraus kein Vorteil im Markt geworden. Wie heißt diese Ausgangslage?|Die Fähigkeit eröffnet eine Chance auf einen Vorteil.
+Der Vorsprung ist messbar|Bei gleichem Service liegen unsere Zustellkosten seit zwei Jahren je Kiste 12 % unter denen der stärksten Konkurrenz. Was haben wir am Markt erreicht?|Der Kostenvorteil ist im Wettbewerb bereits verwirklicht.
+
+# 11
+Hotels spielen anders|Großlieferungen an Hotels haben eigene Produkte, Einkaufsentscheider und Wettbewerber. Wie nennt man diesen abgrenzbaren Teil des Geschäfts?|Er lässt sich strategisch getrennt vom Laufkundengeschäft planen.
+Plan fürs Liefernetz|Der Betrieb will mit Frische wachsen. Die Logistik leitet daraus kleinere, häufigere Touren ab. Welcher Strategietyp gilt nur für diesen Bereich?|Die Vorgabe für die Logistik folgt der Gesamtstrategie.
+Mit dem Kipferl nach Graz|Das bewährte Wiener Sortiment kommt erstmals in eine bisher unbediente Stadt. Welches Raster und welches Wachstumsfeld passen?|Markterschließung. Bestehende Produkte treffen einen neuen Markt.
+Wer ist die Nummer eins?|Wir halten 18 % des relevanten Markts, der stärkste Konkurrent 24 %. Wie heißt das Verhältnis und welchen Wert hat es?|18 ÷ 24 = 0,75. Der Konkurrent ist größer.
+Das Portfolio gibt einen Tipp|Für ein schwaches Geschäft in einem stagnierenden Markt empfiehlt das Portfolio einen Rückzug. Wie nennt man diese typische Empfehlung?|Erst Abhängigkeiten, Austrittskosten und Alternativen prüfen.
+Ein Versprechen mit Uhrzeit|Nur unser Betrieb garantiert den Hotels ein zehnminütiges Lieferfenster. Das ist ihnen einen Aufpreis wert. Welcher Wettbewerbsvorteil wird angestrebt?|Das genaue Zeitfenster hebt uns für die Hotels ab.
+
+# 12
+Transport als Verkaufsartikel|Für die Bäckerei ist der Transport eine Hilfsaufgabe. Ein anderes Unternehmen verkauft die Tour mit Lagerung an uns. Wie heißt dieser Anbieter?|Der Anbieter verdient an der logistischen Leistung selbst.
+Was kann sofort raus?|Das Depot kann bei Eingang 180 von 200 Aufträgen sofort vollständig erfüllen. Welche Servicequote ist gemeint und wie hoch ist sie?|180 ÷ 200 = 90 %. Gezählt werden komplette Aufträge.
+Versprochen ist versprochen|Das Café erhält 76 von 80 verbindlich zugesagten Lieferungen zum vereinbarten Termin. Welche Quote ergibt sich?|76 ÷ 80 = 95 %. Bezugsgröße sind hier die zugesagten Lieferungen.
+Diesmal bitte zum Hinterhof|Zwei Stunden vor der Fahrt ändert das Hotel Menge und Zustellort. Der Betrieb schafft beides. Welche Servicefähigkeit zeigt er?|Die Lieferung lässt sich kurzfristig anpassen.
+Ein Ersatzteil ist kein Kipferl|Für Backwaren, Ersatzteile und Möbel sollen Zeit, Verfügbarkeit und Zusatzservice getrennt bewertet werden. Welches Raster hilft bei der Zuordnung?|Eine Achse zeigt die Güter, die andere die Servicekomponenten.
+Schneller und keiner merkt’s|Die Zustellung dauert jetzt 23 statt 25 Stunden. Im untersuchten Bereich bleibt die Nachfrage nahezu gleich. Wie heißt dieser flache Bereich der Reaktionskurve?|Mehr Tempo weckt hier kaum zusätzliche Nachfrage.
+
+# 13
+Eine Entscheidung für zehn Jahre|Die Geschäftsführung legt fest, wo künftig Lager stehen, welche Kapazitäten sie haben und wie sie verbunden sind. Wie heißt der langfristige Plan?|Standorte und Kapazitäten bestimmen die Grundstruktur.
+Eine Etage mehr im Netz|Zwischen Zentrallager und Filialen kommt ein Regionallager hinzu. Welche Dimension der Netzstruktur ändert sich durch die zusätzliche Stufe?|Die Kiste passiert eine weitere Stufe auf dem Weg zum Laden.
+Wien bekommt Verstärkung|Auf derselben Lagerstufe gibt es künftig fünf statt drei Bezirksdepots. Welche Dimension der Logistikstruktur ändert sich?|Es arbeiten mehr Standorte nebeneinander.
+Alle greifen in denselben Topf|Zwei Filialen halten eine gemeinsame Reserve. Ein ruhiger Tag hier kann eine Spitze dort ausgleichen. Welcher Effekt wird genutzt?|Der Vorteil sinkt, wenn beide Spitzen immer gleichzeitig auftreten.
+Ein Lager auf dem Bildschirm|Die Ware bleibt in fünf Depots. Alle sehen jeden Bestand und können aus einem anderen Depot liefern. Wie heißt diese Form der Bündelung?|Die gemeinsame Disposition verbindet physisch getrennte Vorräte.
+Wenn die Mühle später kommt|Zusätzlich zum erwarteten Verbrauch bleiben zehn Säcke für unerwartete Verzögerungen verfügbar. Wie heißt dieser Vorrat?|Er puffert Unsicherheit bei der Wiederbeschaffung ab.
+
+# 14
+Bis hierher auf Verdacht|Tortenböden entstehen auf Vorrat. Erst nach Auftrag kommen Name und Dekoration dazu. Wie heißt die Grenze zwischen beiden Abschnitten?|Der CODP liegt vor der individuellen Fertigstellung.
+Der Orakelofen|Noch vor jeder Bestellung entscheidet die Bäckerei über Füllung, Stückzahl und Zielfiliale. Welches Prinzip setzt auf frühe Festlegung?|Die Prognose bestimmt die Variante. Fehlbestände sind möglich.
+Die Torte wartet auf den Namen|Die Backstube lässt den Schriftzug bewusst bis zum bestätigten Auftrag offen. Wie heißt die Strategie, die Variantenentscheidung zu verschieben?|So passen dieselben neutralen Böden zu mehreren Bestellungen.
+Eine Tour für drei Cafés|Drei kleine Sendungen in denselben Bezirk fahren gemeinsam im großen Wagen. Wie heißt das Zusammenführen der Transporte?|Der gemeinsame Weg kann den Wagen besser auslasten.
+Jetzt trennen sich die Wege|Eine Sammelsendung erreicht den Bezirk. Dort werden die Kisten an drei kleinere Zustellfahrzeuge verteilt. Wie heißt dieser Schritt?|Aus der großen Sendung entstehen getrennte Weitertransporte.
+Die Backstube steht unter Wasser|Nach einem Ausfall übernimmt eine Partnerbäckerei. Am nächsten Morgen ist der Service fast wieder normal. Welche Fähigkeit zeigt das Netz?|Die rasche Erholung nach einer Störung zählt.
+
+# 15
+Vom Mühlentor bis zum Kneter|Eine Stelle koordiniert Anlieferung, Wareneingang, Bestandsmeldung und Bereitstellung des Mehls. Welcher Teil der Logistik ist dafür zuständig?|Der Blick reicht vom Lieferanten bis zur Verwendung im Betrieb.
+Die letzten Säcke|Morgen brauchen wir 80 kg. 25 kg sind frei verfügbar, weitere 15 kg kommen rechtzeitig und sicher. Wie heißt die offene Menge und wie groß ist sie?|80 − 25 − 15 = 40 kg. Nur sichere Zugänge zählen.
+Die Marmelade zieht ein|Seit gestern kocht die Bäckerei die bisher fertig gekaufte Füllung selbst. Welches Maß für den Eigenanteil an der Herstellung steigt?|Der Betrieb übernimmt eine zusätzliche Produktionsstufe.
+Die Tour zieht aus|Der Betrieb hat jahrelang selbst zugestellt. Jetzt übernimmt ein externer Dienst dauerhaft die ganze Auslieferung. Wie heißt dieser Wechsel?|Eine bisher interne Tätigkeit geht an einen Dritten.
+Eine Schachtel entscheidet|Eigenfertigung kostet 90 € fix plus 0,40 € pro Stück. Zukauf kostet 0,70 € je Stück ohne Fixkosten. Wo sind die Kosten gleich?|90 ÷ (0,70 − 0,40) = 300 Stück. Beide Angebote kosten 210 €.
+Zwei Mühlen, ein Risiko?|Wir kaufen dasselbe Mehl von zwei Mühlen. Beide liegen an derselben hochwassergefährdeten Straße. Wie heißt die Strategie und wo hakt sie?|Eine Straßensperre kann beide Quellen gleichzeitig treffen.
+
+# 16
+Aus Überschuss wird ein Ofen|Die Bäckerei investiert ihren Überschuss in zusätzliche Öfen. Wie heißt der dadurch ausgelöste Aufbau des Kapitalbestands?|Ein Teil des Überschusses erweitert die Produktionsmittel.
+Die Rate hat zwei Teile|Von der Monatsrate von 600 € entfallen 90 € auf Zinsen. Es gibt keine Gebühren. Welcher Teil senkt die Schuld und um wie viel?|600 € − 90 € = 510 € Rückzahlung des Kapitals.
+Ertrag bleibt an Bord|Die Zinsen werden am Jahresende dem Guthaben zugeschlagen. Der Inhaber entnimmt nichts. Wie heißt das Einbehalten und Wiederanlegen?|Die Gutschrift erhöht die Basis für die nächste Periode.
+Das kleine Plus im zweiten Jahr|1.000 € bringen jährlich 5 %. Nach der Gutschrift erhältst du im zweiten Jahr 52,50 € statt 50 €. Wie heißt der Effekt und wie groß ist das Extra?|5 % auf die ersten 50 € Zinsen ergeben zusätzlich 2,50 €.
+Mehr Euro, gleich viel Brot|In einer Modellwirtschaft steigen alle Preise um 4 %. Die erzeugten Mengen bleiben gleich. Welche preisbereinigte Wachstumsrate folgt?|0 %. Der Wertzuwachs kommt nur von den Preisen.
+Der sparsame Ofen läuft länger|Energie je Stück sinkt um 20 %. Wegen der Ersparnis steigt die Stückzahl um 25 %. Was passiert mit dem Gesamtverbrauch und wie heißt der Effekt?|0,80 × 1,25 = 1. Die Mehrmenge hebt die Ersparnis ganz auf.

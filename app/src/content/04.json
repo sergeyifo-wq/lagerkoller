@@ -1,0 +1,211 @@
+{
+  "id": 4,
+  "title": "Was sich wirklich rechnet",
+  "short": "Effizienz & Kennzahlen",
+  "intro": "Ein Fahrer schafft auf einer Tour 20 Stopps, ein zweiter nur 15. Soll der erste die Prämie bekommen? Beim Nachfragen zeigt sich, dass er an vier Türen niemanden angetroffen hat. Der zweite hat kühlpflichtige Ware über weite Strecken ausgeliefert. Jetzt wird aus dem schnellen Vergleich eine interessante Frage.",
+  "problem": "Welche Kennzahl erlaubt einen fairen Vergleich und welches Urteil wäre voreilig?",
+  "goals": [
+    "Zielerreichung und Ressourceneinsatz getrennt beurteilen.",
+    "Mengengrößen, Wertverhältnisse und Renditen sauber berechnen.",
+    "Leerfahrten und Leistungsgrößen eines Frachtführers richtig behandeln."
+  ],
+  "pit": "Eine Produktivitätssteigerung sagt ohne Preise wenig über Gewinn. Ebenso kann die Umsatzrendite steigen, obwohl je Stunde weniger produziert wird.",
+  "teach": "Mit dem Taxi kommt ein einzelnes Kipferl rechtzeitig ans Ziel. Ob diese Fahrt gut war, hängt auch davon ab, ob das Lastenrad genauso pünktlich gewesen wäre.",
+  "sections": [
+    {
+      "head": "Erst die Wirkung, dann der Einsatz",
+      "body": [
+        "Effektivität fragt, ob eine Handlung ein bestimmtes Ziel erreichen kann oder erreicht hat. Definiere den Kundennutzen. Braucht ein Hotel vor 7 Uhr 50 frische Semmeln, ist eine Lieferung um 9 Uhr für dieses Ziel wirkungslos. Eine schnelle Lieferung an die falsche Adresse scheitert ebenfalls. Über die Kosten sagt das Urteil zunächst nichts.",
+        "Effizienz setzt das Ergebnis ins Verhältnis zum Einsatz und fragt, ob es mit den Mitteln besser ginge. Nach dem Minimalprinzip bleibt das Ergebnis fest und der Einsatz soll sinken. Beim Maximalprinzip bleibt der Einsatz fest und der Output soll steigen. Qualität und Termine müssen im Vergleich gleichwertig sein.",
+        "Ein einzelner Prozess kann gemessen an einem engen Teilziel effizient erscheinen, obwohl das Unternehmen das Kundenziel verfehlt. Der Fahrer mit den meisten Stopps pro Stunde hat eine hohe Stopp-Produktivität. Streicht er schwierige Kunden von der Route, ist die Zahl für die Gesamtleistung wenig wert. Wähle als Zähler daher möglichst die nutzbare, vereinbarungsgemäß erbrachte Leistung."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Ein Auftrag und zwei Fragen",
+        "rows": [
+          [
+            "Ziel erreicht, sparsam",
+            "Vollständig um 6.50 Uhr auf der regulären Tour."
+          ],
+          [
+            "Ziel erreicht, teuer",
+            "Pünktlich per Extra-Taxi trotz freier regulärer Tour."
+          ],
+          [
+            "Teilprozess schnell",
+            "Viele Stopps pro Stunde, Frühstück nach der Öffnung."
+          ],
+          [
+            "Beides verfehlt",
+            "Teure Sonderfahrt, falsche Filiale, neuer Versuch nötig."
+          ]
+        ],
+        "note": "Welche Fahrt effizient ist, erfordert einen Vergleich mit einer realistisch verfügbaren Alternative."
+      },
+      "recall": [
+        "Warum ist „effizienter werden“ als Arbeitsauftrag vage?",
+        "Bezugsleistung, eingesetzte Mittel, Vergleichslage und verbindliche Qualitätsgrenzen fehlen."
+      ]
+    },
+    {
+      "head": "Produktivität hat immer eine Einheit",
+      "body": [
+        "Produktivität ist die mengenmäßige Ausbringung je eingesetzter Faktormenge. Mit 50 Tischen in einer Schicht und vier Personen zu je 7,5 Stunden betragen die Arbeitsstunden insgesamt 30. Die Arbeitsproduktivität ist 50 ÷ 30 = 1,67 Tische pro Personenstunde. Pro Person und Schicht wären es dagegen 12,5 Tische.",
+        "Teilproduktivitäten betrachten jeweils einen Faktor. Bei 20 Sägestunden sind es 2,5 Tische je Sägestunde und bei 100 m² Holz 0,5 Tische je m². Eine Maschine kann Arbeitsstunden einsparen und gleichzeitig mehr Holz verschwenden. Die drei Quotienten lassen sich wegen ihrer verschiedenen Einheiten nicht sinnvoll addieren.",
+        "Für einen Zeitvergleich rechne aus ungerundeten Ergebnissen. Üblicherweise teilst du die Veränderung durch den alten Wert. Im Arbeitsblatt zur Stuhlproduktion teilt die Formel dagegen durch den neuen Wert. Das ergibt bei gleicher absoluter Differenz einen anderen Prozentsatz. Gib in einer offenen Rechnung den Nenner an und folge einer ausdrücklich vorgegebenen Konvention."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Zwei Prozentangaben für denselben Anstieg",
+        "rows": [
+          [
+            "Ausgangswert",
+            "100 Stühle ÷ 15 h = 6,6667 Stück/h"
+          ],
+          [
+            "Neuer Wert",
+            "120 Stühle ÷ 15,5 h = 7,7419 Stück/h"
+          ],
+          [
+            "Basis alter Wert",
+            "(neu ÷ alt − 1) × 100 = +16,13 %"
+          ],
+          [
+            "Basis neuer Wert",
+            "(1 − alt ÷ neu) × 100 = +13,89 %"
+          ]
+        ],
+        "note": "Das Blatt „Produktionsbetrieb“ verwendet den alten Wert als Basis, das Stuhlbeispiel den neuen."
+      },
+      "recall": [
+        "Warum ist 50 ÷ 7,5 hier keine Arbeitsproduktivität je Personenstunde?",
+        "Dieser Nenner enthält nur die Schichtdauer. Bei vier gleichzeitig Arbeitenden fehlen drei Personenanteile."
+      ]
+    },
+    {
+      "head": "Wirtschaftlichkeit oder Rendite?",
+      "body": [
+        "Wirtschaftlichkeit vergleicht bewertete Leistungen und Kosten oder Erträge und Aufwendungen. Beide Begriffspaare gehören jeweils zusammen. Für die Klausur ist entscheidend, welche Positionen in der Aufgabe enthalten sind. Bei einem Verhältnis über 1 übersteigt der Zähler den betrachteten Einsatz. Bei 1 ist er gerade gedeckt.",
+        "Umsatzrentabilität ist der Gewinn je Euro Umsatz. Eine Rendite von 8 % bedeutet 8 Cent Gewinn je Euro Umsatz. Der Zuschlag auf Kosten hat einen anderen Nenner. Bei 120 € Erlös und 100 € Aufwand bleibt eine Differenz von 20 €. Das sind 20 % des Aufwands, aber nur 16,67 % des Umsatzes.",
+        "Die Unterscheidung ist auch bei zwei Perioden nützlich. Steigt der Stückpreis für Mehl, sinkt bei unveränderten Mengen und Erlösen die Wirtschaftlichkeit. Die physische Ergiebigkeit des Mehls bleibt gleich. Steigen gleichzeitig die Verkaufspreise noch stärker, kann sich die Wirtschaftlichkeit sogar verbessern. Trenne deshalb in der Interpretation Mengen-, Preis- und Kosteneffekte."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Drei Blicke auf eine Charge",
+        "rows": [
+          [
+            "Mengenleistung",
+            "60 Stück ÷ 3 Personenstunden = 20 Stück/h"
+          ],
+          [
+            "Wirtschaftlichkeit",
+            "120 € Ertrag ÷ 100 € Aufwand = 1,20"
+          ],
+          [
+            "Gewinn",
+            "120 € − 100 € = 20 €"
+          ],
+          [
+            "Umsatzrentabilität",
+            "20 € ÷ 120 € × 100 = 16,67 %"
+          ]
+        ],
+        "note": "Hier stammen sämtliche Erträge aus Umsatz. Die Bezugsgrößen stimmen nur in diesem vereinfachten Fall überein."
+      },
+      "recall": [
+        "Wie liest du eine Wirtschaftlichkeit von 0,95?",
+        "Ein Euro Einsatz erwirtschaftet 95 Cent Ertrag. Im betrachteten Umfang fehlen fünf Cent zur Deckung."
+      ]
+    },
+    {
+      "head": "Der Kilometer hat zwei Gesichter",
+      "body": [
+        "Ein Frachtführer legt bezahlte Strecken und Leerfahrten zurück. In der Kursrechnung heißt die gesamte Fahrstrecke Betriebsleistung. Ziehst du die Leerkilometer ab, erhältst du die Marktleistung. Nur auf diese entfallen Erlöse je Lastkilometer. Diesel und Zeit kosten auch auf der leeren Rückfahrt Geld.",
+        "Die durchschnittliche Ladung auf den Laststrecken geteilt durch die maximale Nutzlast liefert hier den Auslastungsgrad. Die Verkehrsleistung misst die transportierte Masse mal Entfernung in Tonnenkilometern. Mit wechselnder Ladung summierst du je Teilstrecke Tonnen mal Kilometer. Ein ungewichteter Mittelwert wäre bei verschieden langen Abschnitten irreführend.",
+        "Die Treibstoffproduktivität in km je Liter ist der Kehrwert des Verbrauchs je Kilometer. Bei 20 Litern pro 100 km sind es 100 ÷ 20 = 5 km/l. Die Personalproduktivität im Übungsblatt nutzt ebenfalls alle Kilometer. Hinterfrage die Aussage. Eine Leerfahrt erhöht den Kilometerzähler, obwohl sie in dieser Rechnung keinen Transporterlös erzeugt."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Vom Tacho zur verkauften Leistung",
+        "rows": [
+          [
+            "Betriebsleistung",
+            "4.000 gefahrene Kilometer insgesamt"
+          ],
+          [
+            "Marktleistung",
+            "4.000 − 500 leer = 3.500 Lastkilometer"
+          ],
+          [
+            "Marktleistungsanteil",
+            "3.500 ÷ 4.000 = 87,5 %"
+          ],
+          [
+            "Verkehrsleistung",
+            "3.500 km × durchschnittlich 6 t = 21.000 tkm"
+          ]
+        ],
+        "note": "Bei 10 t Nutzlast sind die Lastfahrten zu 60 % ausgelastet. 60 % und 87,5 % messen verschiedene Dinge."
+      },
+      "recall": [
+        "Auf welche Strecke beziehst du den Dieselverbrauch?",
+        "Auf alle gefahrenen Kilometer, einschließlich der 500 leeren Kilometer."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Stückgut nach Schwechat",
+    "lead": "Die Touren des letzten Monats ergeben 4.000 km mit 500 Leerkilometern. Der Frachtführer erhält 2,20 € je Lastkilometer. Bei 20 l pro 100 km kostet Diesel 1,60 €/l. Hinzu kommen 160 Personalstunden zu 25 € und monatlich 1.500 € Fahrzeugkosten. Weitere Kosten fallen im Modell nicht an.",
+    "steps": [
+      [
+        "Verkaufte Leistung",
+        "Von 4.000 km sind 3.500 km abrechenbar. Der Erlös beträgt 3.500 × 2,20 € = 7.700 €. Je Personalstunde sind 4.000 ÷ 160 = 25 Gesamtkilometer zurückgelegt worden."
+      ],
+      [
+        "Treibstoff",
+        "4.000 km × 20 l ÷ 100 km = 800 l. Das ergibt 800 × 1,60 € = 1.280 € Dieselkosten. Die Leistung je Liter beträgt 5 km. Reine Treibstoffwirtschaftlichkeit hier 7.700 ÷ 1.280 ≈ 6,02."
+      ],
+      [
+        "Gesamte Kosten",
+        "Die Personalkosten betragen 160 × 25 € = 4.000 €. Zusammen entstehen 1.280 € + 4.000 € + 1.500 € = 6.780 €. Die gesamte Wirtschaftlichkeit beträgt 7.700 ÷ 6.780 ≈ 1,136."
+      ],
+      [
+        "Erfolg einordnen",
+        "Es verbleiben 7.700 € − 6.780 € = 920 € Gewinn. Die Umsatzrentabilität beträgt 920 ÷ 7.700 × 100 = 11,95 %. Das sind knapp zwölf Cent je Euro Erlös."
+      ]
+    ],
+    "result": "Wer 4.000 km mit 2,20 € multipliziert, erfindet 1.100 € Erlös. Wer Diesel nur für Lastkilometer ansetzt, übersieht 160 € Kosten.",
+    "transfer": "Lassen sich auf 100 bisher leeren Kilometern zusätzliche Sendungen ohne Mehraufwand befördern, steigen Erlös und Gewinn um je 220 €."
+  },
+  "terms": [
+    [
+      "Effektivität",
+      "Eignung oder tatsächliche Wirkung einer Maßnahme im Hinblick auf ein festgelegtes Ziel."
+    ],
+    [
+      "Effizienz",
+      "Beziehung von Ergebnis und Einsatz im Vergleich zu erreichbaren Alternativen."
+    ],
+    [
+      "Produktivität",
+      "Mengenmäßiger Output je Einheit eines eingesetzten Faktors."
+    ],
+    [
+      "Wirtschaftlichkeit",
+      "Erträge geteilt durch Aufwendungen oder Leistungen geteilt durch Kosten."
+    ],
+    [
+      "Umsatzrentabilität",
+      "Gewinn einer Periode geteilt durch Umsatz derselben Periode, meist in Prozent."
+    ],
+    [
+      "Verkehrsleistung",
+      "Summe der Produkte aus beförderter Masse und zugehöriger Strecke, etwa in Tonnenkilometern."
+    ]
+  ],
+  "summary": [
+    "Zuerst Ziel und Leistungsgrenze nennen, dann den Einsatz vergleichen.",
+    "Stück je Stunde, Euro je Euro und Gewinnanteil am Umsatz beantworten verschiedene Fragen.",
+    "Erlös auf Lastkilometer, Diesel und Personal im Kursfall auf Gesamtkilometer beziehen."
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 12,
+  "title": "Welchen Service kaufen Kunden?",
+  "short": "Lieferservice",
+  "intro": "Ein Hotel ruft an. Dem Ober ist ziemlich egal, ob der Lieferwagen sechs oder acht Gänge hat. Ihn interessiert, ob er nach einer späten Gruppenbuchung noch 40 zusätzliche Semmeln bekommt. Die Spedition bietet ihm daraufhin einen monatlichen Bericht über die gefahrenen Kilometer an. Das Gespräch fällt kurz aus.",
+  "problem": "Wie macht ein Logistikdienstleister aus einem Kundenproblem ein präzises, messbares und wirtschaftlich sinnvolles Angebot?",
+  "goals": [
+    "Die Marktposition eines Logistikdienstleisters mit fünf Wettbewerbskräften prüfen.",
+    "Aus der Güterart sinnvolle Serviceanforderungen ableiten.",
+    "Lieferbereitschaft und Termintreue mit dem richtigen Nenner berechnen."
+  ],
+  "pit": "Eine kurze versprochene Lieferzeit ist nur ein Merkmal des Angebots. Wie oft der Dienstleister dieses Versprechen einhält, ist eine eigene Frage.",
+  "teach": "Bei einer Taxifahrt zum Bahnhof kaufst du vor allem die Chance, den Zug zu erwischen. Die technische Beschreibung des Autos hilft bei der Auswahl nur begrenzt.",
+  "sections": [
+    {
+      "head": "Wenn Logistik selbst das Produkt ist",
+      "body": [
+        "Für eine Bäckerei unterstützt die Zustellung den Gebäckverkauf. Ein Logistikdienstleister, kurz LDL, verkauft die Bewältigung des Warenflusses selbst. Ein Frachtführer befördert Güter, ein Spediteur organisiert die Versendung und ein Lagerhalter bewahrt Güter auf. Ein Unternehmen kann mehrere Rollen verbinden. Entscheidend ist, was der Auftrag umfasst.",
+        "Frage zuerst nach dem Warum. Der Hotelier will einen leeren Brotkorb trotz später Buchungen vermeiden. Zerlege das Problem in Bestellschluss, verfügbare Menge und Zeit bis zur Ankunft. Entwickle eine Lösung aus reservierter Kapazität und einem späten Änderungsfenster. Benenne den Nutzen so, dass der Kunde ihn prüfen kann, etwa an weniger Beschwerden beim Frühstück.",
+        "Prüfe mit Porters fünf Kräften, ob sich das Angebot im Markt behaupten kann. Rivalität zwischen bestehenden Anbietern drückt die Marge. Neue Anbieter erleichtern den Wechsel. Ersatzlösungen erfüllen den Zweck auf andere Weise. Mächtige Lieferanten erhöhen den Kostendruck, mächtige Abnehmer drücken Preise oder fordern Zusatzleistungen. Untersuche jede Kraft aus Sicht des betrachteten Dienstleisters."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Fünf Kräfte rund um die Frühzustellung",
+        "rows": [
+          [
+            "Rivalität und Eintritt",
+            "Zwei Kuriere bieten mit. Ein dritter plant den Markteintritt."
+          ],
+          [
+            "Ersatzlösung",
+            "Das Hotel bäckt tiefgekühlte Teiglinge selbst auf."
+          ],
+          [
+            "Lieferant",
+            "Nur ein Vermieter hat passende Kühlfahrzeuge verfügbar."
+          ],
+          [
+            "Abnehmer",
+            "Eine Hotelkette bündelt die Vergabe für alle Häuser."
+          ]
+        ],
+        "note": "Zwischen zwei Kurieren wechselt der Anbieter. Beim Aufbacken im Hotel ändert sich die Lösung des Kundenproblems."
+      },
+      "recall": [
+        "Wie unterscheidet sich Konkurrenzorientierung von Kundenorientierung?",
+        "Die erste vergleicht eigene Stärken mit den Alternativen am Markt. Die zweite beginnt beim Problem und dem gewünschten Nutzen des Kunden."
+      ]
+    },
+    {
+      "head": "Aus „rasch und gut“ wird eine Zusage",
+      "body": [
+        "Ein brauchbares Serviceversprechen nennt Leistung, Messbeginn, Ende, Bezugsmenge und Zeitraum. Die Lieferzeit misst etwa vom Auftragseingang bis zur Übergabe an den Empfänger. Die Lieferzuverlässigkeit erfasst hier den Anteil innerhalb des vereinbarten Zeitfensters. Eine Lieferung kann schnell und trotzdem zu früh für die Warenannahme sein.",
+        "Lieferbereitschaft misst in unserem Beispiel, welcher Anteil der Aufträge sofort vollständig aus dem vorgesehenen Lager bedient werden kann. Die Liefergenauigkeit betrifft Art und Menge. Der Zustand beschreibt, ob die Ware unversehrt eintrifft. Beide prägen die Lieferungsbeschaffenheit. Eine zerdrückte Torte kann exakt die bestellte Sorte sein.",
+        "Zur Lieferflexibilität gehören Änderungen der Auftrags- und Liefermodalitäten, etwa Mindestmengen, Zeitfenster oder Zustellorte. Informationsbereitschaft zeigt sich an verlässlichen Auskünften, auch bei Retouren. Ein Service Level Agreement hält Zusagen und Messregeln fest. Lege auch fest, wer bei einer Abweichung die Filiale verständigt und wie eine Ersatzlieferung abläuft."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Eine Dienstleistungsvereinbarung für Hotels",
+        "rows": [
+          [
+            "Lieferzeit",
+            "Für reguläre Bestellungen maximal zwölf Stunden ab Eingang."
+          ],
+          [
+            "Termintreue",
+            "Mindestens 97 % aller fälligen Aufträge im Zeitfenster."
+          ],
+          [
+            "Änderungen",
+            "Bis sechs Uhr lassen sich bis zu zehn Stück ergänzen."
+          ],
+          [
+            "Auskunft",
+            "Rückmeldung zum Auftragsstatus innerhalb von 15 Minuten."
+          ]
+        ],
+        "note": "Im Beispiel wird monatlich ausgewertet. Für die Termintreue zählt jeder Auftrag einmal, auch wenn er zehn Kisten enthält."
+      },
+      "recall": [
+        "Darf eine Quote für Aufträge als Quote für Stückzahlen ausgegeben werden?",
+        "Nein. Eine fehlende Großbestellung zählt als ein Auftrag und kann viele Stück betreffen. Für eine Stückquote musst du die Stückzahlen auswerten."
+      ]
+    },
+    {
+      "head": "Welches Gut verträgt eine Lücke im Regal?",
+      "body": [
+        "Bei Konsumgütern ordnet die American Marketing Association (AMA) nach dem Einkaufsaufwand. Zum mühelosen Kauf (Convenience Goods) gehören Regel-, Spontan- und Dringlichkeitskauf. Fehlt die gewohnte Milch, greift der Gast vielleicht zur anderen Marke. Der Handel behält den Umsatz, der erste Hersteller verliert ihn. Fehlt am Tresen das spontan gekaufte Kipferl, entfällt mitunter der ganze Kauf.",
+        "Beim Such- und Vergleichskauf (Shopping Goods) werden etwa Kaffeemaschinen verglichen. Beim Vergleich im selben Geschäft (Intra-Shop) muss die Marke dort präsent sein. Wer mehrere Geschäfte besucht (Inter-Shop), kann sie anderswo finden. Beim Spezialkauf (Specialty Goods) warten Markenfans eher auf das gewünschte Modell. Beim fremdinitiierten Kauf (Unsought Goods) weckt etwa eine Vorführung den Bedarf. Dann muss die Ware verfügbar sein.",
+        "Bei Produktivgütern für den betrieblichen Einsatz zählt die Spezifität. Frage, wer an wen gebunden ist. Bei Standardteilen ist der Lieferant leicht austauschbar. Bei einem besonderen Ersatzteil kann der Abnehmer kurzfristig abhängig sein. Eine Güter-Service-Matrix ordnet den Gütergruppen je Merkmal eine Priorität zu. So kann bei einer Sonderanfertigung ein verlässlicher Termin mehr zählen als Tempo."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Spezifität und Konsequenz für die Lieferung",
+        "rows": [
+          [
+            "Unspezifisch",
+            "Normschraube. Rasch und fehlerfrei liefern, Wechsel ist leicht."
+          ],
+          [
+            "Anbieterspezifisch",
+            "Eigenes Kupplungssystem. Ersatzteile dauerhaft bereitstellen."
+          ],
+          [
+            "Abnehmerspezifisch",
+            "Blech nach Kundenzeichnung. Termin und Änderungen abstimmen."
+          ],
+          [
+            "Beziehungsspezifisch",
+            "Abgestimmte Serie. Im genauen Takt der Produktion anliefern."
+          ]
+        ],
+        "note": "Bei Just in Time zählt der bedarfsgerechte Zeitpunkt. Just in Sequence verlangt zusätzlich die richtige Reihenfolge."
+      },
+      "recall": [
+        "Was verbindet einen Spontankauf mit einem durch Werbung ausgelösten Erstkauf?",
+        "Bei beiden kann die Gelegenheit schnell verstreichen. Eine Fehlmenge in diesem Moment gefährdet den gesamten Verkauf."
+      ]
+    },
+    {
+      "head": "Wann mehr Service seinen Preis wert ist",
+      "body": [
+        "Der Spielraum beginnt beim Serviceminimum. Unterhalb dieser Schwelle würde ein Kunde das Angebot kaum nutzen. Verderbliche Produkte verlangen kurze Wege oder geeignete Kühlung. Technische Eigenschaften und rechtliche Vorgaben begrenzen die Wahl. Das wirtschaftliche Maximum hängt davon ab, welche Kosten sich mit dem erzielbaren Preis noch tragen lassen.",
+        "Eine mögliche Nachfragekurve hat die Form eines S. Wer weit hinter der Konkurrenz liegt, gewinnt durch eine kleine Verbesserung wenig. Im mittleren Bereich kann dieselbe Verbesserung viele Kunden zum Wechsel bewegen. Bei sehr gutem Service tritt Sättigung ein. Innerhalb einer Indifferenzzone nehmen Kunden die Änderung kaum wahr oder reagieren nicht darauf. Wird der zusätzliche Service im Preis weitergegeben, kann die Nachfrage ab einem bestimmten Niveau sogar wieder sinken.",
+        "Gleichzeitig können die Kosten für die letzte Verbesserung stark steigen, etwa durch eine zusätzliche Reservetour. Vergleiche den Mehrerlös nach Abzug der zusätzlichen Produktkosten mit den zusätzlichen Servicekosten. Prüfe, ob ein beobachteter Umsatzanstieg auch an einer Preisaktion, einer neuen Sorte oder Werbung liegen könnte. Eine zeitgleiche Veränderung allein belegt keine Ursache."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Zwei Stufen, zwei Ergebniswirkungen",
+        "rows": [
+          [
+            "Annahme",
+            "Jeder Mehrverkauf bringt vor Zusatzservice 2 € Deckungsbeitrag."
+          ],
+          [
+            "Stufe 1",
+            "60 Mehrverkäufe × 2 € − 80 € zusätzliche Kosten = +40 €"
+          ],
+          [
+            "Stufe 2",
+            "Weitere 10 Verkäufe × 2 € − weitere 50 € Kosten = −30 €"
+          ]
+        ],
+        "note": "Beide Stufen zusammen bringen 10 € mehr als der Ausgangszustand. Stufe 1 allein bringt mit 40 € das beste Ergebnis."
+      },
+      "recall": [
+        "Wie könntest du den Effekt des neuen Frühdienstes besser isolieren?",
+        "Teste ihn in vergleichbaren Filialen, halte Preis und Werbung möglichst konstant und vergleiche die Änderung mit Filialen ohne Frühdienst."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Wie gut war der Hotelservice wirklich?",
+    "lead": "In einem Monat gehen 500 Aufträge ein. Das Lager kann 480 sofort vollständig ausführen. Davon kommen 456 termingerecht an. Bei sechs dieser 456 stimmen Inhalt oder Zustand nicht. Das Hotel verlangt mindestens 92 % aller Aufträge sofort ab Lager, termingerecht und einwandfrei.",
+    "steps": [
+      [
+        "Lieferbereitschaft",
+        "Für die sofortige Ausführung zählen alle eingegangenen Aufträge. Teile 480 durch 500. Das ergibt 96 % Lieferbereitschaft. Die übrigen 20 Aufträge scheitern bereits am ersten Kriterium."
+      ],
+      [
+        "Bedingte Termintreue",
+        "Betrachte nur die 480 sofort ausführbaren Aufträge. Davon liegen 456 im Zeitfenster. Damit gilt 456 / 480 = 95 %. Über die Termintreue der übrigen 20 Aufträge wissen wir nichts."
+      ],
+      [
+        "Schnittmenge zählen",
+        "Sechs der pünktlichen Lageraufträge hatten beschädigte oder falsche Ware. Damit erfüllen 456 − 6 = 450 Aufträge alle drei Kriterien. Die Quote über alle Aufträge beträgt 450 / 500 = 90 %."
+      ],
+      [
+        "Zielabweichung bestimmen",
+        "Das Hotel erwartet 500 × 0,92 = 460 einwandfreie Aufträge nach seiner Definition. Es fehlen zehn Aufträge, also zwei Prozentpunkte. Selbst sechs reparierte Qualitätsfehler reichen allein nicht."
+      ]
+    ],
+    "result": "Trotz guter Einzelwerte fehlt es an gemeinsamen Treffern. Sechs vermiedene Qualitätsfehler und vier weitere pünktliche, korrekte Lageraufträge heben die Quote auf 92 %.",
+    "transfer": "Warum nicht einfach 96 % und 95 % mitteln? Die Quoten beziehen sich auf verschiedene Mengen. Für das Bündel zählen nur die Aufträge, die sämtliche Kriterien erfüllen."
+  },
+  "terms": [
+    [
+      "Logistikdienstleister",
+      "Unternehmen, das für andere Betriebe logistische Aufgaben übernimmt und diese als Marktleistung anbietet."
+    ],
+    [
+      "Lieferbereitschaft",
+      "Hier der Anteil der eingegangenen Aufträge, die ein bestimmtes Lager sofort vollständig erfüllen kann."
+    ],
+    [
+      "Lieferzuverlässigkeit",
+      "Grad der Einhaltung zugesagter Liefertermine oder Lieferzeiten bezogen auf die vereinbarte Auftragsmenge."
+    ],
+    [
+      "Lieferflexibilität",
+      "Fähigkeit, sich auf veränderte Bestellmengen, Lieferzeiten oder Zustellorte einzustellen."
+    ],
+    [
+      "Güter-Service-Matrix",
+      "Gegenüberstellung von Gütergruppen und Servicekomponenten, die unterschiedliche Anforderungen erkennbar macht."
+    ],
+    [
+      "Indifferenzzone",
+      "Bereich, in dem eine Änderung des Serviceangebots kaum eine Nachfrageänderung auslöst."
+    ]
+  ],
+  "summary": [
+    "Beim LDL ist die Logistikleistung das Angebot selbst. Beginne beim Problem des Kunden.",
+    "Bereitschaft, Termintreue und Zustand prüfen unterschiedliche Merkmale. Nenne jedes Mal die Bezugsmenge.",
+    "Die letzte Serviceverbesserung kann mehr kosten, als sie zusätzlich einbringt. Prüfe die Differenz."
+  ]
+}

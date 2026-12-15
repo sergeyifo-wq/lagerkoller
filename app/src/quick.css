@@ -1,0 +1,23 @@
+.wl .lk-quickdeck{margin:34px 0}
+.wl .lk-quickdeck>.between{margin-bottom:20px;align-items:flex-end}
+.wl .lk-quickdeck h2{margin-top:7px;font-size:clamp(25px,3vw,36px)}
+.wl .lk-flip{display:grid;grid-template-columns:37% auto;align-items:center;border:1px solid var(--border);background:var(--surface);border-radius:18px;overflow:hidden}
+.wl .lk-flip .flip-img{position:relative;align-self:stretch}
+.wl .flip-img .meme-image{height:100%;aspect-ratio:auto;min-height:240px}
+.wl .lk-flip>div{padding:clamp(20px,3vw,38px)}
+.wl .lk-flip h3{margin:13px 0;font-size:clamp(21px,2.1vw,28px)}
+.wl .lk-flip .actions{margin-top:19px}
+.wl .lk-flip p a{font-size:14px}
+.wl .lk-flip .btn{min-height:44px;padding:10px 15px}
+.wl .lk-flip .lk-icon{background:var(--tile)}
+.wl .lk-flip .flip-img:focus-visible{outline-offset:-4px}
+.wl .lk-flow-meme{display:block;width:min(100%,460px);margin:0 auto 20px}
+.wl .lk-flow-meme .meme-image{border-radius:15px}
+.wl .lk-flow-meme .jump{margin-top:10px}
+@media(max-width:720px){
+ .wl .lk-flip{grid-template-columns:100%}
+ .wl .flip-img .meme-image{min-height:0;aspect-ratio:1.75}
+ .wl .lk-flip .actions{gap:7px}
+ .wl .lk-flip .btn{font-size:14px;padding:10px}
+ .wl .lk-flip .lk-icon{min-width:36px}
+}

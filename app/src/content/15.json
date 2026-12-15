@@ -1,0 +1,211 @@
+{
+  "id": 15,
+  "title": "Selber falten oder Schachteln kaufen?",
+  "short": "Beschaffung",
+  "intro": "Ein Linzer Anbieter liefert fertige Tortenschachteln. Der Juniorchef hat schon eine Faltmaschine ausgesucht. Sie schafft zwölf Schachteln pro Minute und passt haarscharf neben den Mohnstrudel. Was sie kostet, weiß er. Was der Mohnstrudel auf dieser Fläche verdient, hat ihn noch niemand gefragt.",
+  "problem": "Wie bestimmst du den Beschaffungsbedarf und entscheidest nachvollziehbar zwischen Eigenfertigung und Fremdbezug?",
+  "goals": [
+    "Strategische Beschaffung, operative Abwicklung und Warenfluss unterscheiden.",
+    "Die kritische Menge berechnen und den Vorteil auf beiden Seiten prüfen.",
+    "Ergänzend den Nettobedarf aus Rezept, Vorrat und rechtzeitigen Zugängen ermitteln."
+  ],
+  "pit": "Verteilte Fixkosten können nach einer Fremdvergabe im Betrieb bleiben. Als Ersparnis zählen nur Kosten, die durch die Entscheidung tatsächlich entfallen.",
+  "teach": "Für einen Umzug kannst du einen Transporter mieten oder einen Dienst beauftragen. Beim Selbstfahren zählen neben Miete und Treibstoff auch andere Aufträge, die du dafür aufgibst.",
+  "sections": [
+    {
+      "head": "Beschaffung beginnt vor der Bestellung",
+      "body": [
+        "Beschaffung versorgt den Betrieb mit benötigten Gütern und Leistungen von außen. Dazu gehören Mehl, Maschinen und auch ein Transportauftrag. Ziel ist eine verlässliche Versorgung in passender Menge und Qualität am richtigen Ort zum richtigen Zeitpunkt. Ein niedriger Preis hilft wenig, wenn die Lieferung regelmäßig eine ganze Schicht warten lässt.",
+        "Kläre zunächst, was in welcher Menge und Güte benötigt wird. Der Einkauf im engeren Sinn kümmert sich um Markt und Verträge. Zu seinen strategischen Aufgaben gehören das Erkunden der Bezugsquellen, die Angebotsbewertung, die Lieferantenwahl und die Vereinbarung der Konditionen. Operativ bestimmt die Disposition Bestellmengen und Termine, ruft die Ware ab und verfolgt die Lieferung. Die Beschaffungslogistik organisiert Anlieferung, Wareneingang, Kontrolle, Lagerung und Bereitstellung.",
+        "Prüfe neben dem Einkaufspreis die Kosten für Transport, Kontrolle, Bestände und Reklamationen. Im einfachsten Fall ist der Bezugspreis je Stück der Einkaufspreis nach Rabatt plus anteilige Fracht. Hier wirkt ein Gewinnhebel. Senkt der Einkauf bei gleichbleibender Leistung die Gesamtkosten um 2.000 €, steigt der Gewinn unter sonst gleichen Bedingungen um 2.000 €. Um denselben Zuwachs durch Mehrumsatz mit 5 % zusätzlichem Gewinnanteil zu erzielen, bräuchte der Vertrieb 2.000 € / 0,05 = 40.000 € Mehrumsatz."
+      ],
+      "visual": {
+        "type": "compare",
+        "title": "Wie viele Lieferanten für eine Warengruppe?",
+        "rows": [
+          [
+            "Sole Sourcing",
+            "Nur eine geeignete Quelle ist verfügbar. Abhängigkeit prüfen."
+          ],
+          [
+            "Single Sourcing",
+            "Eine Quelle bewusst wählen. Volumen bündeln und Ausfall absichern."
+          ],
+          [
+            "Dual Sourcing",
+            "Zwei Lieferanten teilen das Volumen, etwa im Verhältnis 70 zu 30."
+          ],
+          [
+            "Multiple Sourcing",
+            "Mehrere Quellen schaffen Auswahl und erfordern mehr Abstimmung."
+          ]
+        ],
+        "note": "Zwei Lieferanten mit demselben Vorlieferanten können gleichzeitig ausfallen. Frage nach der tatsächlichen Unabhängigkeit."
+      },
+      "recall": [
+        "Eine Mühle verhandelt den Jahrespreis. Die Filiale ruft am Montag Mehl ab. Was ist operativ?",
+        "Der Abruf setzt den Vertrag operativ um. Die Festlegung des Lieferanten und die Verhandlung des Jahresvertrags sind strategische Aufgaben."
+      ]
+    },
+    {
+      "head": "Ergänzung zur Bedarfsermittlung",
+      "body": [
+        "Der Primärbedarf betrifft verkaufsfähige Endprodukte und Ersatzteile. Sekundärbedarf entsteht an Rohstoffen, Teilen und Baugruppen, die du dafür brauchst. Hilfs- und Betriebsstoffe wie Reinigungsmittel bilden den Tertiärbedarf. Der Bruttobedarf gibt die benötigte Menge vor dem Abgleich mit den verfügbaren Beständen an.",
+        "Programmorientiert rechnest du aus Produktionsplan und Stückliste, in der Backstube aus dem Rezept. Verbrauchsorientiert nutzt du vergangene Verbräuche, etwa den Mittelwert der letzten Wochen. Bei einem neuen Produkt ohne Erfahrungswerte schätzt du anhand vergleichbarer Artikel. Dokumentiere deine Annahmen, damit du sie später prüfen kannst. Für eine ABC-Analyse reihst du Artikel nach ihrem Jahresverbrauchswert, also Jahresmenge mal Stückpreis. Die kleine A-Gruppe mit großem Wertanteil verdient besondere Aufmerksamkeit.",
+        "Der Nettobedarf ist der noch ungedeckte Teil. Ziehe vom Bruttobedarf nur frei einsetzbare Vorräte und rechtzeitig gesicherte Zugänge ab. Eine für andere Aufträge reservierte Menge fehlt im freien Bestand. Soll die Sicherheitsreserve unberührt bleiben, ziehst du sie ebenfalls vom physischen Vorrat ab. Ein rechnerischer Überschuss ergibt null zusätzlichen Bedarf. Gebindegrößen können die tatsächliche Bestellmenge erhöhen."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Mehl für 500 Brote, ohne Backverluste",
+        "rows": [
+          [
+            "Brutto",
+            "500 Brote × 0,4 kg Mehl je Brot = 200 kg Mehl."
+          ],
+          [
+            "Frei im Lager",
+            "80 kg vorhanden − 10 kg reserviert − 20 kg Reserve = 50 kg."
+          ],
+          [
+            "Netto",
+            "200 kg − 50 kg − 30 kg bestätigter Zugang bis zum Backtag = 120 kg."
+          ],
+          [
+            "Bestellung",
+            "Nur ganze Säcke zu 25 kg verfügbar. Fünf Säcke ergeben 125 kg."
+          ]
+        ],
+        "note": "Die 10 kg sind für andere Aufträge reserviert. Steht der freie Bestand schon fest, darfst du ihn nicht nochmals kürzen."
+      },
+      "recall": [
+        "Der Zugang von 30 kg kommt erst am Tag nach dem Backen. Wie viele Säcke bestellst du?",
+        "Für den Backtag bleiben 200 kg − 50 kg = 150 kg ungedeckt. Das entspricht sechs Säcken zu je 25 kg."
+      ]
+    },
+    {
+      "head": "Make or Buy verändert die Fertigungstiefe",
+      "body": [
+        "Make bedeutet, dass der Betrieb eine Leistung selbst erbringt. Buy bedeutet, dass er sie von außen bezieht. Je mehr Stufen er selbst übernimmt, desto größer ist seine Fertigungstiefe. Auch Mischformen sind möglich. Eine Bäckerei kann den Grundbedarf an Schachteln selbst falten und nur für den Advent zukaufen. Die Abgabe bisher interner Aufgaben an Partner heißt Outsourcing.",
+        "Beginne mit einer Checkliste der zwingenden Anforderungen. Scheitert eine Alternative an einer Mindestbedingung wie Qualität oder Kapazität, scheidet sie aus. Für die verbleibenden Möglichkeiten vergleichst du Kosten, Abhängigkeit, Lieferzeit, Anpassungsfähigkeit und den Schutz von Wissen. Gewichte die Bewertungen nach Bedeutung für das Unternehmen. Die Rezeptentwicklung wiegt für die Marke meist schwerer als das Falten.",
+        "Ein Portfolio ordnet Leistungen nach zwei Kriterien ein. In unserem Beispiel stehen die strategische Bedeutung und die eigene Fähigkeit im Vergleich zu Lieferanten im Mittelpunkt. So erkennst du, wo sich der Aufbau von Können lohnt. Bei einer mehrjährigen Investition beziehe zusätzlich die Zahlungszeitpunkte ein. Dafür kannst du künftige Zahlungen auf heute abzinsen."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Eine mögliche Entscheidungshilfe",
+        "rows": [
+          [
+            "Wichtig, eigene Stärke",
+            "Rezeptentwicklung selbst halten und weiterentwickeln."
+          ],
+          [
+            "Wichtig, eigene Schwäche",
+            "Wissen aufbauen oder einen verlässlichen Partner einbinden."
+          ],
+          [
+            "Weniger wichtig, stark",
+            "Vorhandene Kapazität und Ertrag anderer Nutzungen vergleichen."
+          ],
+          [
+            "Weniger wichtig, schwach",
+            "Angebote für Fremdbezug einholen und Qualität absichern."
+          ]
+        ],
+        "note": "Im Materialportfolio kannst du den Einfluss auf das Ergebnis und das Versorgungsrisiko je Artikel gegenüberstellen."
+      },
+      "recall": [
+        "Warum kann eine ausgelagerte Tätigkeit später schwer zurückzuholen sein?",
+        "Fachwissen, eingespielte Abläufe und eigene Kapazität können verloren gehen. Der Wiederaufbau kostet Zeit und Geld."
+      ]
+    },
+    {
+      "head": "Wo schneiden sich die Kostenlinien?",
+      "body": [
+        "Vergleiche dasselbe Produkt in gleicher Qualität und demselben Zeitraum. Für jede Alternative addierst du fixe Kosten und variable Kosten je Stück mal Menge. Eine Maschine kostet etwa jährlich 3.000 € Grundgebühr und 0,40 € je Schachtel. Der Lieferant verlangt 1 € je Stück frei Haus, ohne Grundgebühr.",
+        "Die kritische Menge liegt dort, wo beide Kosten gleich hoch sind. Die Eigenfertigung spart hier je Schachtel 1 € − 0,40 € = 0,60 €. Damit muss sie ihre zusätzlichen 3.000 € Fixkosten decken. Teile die Fixkostendifferenz durch den Stückkostenvorteil. Bei 5.000 Schachteln jährlich kosten beide genau 5.000 €. Erst darüber spart die Maschine Geld.",
+        "Prüfe, ob die Menge in der verfügbaren Zeit überhaupt herstellbar ist. Eine zweite Maschine kann einen Sprung der Fixkosten auslösen. Bleibt die Miete der Backstube in beiden Fällen gleich, fällt sie im Vergleich heraus. Könnte die freie Fläche zusätzlichen Deckungsbeitrag erwirtschaften, entstehen bei Eigenfertigung Opportunitätskosten in dieser Höhe. Den entgangenen Beitrag darfst du nur einmal verrechnen."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Kostenvergleich mit x Schachteln je Jahr",
+        "rows": [
+          [
+            "Eigenfertigung",
+            "3.000 € + 0,40 € × x. Bei 4.000 Stück sind das 4.600 €."
+          ],
+          [
+            "Fremdbezug",
+            "0 € + 1 € × x. Bei 4.000 Stück sind das 4.000 €."
+          ],
+          [
+            "Schnittpunkt",
+            "3.000 € / (0,60 € je Stück) = 5.000 Stück."
+          ],
+          [
+            "Probe bei 6.000 Stück",
+            "Eigenfertigung kostet 5.400 €. Der Bezug kostet 6.000 €."
+          ]
+        ],
+        "note": "Bei gleichen variablen Stückkosten gewinnt die geringere Fixkostensumme. Sind beide Summen gleich, herrscht Kostengleichheit."
+      },
+      "recall": [
+        "Die Maschine schafft höchstens 4.800 Schachteln jährlich. Ist der Schnittpunkt erreichbar?",
+        "Nein. Bei 4.800 Stück kostet die Maschine 4.920 €, der Bezug 4.800 €. Für alle kleineren Mengen ist der Bezug ebenfalls günstiger."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Wie viel Platz braucht der Mohnstrudel?",
+    "lead": "Der Linzer Anbieter verlangt jährlich 600 € Grundgebühr und 0,95 € je Schachtel plus 0,05 € Fracht pro Stück. Eigenfertigung kostet jährlich 4.200 € fix und 0,60 € je Stück. Gefragt sind 12.500 Schachteln. Beide Varianten erfüllen alle Anforderungen. Die Fläche könnte alternativ für Mohnstrudel genutzt werden.",
+    "steps": [
+      [
+        "Kostenfunktionen bilden",
+        "Für x Schachteln im Jahr kostet Buy insgesamt 600 € + (0,95 € + 0,05 €) × x. Make kostet 4.200 € + 0,60 € × x. Sonstige gemeinsame Kosten bleiben in beiden Fällen gleich."
+      ],
+      [
+        "Schnittpunkt ermitteln",
+        "Make verursacht 4.200 € − 600 € = 3.600 € mehr Fixkosten, spart jedoch 1 € − 0,60 € = 0,40 € je Stück. Bei 3.600 € / (0,40 € je Stück) = 9.000 Stück sind beide Kosten gleich."
+      ],
+      [
+        "Planmenge einsetzen",
+        "Bei 12.500 Stück kostet Make 4.200 € + 7.500 € = 11.700 €. Buy kostet 600 € + 12.500 € = 13.100 €. Ohne alternative Nutzung spart die Maschine 1.400 € im Jahr."
+      ],
+      [
+        "Fläche bewerten",
+        "Die zusätzliche Strudelproduktion brächte jährlich 1.600 € Deckungsbeitrag ohne weitere Fixkosten. Mit Maschine entfällt dieser Beitrag. Make belastet den Vergleich nun mit 11.700 € + 1.600 € = 13.300 €."
+      ]
+    ],
+    "result": "Bei gesichertem Strudelabsatz liegt der Fremdbezug wirtschaftlich um 200 € im Jahr vorn. Ohne diesen Absatz wäre die Eigenfertigung günstiger.",
+    "transfer": "Was gilt bei nur 900 € zusätzlichem Deckungsbeitrag? Make erreicht 12.600 € und liegt 500 € unter Buy. Eine realistische Absatzschätzung entscheidet mit."
+  },
+  "terms": [
+    [
+      "Beschaffungslogistik",
+      "Planung und Abwicklung der Güter- und Informationsflüsse vom Lieferanten bis zur betrieblichen Verwendung."
+    ],
+    [
+      "Nettobedarf",
+      "Nach Abzug des rechtzeitig verfügbaren Bestands und der eingeplanten Zugänge noch ungedeckte Bedarfsmenge."
+    ],
+    [
+      "Fertigungstiefe",
+      "Ausmaß, in dem das Unternehmen die Stufen der Herstellung eines Produkts selbst übernimmt."
+    ],
+    [
+      "Outsourcing",
+      "Übertragung bisher selbst erbrachter Tätigkeiten auf externe Partner."
+    ],
+    [
+      "Kritische Menge",
+      "Menge, bei der zwei Alternativen unter den getroffenen Annahmen gleich hohe Gesamtkosten verursachen."
+    ],
+    [
+      "Dual Sourcing",
+      "Zwei Bezugsquellen liefern dieselbe Materialgruppe. Die Absicherung hängt von ihrer Unabhängigkeit und den verfügbaren Kapazitäten ab."
+    ]
+  ],
+  "summary": [
+    "Beim Einkauf zählen neben dem Preis auch Transport, Bestände, Qualitätskosten und Versorgungssicherheit.",
+    "Nettobedarf ergibt sich aus dem Bruttobedarf abzüglich freier Bestände und rechtzeitiger Zugänge, mindestens null.",
+    "Make und Buy bei gleicher Leistung vergleichen. Vermeidbare Fixkosten und entgangenen Nutzen einrechnen."
+  ]
+}

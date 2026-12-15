@@ -1,0 +1,211 @@
+{
+  "id": 3,
+  "title": "Was den Durchsatz begrenzt",
+  "short": "Produktion & Engpass",
+  "intro": "„Kauf noch einen Ofen“, ruft Toni aus der Backstube. Vor dem Ofen steht allerdings kein einziges Blech. Davor, an der Formmaschine, wartet der Teig. Anna zieht eine Augenbraue hoch. Ein zweiter leerer Ofen wäre vor allem ein ausgesprochen teurer Platz zum Aufbewahren von Backblechen.",
+  "problem": "Welche zusätzliche Ressource erhöht tatsächlich die Zahl verkaufsfähiger Kipferl?",
+  "goals": [
+    "Arbeitsleistung, Betriebsmittel und Werkstoffe korrekt zuordnen.",
+    "Teilweise ersetzbare Faktoren von festen Einsatzverhältnissen unterscheiden.",
+    "Aus Beständen und Kapazitäten die höchste mögliche Gutmenge ableiten."
+  ],
+  "pit": "Der kleinste Bestand ist nicht automatisch der Engpass. Vergleiche erst, für wie viele fertige Einheiten der jeweilige Vorrat reicht.",
+  "teach": "Für ein Rad brauchst du zwei Reifen und einen Rahmen. Neun Reifen und sechs Rahmen ergeben vier ganze Räder. Der neunte Reifen macht noch kein halbes Rad verkaufsfähig.",
+  "sections": [
+    {
+      "head": "Die Zutaten einer Leistung",
+      "body": [
+        "Ein Produktionssystem setzt Mittel ein, verändert oder kombiniert sie und gibt eine Leistung ab. Input, Transformation und Output bilden die Grundstruktur. Wähle die Grenze des Systems bewusst. Der geformte Teig ist das Ergebnis der Formstation und gleichzeitig der Einsatz des Ofens. Erst die fertige, geprüfte Ware zählt für die Auslieferung.",
+        "Menschliche Arbeit lässt sich nach ihrer Aufgabe unterscheiden. Die Bäckerin, die Bleche bestückt, leistet objektbezogene Arbeit. Entscheidet dieselbe Person über Maschinenbelegung und Schichtstärke, handelt sie dispositiv. Betriebsmittel wie Ofen, Halle und Transporter werden wiederholt gebraucht. Werkstoffe werden bei der Herstellung verarbeitet oder verbraucht.",
+        "Zum betriebswirtschaftlichen Blick gehören auch Informationen, etwa Rezeptur, Lieferadresse und Istbestand. Die Daten sind von der Technik zu unterscheiden, mit der sie verarbeitet werden. Ohne öffentliche Straßen, verlässliche Energieversorgung oder ausgebildete Beschäftigte funktioniert der Ablauf ebenfalls kaum. Dass ein Gut auf keiner einzelnen Stückliste erscheint, macht es nicht entbehrlich."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Welcher Faktor steckt dahinter?",
+        "rows": [
+          [
+            "Objektbezogene Arbeit",
+            "Toni formt aus einer Teigportion ein Kipferl."
+          ],
+          [
+            "Dispositive Arbeit",
+            "Anna teilt der Linie zwei zusätzliche Personen zu."
+          ],
+          [
+            "Betriebsmittel",
+            "Die Formmaschine läuft über viele Schichten."
+          ],
+          [
+            "Werkstoff",
+            "Das Mehl geht in der heutigen Charge auf."
+          ]
+        ],
+        "note": "Ordne eine Tätigkeit nach ihrem Inhalt zu. Der Jobtitel hilft nur als erster Hinweis."
+      },
+      "recall": [
+        "Was ist die Bestellung im Scanner?",
+        "Sie ist Information über den Bedarf. Der Scanner ist ein mehrfach nutzbares Betriebsmittel."
+      ]
+    },
+    {
+      "head": "Werkstoffe und das Ergebnis",
+      "body": [
+        "Rohstoffe bilden einen wesentlichen Bestandteil des Erzeugnisses. Hilfsstoffe gehen ebenfalls hinein, haben aber eine untergeordnete Funktion. Betriebsstoffe werden beim Herstellen verbraucht, ohne Bestandteil des Produkts zu werden. Zulieferteile kommen als bereits vorgefertigte Bauteile in die Endleistung. Die Zuordnung hängt vom betrachteten Produkt ab.",
+        "Strom treibt die Knetmaschine an. Die Maschine wird über viele Perioden gebraucht, die Kilowattstunden sind verbraucht. Im Möbelbau ist Holz der Rohstoff, eine Schraube ein Hilfsstoff und ein fertiger eingebauter Schubkasten ein Zulieferteil. Dieselbe Schraube wäre für den Schraubenhersteller selbst ein Endprodukt.",
+        "Ein Sachgut kann vor der Nutzung produziert und vielfach gelagert werden. Viele Dienste entstehen dagegen erst mit einem externen Faktor des Kunden. Für den Transport übernimmt der Fahrer die Sendung, für eine Reparatur die defekte Maschine. Eine gestern ungenutzte Fahrerstunde kannst du heute nicht aus dem Regal holen. Das Ergebnis des Dienstes, etwa der neue Standort der Kiste, kann sehr wohl bestehen bleiben."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Die gleiche Backstube, vier Materialrollen",
+        "rows": [
+          [
+            "Rohstoff",
+            "Mehl gibt dem Gebäck seine wesentliche Substanz."
+          ],
+          [
+            "Hilfsstoff",
+            "Eine geringe Menge Salz bleibt im Teig."
+          ],
+          [
+            "Betriebsstoff",
+            "Gas liefert Hitze für den Ofen und wird verbraucht."
+          ],
+          [
+            "Zulieferteil",
+            "Ein fertig zugekaufter Tortenboden wird weiterverarbeitet."
+          ]
+        ],
+        "note": "Ob ein Teil teuer war, entscheidet die Kategorie nicht. Prüfe Verwendung und Rolle im Endprodukt."
+      },
+      "recall": [
+        "Was unterscheidet Betriebsmittel und Betriebsstoff?",
+        "Das Betriebsmittel wird wiederholt gebraucht. Der Betriebsstoff wird im Prozess verbraucht."
+      ]
+    },
+    {
+      "head": "Ersetzen oder ergänzen?",
+      "body": [
+        "Eine Produktionsfunktion beschreibt, welche Ausbringung bei gegebenem technischen Wissen mit bestimmten Faktormengen höchstens möglich ist. Bei substituierbaren Faktoren kann für den gleichen Output ein Faktor zumindest teilweise durch einen anderen ersetzt werden. Die Packmaschine spart Handgriffe, benötigt aber Rüstzeit, Wartung und Energie.",
+        "Bei der klassischen Ertragsfunktion vom Typ A wird ein Faktor variiert, während andere fest bleiben. Der Gesamtertrag misst die gesamte Menge. Der Durchschnittsertrag teilt die Menge durch den Einsatz. Der Grenzertrag misst den zusätzlichen Output einer weiteren Faktoreinheit. Er kann bereits sinken, obwohl die Gesamtmenge noch wächst.",
+        "Im kleinen Packraum arbeiten zwei Personen schneller als eine allein. Eine dritte muss auf freie Stellfläche warten. Sie kann immer noch etwas beitragen. Sinkt ihr zusätzlicher Beitrag unter den bisherigen Durchschnitt, fällt die durchschnittliche Produktivität. Eng wird es spätestens dann, wenn die nächste Person im Weg steht und die Gesamtausbringung sinkt."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "Versandfertige Kisten pro Stunde",
+        "rows": [
+          [
+            "1 Person",
+            "18"
+          ],
+          [
+            "2 Personen",
+            "44"
+          ],
+          [
+            "3 Personen",
+            "54"
+          ],
+          [
+            "4 Personen",
+            "52"
+          ]
+        ],
+        "note": "Die dritte Person bringt noch 10 Kisten zusätzlich. Die vierte senkt die Menge um 2. Die Fläche bleibt gleich."
+      },
+      "recall": [
+        "Wann fällt der Durchschnitt trotz steigender Gesamtmenge?",
+        "Wenn der positive zusätzliche Ertrag kleiner als der bisherige Durchschnitt ist."
+      ]
+    },
+    {
+      "head": "So findest du den Engpass",
+      "body": [
+        "Bei einer linear-limitationalen Produktionsfunktion stehen die notwendigen Einsatzmengen in einem festen Verhältnis. Der Produktionskoeffizient aᵢ beschreibt den Bedarf des Faktors i pro Einheit. Dividiere jeden verfügbaren Vorrat rᵢ durch seinen Bedarf aᵢ. Das kleinste der Ergebnisse begrenzt die Ausbringung. Diese Beziehung heißt auch Leontief-Funktion.",
+        "Eine Tischlerei hat zwölf Tischplatten und 38 Beine. Ein Tisch benötigt eine Platte und vier Beine. Die Platten reichen für zwölf Tische, die Beine für 9,5. Bei unteilbaren Endprodukten wird auf neun abgerundet. Es bleiben drei Platten und zwei Beine. Erst zwei zusätzliche Beine erlauben den zehnten Tisch.",
+        "Für verkettete Stationen vergleichst du die Kapazitäten in derselben Zeiteinheit. Bei 80, 60 und 90 Stück je Stunde schafft die Linie auf Dauer höchstens 60 Stück je Stunde. Das gilt bei stetigem Betrieb ohne Verluste oder zusätzliche Störungen. Die Zeit bis zum allerersten fertiggestellten Stück ist eine eigene Frage. Zu Schichtbeginn kann sie die tatsächlich fertige Menge begrenzen."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Menge je Faktor in fertige Tische übersetzen",
+        "rows": [
+          [
+            "1  Vorräte",
+            "12 Platten, 38 Beine"
+          ],
+          [
+            "2  Bedarf je Tisch",
+            "1 Platte, 4 Beine"
+          ],
+          [
+            "3  Reichweite",
+            "12 ÷ 1 = 12 und 38 ÷ 4 = 9,5 Tische"
+          ],
+          [
+            "4  Ausbringung",
+            "Minimum auswählen und hier auf 9 ganze Tische abrunden"
+          ]
+        ],
+        "note": "Erst alle Größen in die gleiche Outputeinheit umrechnen. Die Rückrechnung prüft, ob der Einsatz ausreicht."
+      },
+      "recall": [
+        "Was bringen drei weitere Tischplatten?",
+        "Bei weiter 38 Beinen bleibt es bei neun Tischen. Der zusätzliche Faktor ist nicht knapp."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Ein Freitag mit 720 Vorbestellungen",
+    "lead": "Für sechs produktive Stunden sind alle Stationen bereits angelaufen. Mischen und Formen schaffen 120, der Ofen 150 und die Verpackung 100 Kipferl je Stunde. Im Tagesmittel bestehen genau 95 % die Endkontrolle. Die übrigen werden aussortiert. Die Vorbestellungen verlangen einwandfreie Ware.",
+    "steps": [
+      [
+        "Einheit bestimmen",
+        "Alle Stationen sind in ungeprüften Stück pro Stunde angegeben. Die niedrigste Kapazität liegt mit 100 bei der Verpackung. In sechs Stunden erreichen höchstens 600 Stück die Kontrolle."
+      ],
+      [
+        "Gutmengen berechnen",
+        "Von 600 Stück sind unter der Annahme 600 × 0,95 = 570 verkäuflich. Zur Zusage fehlen 720 − 570 = 150 Stück. Ein stärkerer Ofen ändert die 100 Stück am Packtisch nicht."
+      ],
+      [
+        "Den Engpass verschieben",
+        "Eine zusätzliche Packkraft hebt die Verpackung auf 140 Stück je Stunde. Nun begrenzt das Formen mit 120. Nach sechs Stunden gibt es 720 ungeprüfte und 684 einwandfreie Kipferl."
+      ],
+      [
+        "Restbedarf schließen",
+        "Die fehlenden 36 guten Stück erfordern rechnerisch 36 ÷ 0,95 = 37,89 weitere Stück. Bei 120 Stück pro Stunde entsprechen 38 Stück 19 Minuten. Für Schwankungen wäre Reserve nötig."
+      ]
+    ],
+    "result": "Die bessere Verpackung bringt rechnerisch 114 zusätzliche gute Kipferl. Für die gesamte Zusage braucht Anna auch zusätzliche Produktionszeit oder externen Ersatz.",
+    "transfer": "Bei 100 % Gutanteil genügen nach der Verstärkung genau sechs Stunden. Zeitreserve bleibt dann keine."
+  },
+  "terms": [
+    [
+      "Betriebsmittel",
+      "Wiederholt eingesetztes Mittel der Leistungserstellung, etwa eine Maschine."
+    ],
+    [
+      "Werkstoff",
+      "Material, das verarbeitet, verbaut oder im Leistungsvollzug verbraucht wird."
+    ],
+    [
+      "Substitution",
+      "Ein Produktionsfaktor wird bei gleicher Leistung ganz oder teilweise durch einen anderen ersetzt."
+    ],
+    [
+      "Produktionskoeffizient",
+      "Erforderliche Menge eines Faktors je Einheit der Ausbringung."
+    ],
+    [
+      "Grenzertrag",
+      "Zusätzlicher Output bei einer weiteren Einheit eines variablen Faktors unter sonst gleichen Bedingungen."
+    ],
+    [
+      "Engpass",
+      "Faktor oder Prozessschritt, der die Ausbringung des Gesamtsystems begrenzt."
+    ]
+  ],
+  "summary": [
+    "Bei fixem Rezept zählt die kleinste Reichweite der Faktoren in fertigen Einheiten.",
+    "Nach einer Investition kann eine andere Station die neue Grenze setzen.",
+    "Vergleiche gleich lange Zeiträume und prüfe, ob Ausschuss von der Ausbringung abzuziehen ist."
+  ]
+}

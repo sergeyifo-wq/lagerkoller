@@ -1,0 +1,73 @@
+LAGERKOLLER
+Logistikmanagement zum Lernen, Spielen und Wiederholen
+
+Schnell loslegen
+
+  1. Entpacke die ZIP-Datei und öffne Lagerkoller-offline.html im Browser.
+  2. Die Seite läuft auch ohne Netz. Du kannst die HTML-Datei allein mitnehmen.
+  3. Online erreichst du dieselbe Ausgabe unter https://sergeyifo-wq.github.io/lagerkoller/
+
+Wenn du noch fünf Minuten hast
+
+  Starte im Cram-Modus mit fünf Minuten. Bei Rechenaufgaben zuerst die
+  Bezugsgröße und die Einheit festlegen. Danach Fehler ohne Uhr wiederholen.
+  „16 Kapitel in 16 Memes“ bietet dir eine kurze Runde mit einer Frage pro
+  Kapitel. Was noch wackelt, kannst du am Ende wiederholen.
+
+Wenn du systematisch lernen möchtest
+
+  • Öffne „Lernstoff“ und wähle ein Kapitel. Zu jedem der vier Bausteine gibt
+    es ein Meme, eine Erklärung, eine Grafik und eine offene Frage.
+  • Sortiere in der Arcade Aussagen in Cap (falsch) oder Fakt (richtig).
+    Schiebe per Wischgeste oder Pfeiltasten. Mit P pausierst du.
+    Bei „Kipferl & Co.“ steuerst du eine Bäckerei über acht Missionen. Im
+    freien Spiel entscheidest du selbst über eine ganze Woche.
+  • Achte in der Rechenwerkstatt auf die Einheiten. Vor der
+    Probeklausur einmal mit „Frei antworten“ ohne Antwortvorgaben üben.
+    Im Feed zeigt das Textsymbol den Modus an. A/B/C und 1/2/3 wählen eine
+    Antwort, die Pfeile wechseln das Bild. Mit dem Stift erstellst du deine
+    eigene Eselsbrücke. Unter „Gemerkt“ findest du gespeicherte Bildfragen.
+  • Beide Probeklausuren haben zehn Aufgaben, 90 Minuten und 70 Punkte.
+    Nach der Abgabe vergibst du anhand der Musterlösungen selbst Teilpunkte.
+    Eine laufende Klausur zählt die Zeit auch bei geschlossenem Fenster.
+  • Die Prüfungsbeispiele sind eigene Übungen. Der Stoff orientiert sich an
+    den vorhandenen Lesehinweisen, Kursmaterialien und den markierten
+    BLP-Abschnitten. Die genaue Zuordnung steht im Buch auf S. 165–166.
+    Bedarfsermittlung in Kapitel 15 ist eine Vertiefung. Kapitel 16 zu
+    Oikos, Kredit, Zins und Wachstum ist ein Exkurs. Maßgeblich bleiben die
+    aktuellen Hinweise der Lehrveranstaltung.
+
+Buch und Dateien
+
+  In der Ansicht „Buch“ kannst du blättern, suchen, Text vergrößern,
+  Lesezeichen setzen, Aufgaben ausfüllen und eine PDF-Kopie sichern.
+  Der Schalter im Kopfbereich wechselt zwischen heller und dunkler Ausgabe.
+  Im Ordner „PDF“ liegen die vier Vorlagen auch als eigenständige Dateien.
+  „Online“ und QR-Codes in der separaten PDF öffnen die öffentliche
+  Website und benötigen Internet. Für vollständig lokales Lernen nimm die
+  Buchansicht in der HTML-Datei. Dort funktionieren die Lernlinks offline.
+
+  Das Meme-Deck enthält 64 Bildfragen. Auf S. 2 lassen sich die erledigten
+  Themen abhaken. Zum Üben die Lösung unter der gestrichelten Linie abdecken.
+  Bei den Lernkarten nur S. 3–18 einseitig drucken. Die sechs Streifen pro
+  Seite ausschneiden und in der Mitte falten.
+
+  Im Ordner „Kartenimport“ liegen ergänzende UTF-8-Textdateien. In Anki mit
+  Tabulator als Trennzeichen importieren. Die drei Spalten entsprechen
+  Vorderseite, Rückseite und Schlagwörtern. Die Felder enthalten Klartext.
+
+Fortschritt mitnehmen
+
+  Die Speicherung erfolgt im aktuellen Browser. Offline und online haben
+  getrennte Speicher. Unter „Mein Lernstand“ (Diagrammsymbol) sicherst du
+  eine JSON-Datei. Auf dem anderen Gerät unter „Datei laden“ einlesen und
+  prüfen, bevor du den dortigen Stand ersetzt. Sichere ihn bei Bedarf vorher.
+  Die Datei enthält auch Remixe, Bucheinträge und Klausurantworten. Eine kopierte
+  HTML-Datei nimmt deinen Spielstand nicht automatisch mit.
+
+  Die PDF-Dateien im Ordner sind leere Vorlagen. Änderungen in einer
+  heruntergeladenen Kopie bleiben in dieser Kopie. Lade eine ausgefüllte
+  Kopie aus dem Web-Leser herunter, wenn du deine Einträge mitnehmen willst.
+
+  Quellen, Bildhinweise und Lizenzen findest du in der Lernseite unter
+  „Quellen & Hinweise“ sowie in Lizenzen.txt.

@@ -1,0 +1,211 @@
+{
+  "id": 9,
+  "title": "Wie Logistik den Betrieb verbindet",
+  "short": "Logistikmanagement",
+  "intro": "Um sieben hält der rote Lieferwagen vor dem Kaffeehaus. Der Fahrer ist pünktlich, die Kipferl sind warm und der Ober schaut ihn entgeistert an. Die Bestellung ging gestern an die neue Filiale in der Leopoldstadt. Im Lager hat jemand das alte Adressetikett auf die richtige Kiste geklebt.",
+  "problem": "Wie führst du einen Betrieb, in dem alle ihre Teilaufgabe korrekt erledigen können und trotzdem die Lieferung scheitert?",
+  "goals": [
+    "Die Logistikfunktion von der Logistikkonzeption unterscheiden.",
+    "Fünf Logistiktreiber an Entscheidungen im Betrieb erklären.",
+    "Einen Fehler mit Logistikwürfel und Gestaltungsvariablen untersuchen."
+  ],
+  "pit": "Eine volle Ladefläche belegt eine hohe Auslastung. Ob der Kunde die bestellte Ware rechtzeitig erhält, bleibt damit offen.",
+  "teach": "Denk an ein Orchester. Die Funktionen sind die einzelnen Stimmen. Die gemeinsame Partitur gibt vor, wie aus ihren Einsätzen ein Stück wird.",
+  "sections": [
+    {
+      "head": "Was Logistik tatsächlich leistet",
+      "body": [
+        "Die flussorientierte Sicht beginnt beim Bedarf der Empfängerin. Pfohls 4r-Regel verlangt das richtige Produkt im richtigen Zustand zur richtigen Zeit am richtigen Ort. Die geforderte Versorgung soll dabei möglichst wenig kosten. Eine billige Fahrt zur alten Adresse fällt aus dem Vergleich, weil sie das Leistungsziel verfehlt.",
+        "Transport überbrückt Entfernung, physische Lagerung überbrückt Zeit. Beim Umschlag wechselt die Kiste etwa vom Lkw auf den Lieferwagen. Kommissionieren heißt, aus dem Vorrat genau die Artikel für einen Auftrag zusammenzustellen. Die Verpackung schützt die Ware. Die Lagerhaltung regelt, wie viel Bestand du wovon vorhältst. Die Auftragsabwicklung liefert die nötigen Informationen.",
+        "Diese Aufgaben bilden die Logistikfunktion. Sie umfasst Planung, Steuerung, Durchführung und Kontrolle. Sie wirkt als Querschnittsfunktion, weil der Einkauf die Mehlanlieferung abstimmt, die Backstube die Bleche am Ofen braucht und der Vertrieb Liefertermine zusagt. Für eine durchgängige Lösung müssen alle drei auch mit externen Partnern zusammenarbeiten."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Ein Auftrag, zwei Flussrichtungen",
+        "rows": [
+          [
+            "Bestellung",
+            "Die Filiale meldet Bedarf und Empfangsadresse an die Zentrale."
+          ],
+          [
+            "Bereitstellung",
+            "Die Zentrale sendet den Packauftrag ins Lager."
+          ],
+          [
+            "Lieferung",
+            "Der Wagen bringt die Kisten zur Filiale."
+          ],
+          [
+            "Rückmeldung",
+            "Die Filiale bestätigt Menge und Zustand der Ware."
+          ]
+        ],
+        "note": "Information kann der Ware vorauslaufen, sie begleiten oder in Gegenrichtung zurückfließen."
+      },
+      "recall": [
+        "Welche zwei Aufgaben verbergen sich hinter „Wir kümmern uns ums Lager“?",
+        "Die physische Lagerung betrifft das Aufbewahren. Die Lagerhaltung entscheidet etwa über Bestellzeitpunkt und Bestandshöhe."
+      ]
+    },
+    {
+      "head": "Fünf Denkweisen für eine Entscheidung",
+      "body": [
+        "Die Logistikfunktion bezeichnet die zu erfüllenden Aufgaben. Die Logistikkonzeption liefert die Grundsätze, nach denen du sie gestaltest. Nehmen wir an, Kipferl & Co. will nur noch jeden zweiten Tag zustellen. Prüfe den Vorschlag aus fünf Blickwinkeln, bevor du den neuen Fahrplan aushängst.",
+        "Beim Wertdenken fragst du, welchen zusätzlichen Nutzen die frische Ware am Frühstückstisch stiftet. Das Servicedenken übersetzt den Kundenwunsch in eine messbare Zusage, etwa die Ankunft vor sieben Uhr. Das Systemdenken verfolgt die Folgen einer Fahrplanänderung bis in die Filiale. Sie braucht plötzlich mehr Lagerfläche und muss den Bedarf für zwei Tage vorhersagen.",
+        "Das Gesamtkostendenken erfasst die Kosten aller betroffenen Bereiche. Neben den Fahrtkosten zählen im Vergleich auch die Kosten zusätzlicher Bestände und höherer Abschriften. Beim Effizienzdenken setzt du die erbrachte Leistung zum Mitteleinsatz ins Verhältnis. Kosten je fristgerecht versorgter Filiale helfen nur dann beim Vergleich, wenn du auch die Zahl der unversorgten Filialen und die vereinbarte Frische im Auge behältst."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Fahrten sparen, Kosten verlagern",
+        "rows": [
+          [
+            "Transport",
+            "Die spätere Sammelfahrt spart täglich 45 € an Fahrtkosten."
+          ],
+          [
+            "Lager",
+            "Längere Lagerung verursacht täglich 12 € Mehrkosten."
+          ],
+          [
+            "Abschriften",
+            "Unverkäufliche Ware kostet nun täglich 40 € zusätzlich."
+          ],
+          [
+            "Gesamteffekt",
+            "Die Kosten steigen pro Tag um 7 € aus 12 € + 40 € − 45 €."
+          ]
+        ],
+        "note": "Alle Werte beziehen sich auf einen durchschnittlichen Tag. Selbst vor einer möglichen Umsatzwirkung ist die Änderung teurer."
+      },
+      "recall": [
+        "Warum gehört die neue Lagerfläche in die Rechnung der Disposition?",
+        "Der veränderte Lieferrhythmus löst den Flächenbedarf aus. Eine getrennte Rechnung verdeckt die Verlagerung der Kosten."
+      ]
+    },
+    {
+      "head": "Woher der Veränderungsdruck kommt",
+      "body": [
+        "Ein Logistiktreiber erklärt, warum sich die Anforderungen an den Güterfluss ändern. Wertorientierung lenkt den Blick auf Ertrag, gebundenes Kapital und Risiko. Ein zweites Lager kann Umsatz sichern, bindet aber Geld in Regalen und Vorräten. Kundenorientierung beginnt bei der Verwendung der Ware. Das Hotel braucht seine Kipferl vor dem ersten Reisebus, der Kiosk erst vor der Mittagspause.",
+        "Internationalisierung verbindet räumlich und kulturell entfernte Märkte. Für Butter aus dem Ausland zählen neben dem Einkaufspreis auch die Dauer des Nachschubs und die Verlässlichkeit der Daten. Nachhaltigkeitsorientierung ergänzt die wirtschaftliche Rechnung um soziale und ökologische Folgen. Eine dichtere Tour senkt vielleicht die Kilometer, erhöht aber den Zeitdruck für die Fahrerinnen.",
+        "Digitalisierung ermöglicht, den Fluss schneller zu erkennen und zu steuern. Ein Scan verknüpft die Kiste mit dem Auftrag. Schickt der Scanner einen Fehlerhinweis an eine Person, die das Etikett ändern darf, kann sie die falsche Zustellung noch verhindern. Bei veralteten Stammdaten bestätigt auch der teuerste Scanner bloß die falsche Adresse."
+      ],
+      "visual": {
+        "type": "compare",
+        "title": "Vom Anlass zur überprüfbaren Wirkung",
+        "rows": [
+          [
+            "Wertorientierung",
+            "Lager verkleinern und das gebundene Kapital beobachten."
+          ],
+          [
+            "Kundenorientierung",
+            "Zeitfenster aushandeln und die Termintreue messen."
+          ],
+          [
+            "Nachhaltigkeit",
+            "Touren bündeln und Fahrleistung sowie Überstunden prüfen."
+          ],
+          [
+            "Digitalisierung",
+            "Adressabgleich einführen und Fehlzustellungen zählen."
+          ]
+        ],
+        "note": "Der Treiber erklärt den Anlass. Die Maßnahme ist die Antwort des Betriebs. Eine Kennzahl macht die Wirkung sichtbar."
+      },
+      "recall": [
+        "Eine Filiale wechselt ins Ausland. Nenne zwei Folgen für die Logistik.",
+        "Die längere Nachschubzeit kann mehr Vorrat erfordern. Die beteiligten Partner müssen Liefertermine und Datenformate abstimmen."
+      ]
+    },
+    {
+      "head": "Wer entscheidet und was lässt sich ändern?",
+      "body": [
+        "Das Leistungssystem führt Transporte aus. Das Führungssystem gestaltet die Teilsysteme und stimmt sie aufeinander ab. Dafür gibt es vier Aufgaben. Logistikpolitik setzt Grundsätze, Planung und Kontrolle verbinden Soll und Ist, Organisation regelt Zuständigkeiten und Personalführung befähigt Menschen zum Handeln.",
+        "Die Reichweite wächst vom einzelnen Teilsystem über die Unternehmenslogistik und die Kooperation mit Partnern bis zum gesamten Versorgungsnetz. Aus funktionaler Spezialisierung kann über bereichsübergreifende Koordination eine konsequente Flussorientierung entstehen. Die Verantwortungsbreite zeigt sich daran, für welche Aufgaben eine Stelle zuständig ist und was sie selbst entscheiden darf. Normativ klärst du Werte, strategisch wählst du ein Netz, operativ disponierst du die Fahrt.",
+        "Pfohls Logistikwürfel ordnet eine Frage nach Funktion, Institution und Fluss. Beim Etikett treffen Auftragsabwicklung, Filiale und Informationsfluss aufeinander. Weitere Flüsse betreffen Güter, Geld und Rechte. Das Gebäck geht heute ans Hotel, die Zahlung nächste Woche an die Backstube. Die Logistikvariablen zeigen, wo du eingreifen kannst. Ändere Aufgabe, Mitarbeitereinsatz, Technik und Organisation gemeinsam. Die heute gesperrte Straße bleibt für die Schicht eine externe, der vorhandene Ofen eine interne Kontextvariable."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Vier Eingriffe gegen falsche Adressen",
+        "rows": [
+          [
+            "Aufgabe",
+            "Bei jeder Adressänderung vor Abfahrt erneut prüfen."
+          ],
+          [
+            "Mitarbeiter",
+            "Die Schicht im Erkennen doppelter Adressen schulen."
+          ],
+          [
+            "Technik",
+            "Bei veralteten Etiketten einen Warnhinweis anzeigen."
+          ],
+          [
+            "Organisation",
+            "Die Filialleitung gibt geänderte Stammdaten frei."
+          ]
+        ],
+        "note": "Auch Eigentumsrechte und Zahlungen haben einen eigenen Fluss. Wer eine Kiste bewegt, ist nicht zwingend ihr Eigentümer."
+      },
+      "recall": [
+        "Was unterscheidet den Logistikwürfel von den Logistikvariablen?",
+        "Der Würfel verortet ein Problem nach drei Dimensionen. Die Variablen trennen veränderbare Hebel von gegebenen Bedingungen."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Lohnt sich der zweite Blick aufs Etikett?",
+    "lead": "Jede Woche verlassen 600 Kisten die Backstube. Bisher landen zwölf an der falschen Adresse. Eine Nachfahrt kostet je betroffener Kiste 18 €. Eine digitale Kontrolle kostet pro Woche 48 € plus 0,10 € je versandter Kiste. Im Test bleiben drei Fehler pro Woche. Die übrigen Kosten sind gleich.",
+    "steps": [
+      [
+        "Ausgangslage erfassen",
+        "Die zwölf Nachfahrten kosten 12 × 18 € = 216 € pro Woche. Von 600 Kisten erreichen 588 auf Anhieb die richtige Adresse. Die Erstzustellquote beträgt 588 / 600 = 98 %."
+      ],
+      [
+        "Kontrollkosten rechnen",
+        "Die Kontrolle gilt für sämtliche Kisten. Daher rechnest du 600 × 0,10 € = 60 € und addierst 48 € für das System. Der Kontrollaufwand beträgt 108 € pro Woche."
+      ],
+      [
+        "Restfehler einbeziehen",
+        "Die drei verbleibenden Nachfahrten kosten 3 × 18 € = 54 €. Mit Kontrolle fallen insgesamt 162 € pro Woche an. Zugleich steigt die Erstzustellquote auf 597 / 600 = 99,5 %."
+      ],
+      [
+        "Entscheidungsgrenze finden",
+        "Der Aufwand von 108 € entspricht sechs Nachfahrten zu je 18 €. Bei sechs vermiedenen Fehlern herrscht Kostengleichheit. Ab sieben vermiedenen Fehlern spart das Verfahren Geld."
+      ]
+    ],
+    "result": "Im Test sinken die Wochenkosten um 54 €. Die Erstzustellquote steigt um 1,5 Prozentpunkte. Kontrolliere nach dem Start, ob die Fehlerzahl dauerhaft niedrig bleibt.",
+    "transfer": "Was geschieht bei acht Restfehlern? Kontrolle und Nachfahrten kosten 108 € + 144 € = 252 €. Für die höhere Erstzustellquote zahlst du jetzt 36 € mehr pro Woche."
+  },
+  "terms": [
+    [
+      "Logistikfunktion",
+      "Aufgaben zur Planung, Steuerung, Ausführung und Kontrolle der Güterflüsse samt zugehöriger Informationen."
+    ],
+    [
+      "Logistikkonzeption",
+      "Leitgedanken für die Gestaltung der Logistik mit Blick auf Wert, System, Gesamtkosten, Service und Effizienz."
+    ],
+    [
+      "Querschnittsfunktion",
+      "Aufgabe, die mehrere betriebliche Bereiche durchzieht und Abstimmung an den Übergängen verlangt."
+    ],
+    [
+      "Logistikwürfel",
+      "Modell zur Einordnung einer Logistikentscheidung nach Funktion, Institution und betroffenem Fluss."
+    ],
+    [
+      "Gestaltungsvariable",
+      "Eine im betrachteten Entscheidungsrahmen veränderbare Größe wie die Organisation der Schicht."
+    ],
+    [
+      "Kontextvariable",
+      "Eine für die entscheidende Stelle vorerst gegebene interne oder externe Rahmenbedingung."
+    ]
+  ],
+  "summary": [
+    "Pfohls 4r betreffen Produkt, Zustand, Zeit und Ort. Die Kosten minimierst du bei erfüllter Leistung.",
+    "Prüfe Wert, Service, Systemzusammenhänge, Gesamtkosten und Effizienz an derselben Entscheidung.",
+    "Nenne die fünf Treiber Wertorientierung, Kundenorientierung, Internationalisierung, Nachhaltigkeit und Digitalisierung."
+  ]
+}

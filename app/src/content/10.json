@@ -1,0 +1,207 @@
+{
+  "id": 10,
+  "title": "Wann Logistik Wert schafft",
+  "short": "Wert und Erfolg",
+  "intro": "In der Auslage liegt ein prächtiges Mohnweckerl. Ein Gast am Westbahnhof hätte dafür drei Euro bezahlt. Leider ist es in der Filiale am Praterstern gelandet. Am Abend kommt es für einen Euro ins Restesackerl. Am Rezept hat sich nichts geändert. Wo sind die zwei Euro geblieben?",
+  "problem": "Woran erkennst du, ob eine bessere Logistik die Kundschaft, die Belegschaft und den Betrieb wirklich weiterbringt?",
+  "goals": [
+    "Drei Arten der Wertschöpfung an einem Auftrag erklären.",
+    "Die Produktivität in Technologie, Auslastung und Leistungsgrad zerlegen.",
+    "Eine Investition anhand von Ergebnis, Kapitalbedarf und Service beurteilen."
+  ],
+  "pit": "Eine kurze Lieferzeit kann den Umsatz erhöhen. Ein Vorteil entsteht erst, wenn die Kundschaft ihn schätzt und der zusätzliche Erlös die Mehrkosten deckt.",
+  "teach": "Die Konzertkarte macht den Unterschied sichtbar. Du brauchst ein gutes Konzert, ein gültiges Zutrittsrecht und zum ersten Takt den richtigen Platz im Saal.",
+  "sections": [
+    {
+      "head": "Drei Wege zum Gebrauchswert",
+      "body": [
+        "Warum zahlt ein Hotel für die Zustellung von Gebäck, obwohl im Lieferwagen kein einziges Kipferl mehr gebacken wird? Die Antwort liegt im Gebrauchswert. Damit ein Gut für jemanden nutzbar ist, muss es für den Zweck geeignet sein, der Person rechtlich zur Verfügung stehen und tatsächlich erreichbar sein. In Geld misst du die betriebliche Wertschöpfung vereinfacht am Wert der erbrachten Leistung abzüglich zugekaufter Vorleistungen. Davon müssen etwa noch die Löhne bezahlt werden.",
+        "Transformation schafft den Eignungswert. Aus Teig wird ein genießbares Kipferl. Eine Transaktion überträgt Verfügungsrechte und schafft damit rechtliche Verfügbarkeit. Transfer bringt das Gut zur benötigten Zeit an den benötigten Ort. Die Logistik schafft diesen Orts- und Zeitnutzen als Dienstleistung. Ein längerer Weg allein steigert den Wert des Gebäcks keineswegs.",
+        "In Porters Wertkette zählen Eingangslogistik und Ausgangslogistik zu den primären Aktivitäten. Die Produktionslogistik steckt im Bereich der Leistungserstellung. Der Einkauf als unterstützende Aktivität wählt etwa den Mehllieferanten aus, während die Eingangslogistik die Säcke übernimmt und einlagert. Ein früh übermittelter Lieferplan kann also mehrere Glieder gleichzeitig verbessern."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Was ein Frühstücksbuffet möglich macht",
+        "rows": [
+          [
+            "Transformation",
+            "Die Backstube formt den Teig und bäckt das Gebäck."
+          ],
+          [
+            "Transaktion",
+            "Das Hotel erhält das vereinbarte Verfügungsrecht."
+          ],
+          [
+            "Transfer",
+            "Der Lieferdienst stellt die Ware vor dem Frühstück zu."
+          ]
+        ],
+        "note": "Die drei Beiträge können zeitlich anders aufeinanderfolgen. Entscheidend ist, welche Art von Nutzen jeweils entsteht."
+      },
+      "recall": [
+        "Eine Bäckerei verkauft ein noch eingelagertes Los. Welcher Nutzen kann noch fehlen?",
+        "Die faktische Verfügbarkeit am Verwendungsort. Ein übertragenes Recht bewirkt für sich allein noch keine Zustellung."
+      ]
+    },
+    {
+      "head": "Die drei Hebel der Produktivität",
+      "body": [
+        "Zwei Teams stellen gleich viele Kisten je Schicht zusammen. Eines wartet lange auf Freigaben, das andere arbeitet durchgehend mit langsamen Geräten. Eine einzige Kennzahl verdeckt den Unterschied. Zerlege deshalb den Ist-Output je verfügbarer Stunde in drei Faktoren. Dabei bezieht sich die Sollmenge auf die tatsächlich genutzten Stunden.",
+        "Die Technologieproduktivität gibt den Soll-Output je genutzter Stunde an. Die Kapazitätsauslastung ist der Anteil der genutzten an den verfügbaren Stunden. Der Leistungsgrad vergleicht Ist- und Soll-Output für dieselbe Nutzungszeit. Multiplizierst du alle drei, kürzen sich die genutzten Stunden und der Soll-Output heraus. Übrig bleiben die tatsächlichen Kisten je verfügbarer Stunde.",
+        "Suche dann die Ursache. Ein neues Förderband kann die technische Sollrate erhöhen. Pünktliche Freigaben können die Nutzungszeit verlängern. Gut beschriftete Regale verkürzen Suchwege und verbessern den Leistungsgrad. Bleibt die Arbeit aus, zaubert das schnellste Förderband keine Aufträge herbei. Prüfe deshalb, ob die zusätzliche Leistung überhaupt gebraucht wird."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Zehn Stunden, davon acht im Einsatz",
+        "rows": [
+          [
+            "Sollrate",
+            "240 Sollkisten / 8 genutzte Stunden = 30 Kisten je Stunde"
+          ],
+          [
+            "Auslastung",
+            "8 genutzte / 10 verfügbare Stunden = 0,80"
+          ],
+          [
+            "Leistungsgrad",
+            "216 Istkisten / 240 Sollkisten = 0,90"
+          ],
+          [
+            "Ist-Produktivität",
+            "30 × 0,80 × 0,90 = 21,6 Kisten je verfügbarer Stunde"
+          ]
+        ],
+        "note": "Die Gegenprobe ist 216 / 10 = 21,6. Der Quotient 216 / 8 = 27 beantwortet die Frage nach der genutzten Stunde."
+      },
+      "recall": [
+        "Warum darfst du hier die Auslastung nicht zweimal berücksichtigen?",
+        "Die Sollmenge von 240 enthält schon acht Einsatzstunden. Erst der Faktor 8 / 10 rechnet die Stundenrate auf verfügbare Zeit um."
+      ]
+    },
+    {
+      "head": "Vom Tagesgewinn zum Unternehmenswert",
+      "body": [
+        "Mehr Service kann die Zahlungsbereitschaft erhöhen, weniger Ausschuss senkt Kosten und geringere Vorräte können Kapital freisetzen. So wirkt Logistik auf beide Seiten des Return on Investment, kurz ROI. Berechne Gewinn geteilt durch eingesetztes Kapital oder multipliziere Umsatzrentabilität mit Kapitalumschlag. Bei gleichbleibendem Gewinn erhöht weniger benötigtes Kapital den ROI.",
+        "Für den Unternehmenswert zählt auch, wann Geld fließt und welches Risiko die Investition mit sich bringt. Beim Discounted Cashflow rechnest du künftige freie Zahlungsüberschüsse auf den heutigen Zeitpunkt zurück. Für den freien Cashflow ziehst du von betrieblichen Einzahlungen die betrieblichen Auszahlungen samt Ersatzinvestitionen, dann Steuern und Erweiterungsinvestitionen ab. Zähle jede Zahlung nur einmal. Eine Zahlung von 1.050 € in einem Jahr hat bei 5 % Kalkulationszins heute den Wert 1.050 € / 1,05 = 1.000 €. Bei mehreren Jahren werden die einzelnen Barwerte addiert.",
+        "Der Economic Value Added, kurz EVA, misst den Überschuss einer Periode nach Abzug der Kapitalkosten. Ziehe vom operativen Ergebnis nach Steuern die Kosten für das betriebsnotwendige Kapital ab. Auch ein buchhalterisch profitables Depot kann dabei Wert verzehren. Für eine langfristige Investition prüfst du daher zusätzlich die Folgejahre."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Ein Depot im ersten Betriebsjahr",
+        "rows": [
+          [
+            "Kapital",
+            "Betriebsnotwendiges Kapital zu Jahresbeginn 100.000 €"
+          ],
+          [
+            "Kapitalkosten",
+            "100.000 € × 0,08 = 8.000 € bei 8 % jährlichem Kostensatz"
+          ],
+          [
+            "Operatives Ergebnis",
+            "Nach Steuern erwirtschaftet das Depot 7.000 €."
+          ],
+          [
+            "EVA",
+            "7.000 € − 8.000 € = −1.000 €"
+          ]
+        ],
+        "note": "Das positive operative Ergebnis deckt die geforderte Verzinsung in diesem Jahr nur teilweise."
+      },
+      "recall": [
+        "Was passiert bei gleichem Ergebnis und nur 80.000 € gebundenem Kapital?",
+        "Die Kapitalkosten fallen auf 6.400 €. Der EVA steigt auf 7.000 € − 6.400 € = 600 €, sofern der Kostensatz gleich bleibt."
+      ]
+    },
+    {
+      "head": "Vom Können zum Wettbewerbsvorteil",
+      "body": [
+        "Eine geübte Disposition ist ein Erfolgspotenzial. Schafft sie in Wien kürzere und verlässlichere Zeitfenster als die Konkurrenz, entsteht eine Erfolgsposition. Ob daraus Erfolg wird, zeigen etwa treue Stammkunden und höhere Erträge. Die Innensicht (Resource-based View) sucht nach schwer nachahmbaren Ressourcen und Fähigkeiten. Die Außensicht (Market-based View) fragt nach attraktiven Märkten und einer dort erreichbaren Stellung.",
+        "Exzellente Logistik verbindet Zeit, Qualität und Kosten mit vier Fähigkeiten. Reaktionsfähigkeit hilft bei der unerwarteten Zusatzbestellung von heute. Agilität ermöglicht, bei dauerhaft anderen Nachfragezeiten das ganze Tourensystem rasch umzubauen. Schlankheit entfernt unnötige Schritte. Intelligenz heißt hier, Wissen über die Bedürfnisse der Gäste gezielt zu nutzen.",
+        "Du kannst Leistungen differenzieren, die Versorgung regionalisieren oder mit Partnern kooperieren. Prüfe die Ergebnisse technisch, wirtschaftlich, sozial und ökologisch. Eine schnellere Tour kann Zusatzumsatz bringen und zugleich Überstunden und Leerfahrten erhöhen. Erfasse deshalb auch die Zufriedenheit des Teams und die Umweltwirkungen von Herstellung, Gebrauch und Entsorgung. Unterscheide bei den Umweltzielen die Inputseite mit Energie- und Rohstoffeinsatz von der Outputseite mit Abfällen und Emissionen."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Vier Fragen an eine vermeintliche Verbesserung",
+        "rows": [
+          [
+            "Technisch",
+            "Wie viele einwandfreie Aufträge schafft die Anlage?"
+          ],
+          [
+            "Ökonomisch",
+            "Was kosten uns die termingerecht erledigten Aufträge?"
+          ],
+          [
+            "Sozial",
+            "Bleiben Schichten planbar und Aufgaben zumutbar?"
+          ],
+          [
+            "Ökologisch",
+            "Wie ändern sich Energieeinsatz, Emissionen und Abfälle?"
+          ]
+        ],
+        "note": "Eine bessere Teilkennzahl genügt für das Gesamturteil selten. Nenne den Zielkonflikt und lege deine Priorität offen."
+      },
+      "recall": [
+        "Ein Fahrer springt heute ein. Das Team plant morgen alle Touren neu. Was zeigt das?",
+        "Das Einspringen zeigt Reaktionsfähigkeit. Ein schneller, dauerhafter Umbau des Systems bei verändertem Bedarf zeigt Agilität."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Der scheinbar zu langsame Packtisch",
+    "lead": "Die Frühschicht meldet 720 fertig gepackte Sackerl in 40 verfügbaren Arbeitsstunden pro Woche. Tatsächlich wurde 32 Stunden gepackt. Der Tisch ist auf 25 Sackerl je genutzter Stunde ausgelegt. Das Hotel, für das die Schicht packt, braucht künftig 810 Sackerl pro Woche. Reicht der alte Tisch?",
+    "steps": [
+      [
+        "Soll und Ist trennen",
+        "Bei 32 Stunden Nutzung beträgt die Sollmenge 32 × 25 = 800 Sackerl. Aus 720 / 800 ergibt sich ein Leistungsgrad von 90 %. Die Schicht nutzt 32 / 40 = 80 % ihrer verfügbaren Zeit."
+      ],
+      [
+        "Stundenleistung prüfen",
+        "Pro verfügbarer Stunde schafft das Team 25 × 0,8 × 0,9 = 18 Sackerl. Pro tatsächlich genutzter Stunde sind es 25 × 0,9 = 22,5. Beide Werte stimmen für ihren jeweiligen Nenner."
+      ],
+      [
+        "Bedarf zurückrechnen",
+        "Bei gleichem Leistungsgrad brauchst du 810 / 22,5 = 36 genutzte Stunden. Die erforderliche Auslastung beträgt 36 / 40 = 90 %. Vier zusätzliche Einsatzstunden reichen rechnerisch aus."
+      ],
+      [
+        "Eine Ursache testen",
+        "Die Schicht wartet bisher acht Stunden auf freigegebene Packlisten. Liegen diese früher vor, lassen sich eventuell vier Stunden gewinnen. Prüfe im Versuch auch Fehlerquote und Belastung."
+      ]
+    ],
+    "result": "Der alte Tisch reicht bei 90 % Auslastung und 90 % Leistungsgrad genau aus. Mit 25 × 0,90 × 0,90 × 40 = 810 bleibt bei dieser Einsatzzeit kein Puffer.",
+    "transfer": "Hilft ein Tisch mit 30 Sackerl je Stunde bei den bisherigen Zeiten? Mit 32 × 30 × 0,90 = 864 reicht seine Leistung. Ob sich der Kauf lohnt, hängt vom Mehrertrag ab."
+  },
+  "terms": [
+    [
+      "Eignungswert",
+      "Nutzen, den die Eigenschaften eines Gutes für seinen vorgesehenen Zweck bieten."
+    ],
+    [
+      "Kapazitätsauslastung",
+      "Genutzte Kapazität geteilt durch verfügbare Kapazität im gleichen Zeitraum."
+    ],
+    [
+      "Leistungsgrad",
+      "Verhältnis von tatsächlichem Output zu Soll-Output bei gegebener Nutzungszeit."
+    ],
+    [
+      "Economic Value Added",
+      "Operatives Ergebnis nach Steuern abzüglich der Kosten des dafür eingesetzten Kapitals."
+    ],
+    [
+      "Erfolgspotenzial",
+      "Ressource oder Fähigkeit, aus der ein Betrieb einen Wettbewerbsvorteil entwickeln kann."
+    ],
+    [
+      "Erfolgsposition",
+      "Erreichter Vorteil gegenüber Wettbewerbern durch geringere Kosten oder höheren Kundennutzen."
+    ]
+  ],
+  "summary": [
+    "Transformation schafft Eignung, Transaktion die rechtliche und Transfer die tatsächliche Verfügbarkeit.",
+    "Sollrate × Auslastung × Leistungsgrad ergibt die Ist-Leistung je verfügbarer Zeiteinheit.",
+    "Reaktionsfähigkeit bewältigt die Ausnahme. Agilität erlaubt den raschen Umbau des Systems."
+  ]
+}

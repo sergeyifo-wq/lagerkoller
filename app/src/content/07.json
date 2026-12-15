@@ -1,0 +1,211 @@
+{
+  "id": 7,
+  "title": "Die Bestellung, die immer größer wird",
+  "short": "Supply Chain & Bullwhip",
+  "intro": "Beim Stadtfest verkaufen die Kaffeehäuser zehn Prozent mehr Gebäck. Die Backstube meldet der Mühle fast ein Drittel mehr Bedarf. Im nächsten Monat hat im Mehllager niemand mehr Platz für die Kaffeemaschine. Der Einkauf schwört, er habe nur für ein bisserl Sicherheit sorgen wollen.",
+  "problem": "Wie wächst eine kleine Änderung an der Kassa zur großen Schwankung bei den Vorlieferanten?",
+  "goals": [
+    "Das gemeinsame Leistungsziel einer Supply Chain an Schnittstellen zeigen.",
+    "Eine effiziente und eine reaktionsfähige Lieferkette begründet zuordnen.",
+    "Den Bullwhip-Effekt anhand von Zeitreihen erkennen und gezielt dämpfen."
+  ],
+  "pit": "Eine größere Bestellung in nur einer Woche beweist noch keinen Bullwhip-Effekt. Vergleiche die Schwankungen über mehrere gleich lange Perioden.",
+  "teach": "Im Flüsterspiel erzählt jede Person die Geschichte noch etwas dramatischer. In der Lieferkette kommt zur Nachricht oft der eigene Sicherheitszuschlag hinzu.",
+  "sections": [
+    {
+      "head": "Von der Abteilung zum Netzwerk",
+      "body": [
+        "Eine Supply Chain verbindet die Akteure, die zur Versorgung eines Endkunden beitragen. Die Mühle kauft Getreide bei mehreren Betrieben, die Bäckerei bezieht gleichzeitig Hefe und Butter, die Kaffeehäuser verkaufen auch fremde Waren. Schon beim Frühstück sieht die vermeintliche Kette wie ein verzweigtes Netzwerk aus.",
+        "Supply Chain Management koordiniert Güter-, Informations- und zugehörige Finanzflüsse über Unternehmensgrenzen hinweg. Die Idee entwickelte sich unter anderem aus der Zusammenarbeit von Handel und Herstellern. Wer seine Bestellung nur lokal optimiert, kann Lager- und Wartekosten auf den Partner verlagern. Am Ende leidet die Wettbewerbsfähigkeit der ganzen Kette.",
+        "Gemeinsame Planung braucht verlässliche Daten, Kommunikationsmöglichkeiten und Vertrauen. Der Wirt kann der Bäckerei die Zahl verkaufter Stück melden, statt ausschließlich die nächste Bestellung zu schicken. Dazu muss geklärt sein, ob Gratisproben und Retouren mitgezählt werden und wer die Kosten einer Reserve übernimmt. Eine Datenschnittstelle löst den Interessenkonflikt nicht von selbst."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Vom Getreide bis zum Gast",
+        "rows": [
+          [
+            "Landwirtschaft",
+            "Liefert Getreide und meldet erwartete Erntemengen."
+          ],
+          [
+            "Mühle",
+            "Legt den Mahlplan und die Liefermengen fest."
+          ],
+          [
+            "Backstube",
+            "Verbindet Rezept, Kapazität und Lieferzusagen."
+          ],
+          [
+            "Kaffeehaus",
+            "Erfasst den tatsächlichen Verkauf am Ende der Kette."
+          ]
+        ],
+        "note": "Die Ware fließt zum Gast. Absatzinformationen können den gesamten Weg zurück zur Mühle nehmen."
+      },
+      "recall": [
+        "Weshalb reicht ein gemeinsames IT-System nicht?",
+        "Die Partner brauchen gemeinsame Begriffe, Zuständigkeiten und einen Anreiz, zutreffende Daten zu melden."
+      ]
+    },
+    {
+      "head": "Was die Kette leisten soll",
+      "body": [
+        "Marktseitige Ziele beschreiben den Nutzen für Käufer und die Stellung der Kette gegenüber dem Wettbewerb. Eine Kundin will morgens frisches Gebäck zum passenden Preis. Unternehmensinterne Ziele betreffen Prognosegüte, Auslastung und Bestände. Weniger Umrüsten ist intern attraktiv, kann aber die verfügbare Vielfalt zur falschen Zeit einschränken.",
+        "Strategisch wählt das Netzwerk seine Partner, Technologien und dauerhaften Fähigkeiten. Taktisch entsteht ein mittelfristiger Mengen- und Kapazitätsplan. Operativ stimmen die Beteiligten die tatsächlichen Abrufe und Termine aufeinander ab. Die Planungsebenen greifen ineinander. Ein kurzfristiges Telefonat kann den langfristig fehlenden zweiten Lieferanten kaum herbeizaubern.",
+        "Zeit, Kosten, Qualität und Flexibilität können sich unterstützen oder konkurrieren. Fällt ein zweites Abtippen weg, sinken Fehler und Kosten gemeinsam. Ein zusätzlicher Liefertermin erhöht die zeitliche Flexibilität und kann die Auslastung senken. Für eine Bewertung prüfst du den Kundeneffekt und die veränderten Kosten bei allen betroffenen Partnern."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Lokale Ersparnis oder gemeinsamer Vorteil?",
+        "rows": [
+          [
+            "Einkauf",
+            "Ein großer Abruf spart 120 € Bestellaufwand."
+          ],
+          [
+            "Lager",
+            "Zusätzlicher Platz und Kapitalbindung kosten 85 €."
+          ],
+          [
+            "Filialen",
+            "Verderb durch die lange Lagerung kostet weitere 65 €."
+          ],
+          [
+            "Gesamte Kette",
+            "120 € − 85 € − 65 € = −30 € gegenüber kleinen Abrufen."
+          ]
+        ],
+        "note": "Erst die Summe der zusätzlichen Kosten und Einsparungen zeigt die Wirkung. Interne Verrechnungen nicht doppelt zählen."
+      },
+      "recall": [
+        "Was wäre hier die Aufgabe der taktischen Planung?",
+        "Abrufrhythmus, Kapazität und Bestandsziele gemeinsam für die kommende Periode festlegen."
+      ]
+    },
+    {
+      "head": "Die Lieferkette muss zum Produkt passen",
+      "body": [
+        "Standardisierte Produkte mit langem Lebenszyklus und stabiler Nachfrage erlauben eine relativ genaue Planung. Bei geringen Margen fallen überflüssige Bestände und teure Transporte stark ins Gewicht. Eine effiziente, schlanke Kette nutzt planbare Rhythmen und eine gute Auslastung. Die geforderte Verfügbarkeit bleibt verbindlich.",
+        "Bei innovativen Produkten mit kurzem Verkaufsfenster und unsicherer Nachfrage kann eine schnelle Reaktion wertvoller sein als der letzte Preisnachlass. Eine reaktionsfähige oder agile Kette hält Optionen offen. Kleine Anfangslose, kurzfristig verfügbare Kapazität und eine späte Festlegung der Variante begrenzen das Risiko, das Falsche auf Lager zu haben.",
+        "Ein Betrieb kann beides kombinieren. Die Backstube fertigt einen einheitlichen Grundteig in gut ausgelasteten Chargen. Erst nach den Abrufen entscheidet sie über besondere Füllungen. Der Übergang funktioniert nur, wenn das Fertigstellen nach dem Auftrag noch innerhalb der zugesagten Lieferzeit möglich ist. Verderblichkeit und unsichere Mengen sind dabei unterschiedliche Probleme."
+      ],
+      "visual": {
+        "type": "compare",
+        "title": "Zwei Produkte auf derselben Linie",
+        "rows": [
+          [
+            "Kaisersemmel",
+            "Stetiger Grundbedarf, geringe Marge, täglicher Rhythmus."
+          ],
+          [
+            "Planbare Versorgung",
+            "Routine nutzen und bekannte Spitzen vorplanen."
+          ],
+          [
+            "Festival-Kipferl",
+            "Kurzes Verkaufsfenster, unbekannte Variantenanteile."
+          ],
+          [
+            "Schnelle Reaktion",
+            "Basisteig vorbereiten und Füllung spät festlegen."
+          ]
+        ],
+        "note": "Ein Standardprodukt kann bei einem einmaligen Ereignis trotzdem eine flexible Reaktion verlangen."
+      },
+      "recall": [
+        "Warum nicht jede Variante auf Vorrat produzieren?",
+        "Hohe Unsicherheit führt zu Überhängen einzelner Sorten, während andere fehlen. Die gemeinsame Basis erhält Wahlfreiheit."
+      ]
+    },
+    {
+      "head": "Der Peitschenschlag in vier Schritten",
+      "body": [
+        "Beim Bullwhip-Effekt schwanken die Bestellmengen auf vorgelagerten Stufen stärker als der tatsächliche Endabsatz. Die Mühle beobachtet zum Beispiel die Bestellungen der Bäckerei. Diese enthalten neben dem erwarteten Verbrauch auch den Ausgleich eigener Bestandslücken und das Auffüllen von Reserven.",
+        "Probleme verstärken sich, wenn jede Stufe separat prognostiziert, Aufträge zeitlich bündelt oder aus Angst vor Knappheit zu viel bestellt. Verzögerte Informationen verführen zu erneuten Bestellungen, obwohl die erste Lieferung unterwegs ist. Treffen beide ein, folgt ein Bestellstopp. Überstunden, Leerlauf, Überbestand und Fehlmengen können sich abwechseln.",
+        "Ordne jeder Ursache eine Maßnahme zu. Gemeinsame Kassendaten verbessern die Prognosegrundlage. Kleinere regelmäßige Abrufe glätten Bündelungsspitzen. Sichtbare offene Bestellungen verhindern Doppelabrufe. Eine verlässliche Zuteilung bei Engpässen dämpft taktische Überbestellungen. Prüfe als Gegenwirkung, ob häufigere Abrufe neue Transportkosten erzeugen."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Warum das Signal an der Mühle so laut ist",
+        "rows": [
+          [
+            "Verkauf",
+            "Eine zusätzliche Reisegruppe hebt den Tagesabsatz."
+          ],
+          [
+            "Kaffeehaus",
+            "Der Wirt ergänzt zur Sicherheit noch einen Reservekorb."
+          ],
+          [
+            "Bäckerei",
+            "Die Backstube hält den ganzen Abruf für einen neuen Trend."
+          ],
+          [
+            "Mühle",
+            "Sie plant dafür Kapazität. Danach bricht der Abruf ein."
+          ]
+        ],
+        "note": "Vergleiche gleich lange Zeiträume in derselben Einheit. Rechne verschiedene Packungsgrößen vorab um."
+      },
+      "recall": [
+        "Warum schadet ein nicht sichtbarer Lieferauftrag?",
+        "Bei einer leeren Stellfläche wird oft erneut bestellt. Trifft beides ein, folgt ein Überhang mit späterer Bestellpause."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Viel Bewegung, gleich viel Absatz",
+    "lead": "Vier Wochen lang zählt Anna den Endabsatz in Kisten zu je 20 Stück. Die Reihe lautet 100, 110, 90, 100. Der Handel bestellt 100, 130, 70, 100 Kisten. Die auf dieselbe Einheit umgerechneten Bestellungen beim Vorlieferanten lauten 100, 160, 40, 100. Über alle vier Wochen geht keine Menge verloren.",
+    "steps": [
+      [
+        "Mittelwerte",
+        "Alle drei Reihen summieren sich auf 400 Kisten. Bei vier Wochen ergibt das jeweils 100 pro Woche. Ein Vergleich allein über den Mittelwert würde keinerlei Unterschied zeigen."
+      ],
+      [
+        "Spannweiten",
+        "Der Endabsatz schwankt um 110 − 90 = 20 Kisten. Die Handelsbestellungen haben eine Spannweite von 60, die Vorlieferantenreihe von 120. Das Signal schlägt stärker aus."
+      ],
+      [
+        "Streuung quantifizieren",
+        "Die mittleren quadrierten Abweichungen vom jeweiligen Mittel sind 50, 450 und 1.800 Kisten². Für den Handel ergibt sich etwa (0² + 30² + 30² + 0²) ÷ 4 = 450."
+      ],
+      [
+        "Richtig lesen",
+        "Das Verhältnis der Varianzen Handel zu Endabsatz ist 450 ÷ 50 = 9. Die Spannweite ist dagegen nur dreimal so groß. Sage immer, welche Messgröße du verwendest."
+      ]
+    ],
+    "result": "Die Zahlen zeigen Verstärkung, erklären aber die Ursache noch nicht. Anna überprüft zuerst, ob der Handel Verkauf und Reserve getrennt meldet.",
+    "transfer": "Bei konstantem Endabsatz lautet der Nenner der Varianzquote null. Zeige dann die einzelnen Reihen und beschreibe die Schwankung ohne Division."
+  },
+  "terms": [
+    [
+      "Supply Chain",
+      "Verbund der an der Versorgung des Endkunden beteiligten Stufen und ihrer Beziehungen."
+    ],
+    [
+      "Supply Chain Management",
+      "Unternehmensübergreifende Gestaltung und Koordination von Waren, Daten und zugehörigen Zahlungen."
+    ],
+    [
+      "Schlanke Lieferkette",
+      "Auf verlässliche, kosteneffiziente Abläufe bei relativ gut planbarer Nachfrage ausgerichtetes Netzwerk."
+    ],
+    [
+      "Agile Lieferkette",
+      "Netzwerk mit hoher Fähigkeit, auf kurzfristige Änderungen von Mengen oder Varianten zu reagieren."
+    ],
+    [
+      "Bullwhip-Effekt",
+      "Verstärkung der Schwankungen von Bestellungen in Richtung der vorgelagerten Lieferstufen."
+    ],
+    [
+      "Auftragsbündelung",
+      "Zeitliches Zusammenfassen einzelner Bedarfe zu größeren Bestellungen, oft zur Senkung fixer Kosten."
+    ]
+  ],
+  "summary": [
+    "Das Gesamtziel der Kette kann durch einzeln sinnvolle Entscheidungen verfehlt werden.",
+    "Stabiler Absatz begünstigt Effizienz. Unsichere Varianten erfordern Reaktionsmöglichkeiten.",
+    "Vergleiche Schwankungen über mehrere Perioden und verknüpfe jede Ursache mit einer Gegenmaßnahme."
+  ]
+}

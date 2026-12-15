@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagerkoller • Logistikmanagement</title>
+<meta name="theme-color" content="#f5f4ed">
+<style>@media screen{html{background:#f5f4ed}html[data-theme=dark]{color-scheme:dark;background:#101014}}</style>
+<script>
+// Pick the palette before the browser paints the first page, also offline.
+;(() => {
+  let choice
+  try { choice = localStorage.getItem('lagerkoller.theme') } catch {}
+  const dark = choice === 'system' ? matchMedia('(prefers-color-scheme: dark)').matches : choice !== 'light'
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+  if (dark) document.querySelector('meta[name=theme-color]').content = '#101014'
+})()
+</script>
+<meta name="description" content="Logistikmanagement mit 64 Memes, 16 Kapiteln, Cram-Modus, Arcade, Probeklausuren und interaktivem Lernbuch.">
+<link rel="icon" type="image/svg+xml" href="/marke.svg">
+</head>
+<body style="margin:0"><div id="root"></div><noscript>Für die interaktiven Übungen und das Spiel brauchst du JavaScript.</noscript><script type="module" src="/src/main.tsx"></script></body>
+</html>

@@ -1,0 +1,44 @@
+@media(max-width:1120px){
+ .wl .intro h1{font-size:clamp(42px,5.55vw,63px)}.wl .intro .btn{font-size:15px;padding-inline:15px}.wl .intro{padding-left:34px}.wl .catalog{grid-template-columns:repeat(3,1fr)}
+ .wl .learnmap{gap:14px;grid-template-columns:1fr 280px}.wl .selected>div{padding:18px}.wl .routegrid{min-height:473px}
+}
+@media(max-width:980px){
+ .wl{width:calc(100% - 50px)}
+ .wl .summaryline{gap:16px;padding:20px}.wl .summaryline a{gap:3px 8px;grid-template-columns:29px 1fr}.wl .summaryline svg:first-child{width:29px;height:29px}.wl .summaryline a.results svg:first-child{display:none}
+ .wl .academy{grid-template-columns:51% 49%}.wl .intro{padding:34px 0 39px 28px}.wl .poster{margin-left:-9%}
+ .wl .reading{gap:26px;grid-template-columns:200px minmax(0,1fr)}.wl .reading aside{position:static}.wl .reading article{padding:28px}.wl .lessonpic{margin:-28px -28px 25px}
+ .wl .lessonfig>div button{font-size:15px;padding:10px 12px}.wl .lessonfig{padding:20px}.wl .lessonfig.flow>div button{gap:10px;grid-template-columns:33px 1fr}.wl .lessonfig.flow b{grid-row:span 2}.wl .lessonfig.flow>div button:not(:last-child)::after{left:21px}
+ .wl .expressband{padding:30px 28px;gap:18px}.wl .expressband>svg{display:none}
+}
+@media(max-width:870px){
+ .wl .learnmap{grid-template-columns:1fr}.wl .routegrid{min-height:440px}.wl .selected{display:grid;grid-template-columns:40% 1fr}.wl .selected img{height:100%;border:0}.wl .intro .actions{gap:10px}.wl .intro .btn{padding-inline:13px;font-size:14px;gap:6px}
+ .wl .catalog{grid-template-columns:1fr 1fr}.wl .summaryline a.results{display:none}.wl .summaryline a:nth-child(3){border:0}.wl .summaryline{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:750px){
+ .wl{width:calc(100% - 32px);margin-bottom:36px}
+ .wl .academy{margin-top:19px;grid-template-columns:1fr}.wl .poster{grid-row:1;margin:0;height:clamp(178px,47vw,307px)}.wl .poster::after{background:linear-gradient(0deg,#f8edd3,transparent 11%)}.wl .poster img{object-position:center 55%}
+ .wl .intro{padding:18px 26px 28px}.wl .intro h1{margin:11px 0 13px;font-size:clamp(38px,7vw,53px)}.wl .intro h1 br{display:none}.wl .intro h1 em:before{content:' '}.wl .intro p{max-width:unset}.wl .intro .actions{margin-top:19px}.wl .intro .btn{font-size:15px;padding-inline:16px}.wl .intro .mini{margin-top:14px}
+ .wl .summaryline a{display:flex;flex-direction:column;text-align:center;align-items:center;font-size:12px;padding:0 6px}.wl .summaryline{gap:0;padding:16px 5px 14px;align-items:stretch;margin-top:12px}.wl .summaryline svg:first-child{width:23px;height:23px;margin-bottom:3px}.wl .summaryline a strong{font-size:23px}
+ .wl .sectiontop{padding:23px 0}.wl .linehead{margin:32px 0 15px}.wl .linehead .tag{font-size:14px}.wl .linehead h2{margin-top:5px}
+ .wl .reading{display:block;padding-top:18px}.wl .reading aside{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:18px;gap:10px}.wl .reading aside h3{display:none}.wl .reading aside>.tag{margin-top:0;font-size:14px}
+ .wl .pglist{width:100%;flex-direction:row;gap:4px;justify-content:space-between}.wl .pglist button{flex:1;justify-content:center;padding:6px 0;background:#eee8d8}.wl .pglist span{display:none}
+ .wl .sidecuts{border:0;padding:0;margin:0;width:100%;justify-content:center;gap:11px 19px;font-size:13px}.wl .sidecuts svg{width:16px}
+ .wl .reading article{padding:23px 21px}.wl .lessonpic{margin:-23px -21px 18px}.wl .expressband{align-items:flex-start;flex-direction:column;margin-top:30px}.wl .expressband a{margin:0}
+ .wl .reading article h1{font-size:clamp(29px,6.8vw,40px)}.wl .reading article>p,.wl .reading article>h3,.wl .reading article>ul{margin-top:15px}
+}
+@media(max-width:550px){
+ .wl .intro{padding:13px 19px 24px}.wl .intro h1{font-size:clamp(32px,9.7vw,48px);line-height:1.04}.wl .intro h1 br{display:block}.wl .intro p{font-size:15.5px}.wl .tag{font-size:15px}.wl .intro .btn{flex:auto;font-size:14px;padding-inline:10px}.wl .btn{padding:12px 16px;min-height:46px;font-size:15px}.wl .btn svg{width:17px}
+ .wl .actions{gap:12px}.wl .tabset{padding:3px;border-radius:10px}.wl .tabset button{font-size:13px;padding:7px 12px;min-height:36px}.wl .tabset svg{width:16px}
+ .wl .selected{display:block}.wl .selected img{max-height:185px;object-position:center 49%;height:auto}.wl .selected>div{padding:13px 19px 21px}
+ .wl .routegrid{min-height:382px}.wl .routegrid button b{width:39px;height:39px;font-size:18px;border-width:3px}.wl .routegrid button span{font-size:11px;padding:2px;max-width:100%;top:calc(38.2% + 24px);hyphens:auto}
+ .wl .legend{font-size:12px;gap:8px 12px}.wl .legend i{width:13px}
+ .wl .catalog{gap:12px;grid-template-columns:1fr}.wl .catalog a{display:grid;grid-template-columns:28% auto}.wl .catalog a>div{padding:14px}.wl .catalog a img{height:100%;max-height:100%}.wl .catalog h3{margin:4px 0 11px;font-size:19px}.wl .catalog a span{font-size:13px}.wl .catalog .tag{font-size:13px}
+ .wl .lessonfig,.wl .quizbox{margin:18px -9px;padding:15px 13px}.wl .lessonfig>div button{grid-template-columns:1fr;gap:5px}.wl .lessonfig:is(.compare,.grid)>div{grid-template-columns:1fr}.wl .lessonfig:is(.compare,.grid) button:nth-child(odd):last-child{grid-column:auto}
+ .wl .lessonfig.flow>div button{row-gap:3px}.wl .lessonfig figcaption,.wl .quizbox h3{font-size:20px}.wl blockquote{margin:19px 0}.wl .stepwise section{gap:12px}.wl .stepwise section>b{width:33px;height:33px;font-size:22px}.wl .stepwise h3{font-size:20px}
+ .wl .tip{padding:15px;gap:10px}.wl .tip svg{width:20px}.wl .readnav{margin-top:22px;gap:9px}.wl .readnav .btn{padding:10px 11px;font-size:14px}
+}
+@media(max-width:390px){.wl{width:calc(100% - 23px)}.wl .reading article{padding:19px 16px}.wl .lessonpic{margin:-19px -16px 18px}.wl .intro{padding-inline:15px}.wl .intro .btn{padding-inline:8px}.wl .intro .actions{gap:9px}.wl .routegrid button span{font-size:10px}.wl .summaryline a{font-size:11px}}
+@media print{.wl-nav,.wl-sub,.wl-foot,.wl .actions,.wl .btn,.wl .reading aside,.wl .jump,.wl .tabset{display:none!important}.wl{width:100%;margin:0}.wl .reading{display:block}.wl .panel,.wl .reading article{border:0;padding:0}.wl .lessonfig,.wl .quizbox,.wl blockquote{break-inside:avoid}body{background:white!important}}
+
+@media(min-width:751px){.wl .intro h1{font-size:clamp(41px,4.76vw,67px);line-height:1.02}.wl .intro h1 em{font-size:1.14em}.wl .poster img{object-position:77% 55%}}
+@media(max-width:550px),(min-width:871px) and (max-width:1000px){.wl .routegrid .longlabel{display:none}.wl .routegrid .shortlabel{display:block;hyphens:none;font-size:clamp(10.5px,2.7vw,12.5px)}}

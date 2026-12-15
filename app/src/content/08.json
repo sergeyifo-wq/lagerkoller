@@ -1,0 +1,211 @@
+{
+  "id": 8,
+  "title": "Zwei Betriebe, zwei Zeitfenster",
+  "short": "Fallstudien",
+  "intro": "Ein Kornspitz und ein Drucker haben erstaunlich viel gemeinsam. Beide können zur richtigen Zeit die Fabrik verlassen und am Ziel trotzdem wertlos sein. Dem einen fehlt die Frische, dem anderen das passende Kabel. Anna schaut sich zwei Fälle aus dem Lehrbuch an und sucht nach Unterschieden, die eine Entscheidung verändern.",
+  "problem": "Welche Arbeit muss vor der Bestellung erledigt sein und welche lässt sich bis danach offenhalten?",
+  "goals": [
+    "Bei „Der Mann“ Rohstoffbedarf, Auslöser und Verteilung verbinden.",
+    "Die Rolle von Kühne + Nagel bei Konfiguration und Service erläutern.",
+    "Eine Aussage aus dem Fall mit Mechanismus und Messgröße begründen."
+  ],
+  "pit": "Ein Filialabruf ist nicht automatisch ein Auftrag des Endkunden. Entscheidend ist, wessen tatsächliche Bestellung die betrachtete Fertigung auslöst.",
+  "teach": "Du kaufst eine Tasse und entscheidest erst bei der Übergabe, wessen Name auf die Schleife kommt. So kann dieselbe Tasse lange für verschiedene Besteller bereitstehen.",
+  "sections": [
+    {
+      "head": "Der Mann und die zwei Arten der Nachfrage",
+      "body": [
+        "Im BLP-Fall „Der Mann, der verwöhnt“ versorgt die Bäckerei eigene Filialen und externe Abnehmer. In einer eigenen Filiale soll Ware bereits vorhanden sein, wenn ein noch unbekannter Gast eintritt. Die Filiale meldet der Zentrale zwar eine Menge, diese beruht aber auf einer Absatzprognose. Vom Endkunden her betrachtet ist das eine Vorratsfertigung, also Make to Stock.",
+        "Verbindliche Aufträge von Wiederverkäufern können dagegen genau festlegen, was herzustellen ist. Diese Menge entsteht auftragsbezogen, also Make to Order. Die gleiche Produktionsanlage kann damit beide Logiken bedienen. Nenne in der Prüfung den Auftraggeber, den Zeitpunkt der Festlegung und das Risiko einer Abweichung.",
+        "Für die Beschaffung wird aus dem erwarteten Endproduktbedarf über die Rezepte der Zutatenbedarf. Neue Filialen und Verkaufsaktionen verändern die Prognose. Reserven bei haltbaren Rohstoffen helfen gegen kurzfristige Schwankungen. Enge Beziehungen zu Lieferanten sichern die benötigten Qualitäten. Mehr fertiges Gebäck zu lagern ist wegen der begrenzten Frische nur eingeschränkt möglich."
+      ],
+      "visual": {
+        "type": "compare",
+        "title": "Welches Signal löst die Arbeit aus?",
+        "rows": [
+          [
+            "Eigene Filiale",
+            "Sie schätzt, was Laufkundschaft morgen kaufen wird."
+          ],
+          [
+            "Risiko",
+            "Unverkaufte Ware oder ein leeres Regal vor Ladenschluss."
+          ],
+          [
+            "Großkunde",
+            "Er bestellt vorab eine genau bezeichnete Menge."
+          ],
+          [
+            "Risiko",
+            "Die zugesagte Menge muss rechtzeitig fertig werden."
+          ]
+        ],
+        "note": "Die Einordnung verändert sich mit der Systemgrenze. Nenne den Endkunden, auf den du dich beziehst."
+      },
+      "recall": [
+        "Wie wird aus der Absatzprognose der Mehlbedarf?",
+        "Menge je Gebäckart mit dem jeweiligen Mehlbedarf pro Stück multiplizieren und über alle Sorten summieren."
+      ]
+    },
+    {
+      "head": "Vom Ofen zur richtigen Filialkiste",
+      "body": [
+        "Im Fall werden unterschiedliche Zutaten zu vielen Gebäckarten kombiniert. Die Rohstoffe gelangen teilweise über Rohrleitungen zu ihrer Verwendung. Wagen für Backbleche und Fördertechnik verbinden die Arbeitsschritte. Ein an der Bearbeitungsfolge ausgerichtetes Layout verkürzt Wege, setzt aber eine gute Abstimmung der Stationen voraus.",
+        "Im Expedit, dem Versandbereich, werden die gebackenen Mengen auf Kundenplätze verteilt. Nach Auswahl einer Sorte zeigt das System je Platz die benötigte Stückzahl. Das Team zählt in die zugehörigen Kisten ein. Die Ware bewegt sich von einem gemeinsamen Artikelbestand zu vielen Aufträgen. Die Information bestimmt, welche Menge wohin gelangt.",
+        "Die historische Fallbeschreibung verbindet einen eigenen Fuhrpark mit zusätzlicher Transportkapazität bei Engpässen. Tourenplanung muss Frische, Termine und Fahrwege gemeinsam berücksichtigen. Auslastung allein wäre ein riskantes Ziel. Wer bis zum vollen Wagen wartet, kann den Frühstücksverkauf verpassen. Weniger Kilometer helfen ökologisch nur, wenn der neue Ablauf keine vermeidbaren Nachlieferungen auslöst."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Eine Sorte auf mehrere Aufträge verteilen",
+        "rows": [
+          [
+            "Auswahl",
+            "Das Team ruft im Verteilsystem die Sorte Semmel auf."
+          ],
+          [
+            "Information",
+            "Jeder Kundenplatz zeigt die angeforderte Menge an."
+          ],
+          [
+            "Material",
+            "Die entsprechende Anzahl gelangt in die markierte Kiste."
+          ],
+          [
+            "Kontrolle",
+            "Die fertigen Aufträge werden geprüft und verladen."
+          ]
+        ],
+        "note": "Die Anzeige kann Zählfehler senken. Ein falscher Mengenstammsatz verteilt den Fehler jedoch sehr zuverlässig."
+      },
+      "recall": [
+        "Welche zwei Kennzahlen passen zusammen?",
+        "Zum Beispiel der Anteil korrekt kommissionierter Positionen und der Anteil fristgerechter Zustellungen."
+      ]
+    },
+    {
+      "head": "Kühne + Nagel und die letzte Variante",
+      "body": [
+        "Im zweiten BLP-Fall übernimmt Kühne + Nagel am Standort Duisburg Aufgaben für einen Druckerhersteller. Die Zusammenarbeit geht über Lagerung und Versand hinaus. Als Kontraktlogistiker übernimmt der Anbieter auf den Kunden zugeschnittene Abläufe im Rahmen einer längerfristigen Vereinbarung.",
+        "Zur Endkonfiguration zählen im Fall unter anderem länderspezifische Beschriftungen, passende Handbücher und Stromkabel. Bei der Lokalisierung erhält ein Grundprodukt seine Marktausführung. Kitting bündelt passende Teile zu einem Set. Beide sind Beispiele für Value Added Services, weil der Dienstleister an der nutzbaren Marktausführung mitwirkt.",
+        "Eine späte Variantenbildung, auch Postponement genannt, hält den Grundbestand länger für mehrere Absatzmärkte verfügbar. Dafür müssen die richtigen Ergänzungsteile, Daten und qualifizierten Beschäftigten kurzfristig bereitstehen. Im Fall schwankt das Versandvolumen erheblich. Flexible Linien und anpassbare Personaleinsätze helfen, Spitzen aufzufangen. Ein fehlendes Kabel kann trotzdem die gesamte Sendung aufhalten."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Aus einem Grundgerät wird eine Landesversion",
+        "rows": [
+          [
+            "Bestand",
+            "Gleichartige Grundgeräte stehen noch mehreren Märkten offen."
+          ],
+          [
+            "Auftrag",
+            "Zielmarkt und Ausführung werden verbindlich gemeldet."
+          ],
+          [
+            "Konfiguration",
+            "Kabel, Dokumentation und Beschriftung zuordnen."
+          ],
+          [
+            "Freigabe",
+            "Gerät, Bestandteile und Versanddaten gemeinsam prüfen."
+          ]
+        ],
+        "note": "Die Vielfalt verschwindet nicht. Sie entsteht später und verlangt dann eine zuverlässige, schnelle Endstufe."
+      },
+      "recall": [
+        "Warum kann späteres Festlegen Bestand reduzieren?",
+        "Eine gemeinsame Basis kann noch für unterschiedliche Nachfragen genutzt werden. Das senkt das Risiko falscher Fertigvarianten."
+      ]
+    },
+    {
+      "head": "Was als perfekte Lieferung zählt",
+      "body": [
+        "Im Druckerfall legt ein Service Level Agreement, kurz SLA, die vereinbarte Leistung und deren Messung fest. Zur perfekten Auftragserfüllung gehören mehrere gleichzeitig erfüllte Merkmale wie Termin, Vollständigkeit, unversehrter Zustand und stimmige Dokumentation. Ein pünktlicher Lkw mit einer falschen Sprachversion verfehlt das Gesamtziel.",
+        "Unterscheide pünktliche und perfekte Aufträge. Aus getrennten Reklamationszahlen ist oft unbekannt, wie viele Aufträge mehrere Fehler gleichzeitig hatten. Addierst du alle Fehlermeldungen, zählst du solche Aufträge mehrfach. Multiplizieren einzelner Erfolgsquoten wäre ohne Annahmen über ihre Abhängigkeit ebenso problematisch. Prüfe deshalb Auftrag für Auftrag.",
+        "In beiden Lehrbuchfällen verbinden Auftragsdaten die physische Arbeit mit der Kontrolle. In der Bäckerei drängt die kurze Verkaufszeit. Beim Drucker kann eine späte kundenspezifische Ergänzung den Bestand an Varianten begrenzen. Eine starke Fallantwort nennt den beobachteten Sachverhalt, erklärt die Wirkung und benennt die Grenze des Vorteils."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Vergleich entlang derselben Kriterien",
+        "rows": [
+          [
+            "Zeitdruck",
+            "Frische am Morgen gegenüber Versand nach Endkonfiguration."
+          ],
+          [
+            "Risiko",
+            "Verderb gegenüber falscher oder fehlender Variante."
+          ],
+          [
+            "Daten",
+            "Filialmenge je Artikel gegenüber Zielmarkt je Gerät."
+          ],
+          [
+            "Messung",
+            "Termintreue und Restmenge gegenüber perfekten Aufträgen."
+          ]
+        ],
+        "note": "Ein SLA braucht festgelegte Auswertungsregeln, einen Zeitraum und eine eindeutig bestimmte Grundgesamtheit."
+      },
+      "recall": [
+        "Warum kann die perfekte Quote nie höher als die Pünktlichkeit sein?",
+        "Wenn Pünktlichkeit zwingend dazugehört, ist jeder perfekte Auftrag auch pünktlich. Die Umkehrung gilt nicht."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Zwei Fehler auf demselben Lieferschein",
+    "lead": "Eigener Übungsfall mit 200 Aufträgen. Sechs sind verspätet, fünf haben die falsche Ausstattung und drei gehören zu beiden Gruppen. Alle übrigen Merkmale sind erfüllt. Vertraglich müssen mindestens 95 % aller Aufträge perfekt sein. Die Disposition zählt zunächst elf schlechte Aufträge.",
+    "steps": [
+      [
+        "Fehlergruppen trennen",
+        "Von den sechs verspäteten Aufträgen haben drei zusätzlich die falsche Ausstattung. Damit sind drei nur verspätet. Von fünf falsch ausgestatteten bleiben zwei nur falsch ausgestattet."
+      ],
+      [
+        "Vereinigung bilden",
+        "Drei nur verspätete, zwei nur falsch ausgestattete und drei doppelt fehlerhafte Aufträge ergeben acht mangelhafte. Kurz gerechnet sind das 6 + 5 − 3 = 8 Aufträge."
+      ],
+      [
+        "Erfüllung messen",
+        "200 − 8 = 192 perfekte Aufträge. 192 ÷ 200 × 100 = 96 %. Pünktlich waren sogar 194 von 200, also 97 %. Für das SLA zählt die strengere gemeinsame Bedingung."
+      ],
+      [
+        "Spielraum ermitteln",
+        "95 % von 200 verlangen mindestens 190 perfekte Aufträge. Zwei weitere bisher perfekte Aufträge dürften ausfallen. Ein dritter zusätzlicher Ausfall würde die Quote auf 94,5 % drücken."
+      ]
+    ],
+    "result": "96 % erfüllen das vereinbarte Minimum um einen Prozentpunkt. Das bloße Addieren der Fehler hätte eine falsche Vertragsverletzung nahegelegt.",
+    "transfer": "Wenn alle sechs verspäteten Aufträge pünktlich werden, bleiben fünf falsch ausgestattete übrig. Dann sind 195 ÷ 200 = 97,5 % perfekt."
+  },
+  "terms": [
+    [
+      "Make to Stock",
+      "Fertigung im Vorgriff auf erwartete Käufe, mit Absatzrisiko für den Vorrat."
+    ],
+    [
+      "Make to Order",
+      "Fertigung, die ein verbindlicher Kundenauftrag auslöst."
+    ],
+    [
+      "Expedit",
+      "Bereich, in dem Aufträge zum Versand vorbereitet und für die Auslieferung bereitgestellt werden."
+    ],
+    [
+      "Kontraktlogistik",
+      "Längerfristige Übernahme kundenspezifisch abgestimmter logistischer Aufgaben durch einen Dienstleister."
+    ],
+    [
+      "Value Added Services",
+      "Zusätzliche Leistungen, die den Kundennutzen erweitern, etwa das Zusammenstellen eines verkaufsfertigen Sets."
+    ],
+    [
+      "Service Level Agreement",
+      "Vereinbarung über die geforderte Dienstleistungsqualität und die Art ihrer Messung."
+    ]
+  ],
+  "summary": [
+    "Der Mann verbindet Prognosen für Filialen mit auftragsbezogener Fertigung für Großkunden.",
+    "Die Druckervariante entsteht spät. Das setzt passende Daten, Teile und freie Kapazität voraus.",
+    "Perfekte Aufträge erfüllen alle Kriterien gleichzeitig. Zähle jeden fehlerhaften Auftrag nur einmal."
+  ]
+}

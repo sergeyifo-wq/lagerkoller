@@ -1,0 +1,127 @@
+/* Evening shifts. The ticket, city and ledger use the same colours. */
+@media screen{
+ html[data-theme=dark] .kco{
+  --kc-ink:var(--ink);--kc-cream:var(--page);--kc-paper:var(--paper);--kc-teal:var(--teal);
+  --kc-red:var(--red);--kc-tint:var(--mint);--kc-gold:var(--gold);--kc-rule:var(--rule);
+  --kc-mute:var(--soft);--kc-shade:0 4px 0 #020d1666;--kc-stroke:#65818b;
+ }
+ html[data-theme=dark] .kco :focus-visible{outline-color:var(--gold)}
+ html[data-theme=dark] .kco .kc-brand>span{background:#264353;box-shadow:inset 0 0 0 1px #486473}
+ html[data-theme=dark] .kco .kc-button{border-color:var(--kc-stroke)}
+ html[data-theme=dark] .kco .kc-button.is-selected{background:#295060;color:var(--ink);border-color:#6b9b9d}
+ html[data-theme=dark] .kco .kc-primary{background:var(--tomato);color:#fffdf7;box-shadow:0 4px 0 #752218}
+ html[data-theme=dark] .kco .kc-world{background:#172d40;border-color:var(--rule)}
+ html[data-theme=dark] .kco .kc-pin>span{background:#0d2435;color:#fff4d9;border-color:#96b9c9}
+ html[data-theme=dark] .kco .kc-pin>span::before{border-color:#96b9c9}
+ html[data-theme=dark] .kco .kc-pin.is-active>span{background:#ba392a;color:white;border-color:#ffcf95}
+ html[data-theme=dark] .kco .kc-pin.is-active>span::before{border-color:#ffcf95}
+ html[data-theme=dark] .kco .kc-pin.is-open>span{background:var(--gold);color:var(--onbright);border-color:#fff1cc}
+ html[data-theme=dark] .kco .kc-pin.is-open>span::before{border-color:#fff1cc}
+ html[data-theme=dark] .kco .kc-bubble{background:#0e2230;border-color:var(--edge);box-shadow:0 5px 16px #04101ab3}
+ html[data-theme=dark] .kco .kc-goals{background:var(--under)}
+ html[data-theme=dark] .kco .kc-ticket{border-color:var(--rule)}
+ html[data-theme=dark] .kco .kc-ticket::before{
+  background:repeating-linear-gradient(112deg,#bb4133 0 15px,#efc384 15px 29px);
+  border-color:#493229
+ }
+ html[data-theme=dark] .kco .kc-report::before{background:repeating-linear-gradient(112deg,#168577 0 15px,#a0d4c3 15px 29px)}
+ html[data-theme=dark] .kco .kc-facts{background:var(--under)}
+ html[data-theme=dark] .kco .kc-facts>div+div::before{background:var(--rule)}
+ html[data-theme=dark] .kco .kc-facts>div.is-neck{background:#503b23;color:var(--gold)}
+ html[data-theme=dark] .kco .kc-facts dt{color:var(--soft)}
+ html[data-theme=dark] .kco .kc-facts .is-neck dt{color:#ffdc95}
+ html[data-theme=dark] .kco .kc-options button{background:var(--raised);border-color:var(--kc-stroke)}
+ html[data-theme=dark] .kco .kc-options button[aria-pressed=true],
+ html[data-theme=dark] .kco .kc-switch[aria-checked=true] span{background:#11665f;color:#fafffc;border-color:var(--teal)}
+ html[data-theme=dark] .kco .kc-slider button{border-color:var(--edge);background:var(--under)}
+ html[data-theme=dark] .kco .kc-slider input::-webkit-slider-thumb{border-color:var(--onbright)}
+ html[data-theme=dark] .kco .kc-slider input::-moz-range-thumb{border-color:var(--onbright)}
+ html[data-theme=dark] .kco .kc-tabs,
+ html[data-theme=dark] .kco .kc-forecast,
+ html[data-theme=dark] .kco .kc-reads{border-color:#64818b}
+ html[data-theme=dark] .kco .kc-tabs button:not([aria-pressed=true]),
+ html[data-theme=dark] .kco .kc-volume small{color:var(--soft)}
+ html[data-theme=dark] .kco .kc-stamp.is-caution,
+ html[data-theme=dark] .kco .kc-award:not(.is-gold),
+ html[data-theme=dark] .kco .kc-results .is-short :is(svg,b),
+ html[data-theme=dark] .kco .kc-wave div span+span{color:var(--red)}
+ html[data-theme=dark] .kco .kc-bookline{color:#b5eee7}
+ html[data-theme=dark] .kco .kc-panel{border-color:var(--kc-stroke);box-shadow:0 14px 80px #040d19ae}
+ html[data-theme=dark] .kco .kc-panel::backdrop{background:#040d18cc}
+ html[data-theme=dark] .kco .kc-bonus{background:var(--ochre)}
+ html[data-theme=dark] .kco .kc-how li::before{color:var(--onbright)}
+ html[data-theme=dark] .kco .kc-shifts button:not(.is-here){border-color:var(--kc-stroke);background:var(--under)}
+ html[data-theme=dark] .kco .kc-shifts button>span:first-child{color:var(--onbright);background:var(--gold)}
+ html[data-theme=dark] .kco .kc-tree div span{background:#2b4859;color:#fff5da}
+ html[data-theme=dark] .kco .kc-track{background:var(--rule)}
+ html[data-theme=dark] .kco .kc-volume>div:nth-of-type(even) .kc-track i{background:var(--chart-4)}
+ html[data-theme=dark] .kco .kc-jump{color:var(--ink)}
+ html[data-theme=dark] .kco .kc-jump>b{color:var(--onbright)}
+ html[data-theme=dark] .kco .kc-replay{background:var(--gold);color:var(--onbright)}
+ @media(hover:hover){
+  html[data-theme=dark] .kco .kc-primary:hover{background:#aa3226}
+  html[data-theme=dark] .kco .kc-button:not(.is-selected):hover,
+  html[data-theme=dark] .kco .kc-slider button:not(:disabled):hover,
+  html[data-theme=dark] .kco .kc-shifts button:hover,
+  html[data-theme=dark] .kco .kc-options button[aria-pressed=false]:hover{background:var(--hover);border-color:var(--soft)}
+  html[data-theme=dark] .kco .kc-goals:hover{background:#193e51}
+  html[data-theme=dark] .kco .kc-bookline:hover{background:#245458}
+ }
+}
+
+/* Fixed geometry and animated transport remain independent of the lighting. */
+.kc-nightlight{display:none}
+@media screen{
+ html[data-theme=dark] .kc-city{
+  --town-canal:#19516a;
+  --town-water:#1f6676;
+  --town-current:#5d9ba4;
+  --town-riverwall:#112c44;
+  --town-court:#32475b;
+  --town-periphery:#21384e;
+  --town-park:#153d43;
+  --town-grass:#214c50;
+  --town-lane:#466174;
+  --town-street:#536c7d;
+  --town-pavement:#30485e;
+  --town-paint:#9eb4b4;
+  --town-path:#507876;
+  --town-rail:#22394b;
+  --town-tree:#103642;
+  --town-foliage:#237165;
+  --town-leaf:#539681;
+  --town-ochre:#c98841;
+  --town-brick:#7d514d;
+  --town-roof-1:#944943;
+  --town-roof-2:#702f36;
+  --town-roof-3:#204957;
+  --town-roof-edge:#442e3b;
+  --town-wall-a:#657991;
+  --town-wall-b:#7993a1;
+  --town-wall-c:#a9745e;
+  --town-wall-d:#4b667a;
+  --town-wall-shade:#3b4e67;
+  --town-wall-shadow:#583f46;
+  --town-trim:#23394f;
+  --town-shadow:#081926;
+  --town-yard:#4b5260;
+  --town-storefront:#bb8757;
+  --town-store-shade:#815342;
+  --town-cafe:#c29e76;
+  --town-mill:#8b9daa;
+  --town-mill-shade:#4b627b;
+  --town-bulbs:#ffd287;
+  --town-spire:#b29574;
+  --town-spire-side:#73574e;
+  --town-frame:#15293c;
+  --town-glass:#ffd890;
+  --town-wheel:#f9a659;
+  --town-wheel-frame:#9aa8b2;
+  --town-plaza:#325967;
+  --town-dome:#267272;
+  --town-cornice:#a6b0b3;
+  --town-inbound:#66ead2;--town-outbound:#ff9579;--town-alt:#a4d5ff;--town-route:#0c2435;
+ }
+ html[data-theme=dark] .kc-asleep{--town-glass:#30475a}
+ html[data-theme=dark] .kc-nightlight{display:inline}
+}

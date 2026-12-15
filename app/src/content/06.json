@@ -1,0 +1,211 @@
+{
+  "id": 6,
+  "title": "Was zwischen zwei Stempeln passiert",
+  "short": "Prozessmanagement",
+  "intro": "Die Uhr am Packtisch zeigt sechs Minuten Arbeit pro Kiste. Im System stehen 54 Minuten vom Backofen bis zur Abfahrt. Toni tippt auf einen Tippfehler. Anna nimmt einen Korb in die Hand und geht den Weg ab. Den längsten Teil des Vormittags verbringt sie vor einer geschlossenen Tür.",
+  "problem": "Wie findest du die verlorene Zeit und welche Art von Veränderung lohnt sich?",
+  "goals": [
+    "Einen Geschäftsprozess vom Auslöser bis zum Kundenergebnis gliedern.",
+    "Durchlaufzeit, Durchsatz und Bestand miteinander verknüpfen.",
+    "Zwischen Kaizen und radikalem Neuentwurf entscheiden und den Wandel begleiten."
+  ],
+  "pit": "Bearbeitungszeit ist nur ein Teil der Durchlaufzeit. Wer die schnellste Station noch schneller macht, kann sogar mehr wartende Ware erzeugen.",
+  "teach": "Folge einem einzigen Korb. Stell bei jedem Halt zwei Fragen. Was verändert sich für den Kunden? Was würde wirklich passieren, wenn dieser Schritt entfiele?",
+  "sections": [
+    {
+      "head": "Die Prozesslandkarte lesen",
+      "body": [
+        "Ein Geschäftsprozess verbindet Tätigkeiten, die aus einem definierten Input ein Ergebnis für einen internen oder externen Kunden erzeugen. Das Flussobjekt kann ein Korb, eine Bestellung oder eine Reklamation sein. Der Prozess braucht einen Auslöser, einen Abschluss und eine verantwortliche Person, die Übergaben im Blick behält.",
+        "Kernprozesse erzeugen unmittelbar die am Markt angebotene Leistung. Unterstützungsprozesse stellen die dafür benötigten Voraussetzungen her. Managementprozesse setzen Ziele und steuern die Organisation. Der Transport ist für ein Transportunternehmen Kernleistung. Derselbe Transport kann als innerbetrieblicher Zubringerdienst eine unterstützende Rolle haben.",
+        "In einer Prozesslandkarte siehst du die Zusammenhänge der wichtigsten Abläufe. Beim Hineinzoomen zerlegst du einen Hauptprozess in Varianten, Teilprozesse und einzelne Aktivitäten. Die Variante „Eilauftrag“ kann andere Prüfschritte haben als die reguläre Lieferung. Wähle die Tiefe nach dem Problem. Für eine falsche Adresse hilft es, genau den Schritt zu betrachten, der das Etikett erzeugt."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Vom Kundenwunsch bis zum Etikett",
+        "rows": [
+          [
+            "Hauptprozess",
+            "Einen Frühstücksauftrag erfüllen."
+          ],
+          [
+            "Variante",
+            "Eilauftrag mit einer abweichenden Lieferadresse."
+          ],
+          [
+            "Teilprozess",
+            "Die Sendung für die Tour bereitstellen."
+          ],
+          [
+            "Aktivität",
+            "Das Adressetikett aus dem bestätigten Auftrag drucken."
+          ]
+        ],
+        "note": "Die Prozesslandkarte ordnet Zusammenhänge. Ein detaillierter Ablaufplan zeigt Reihenfolge und Entscheidungen."
+      },
+      "recall": [
+        "Ist eine IT-Abteilung automatisch ein Unterstützungsprozess?",
+        "Eine Abteilung ist eine Organisationseinheit. Ordne konkrete Abläufe nach ihrem Beitrag zur Marktleistung ein."
+      ]
+    },
+    {
+      "head": "Zeit, Qualität, Kosten und Flexibilität",
+      "body": [
+        "Durchlaufzeit ist die verstrichene Zeit vom definierten Eintritt bis zum Austritt eines Objekts. Dazu gehören Bearbeiten, Transportieren, Prüfen und Warten. Durchsatz ist die Zahl fertiger Einheiten pro Zeit. Bestand bezeichnet alle Einheiten innerhalb derselben Grenze, auch jene, die gerade in Arbeit sind.",
+        "Das Gesetz von Little verknüpft langfristige Mittelwerte in einem stabilen System. Mittlerer Bestand = mittlerer Durchsatz × mittlere Durchlaufzeit. Bei 24 Körben pro Stunde und 45 Minuten im System sind es 24 × 0,75 = 18 Körbe. Die Einheiten müssen sich kürzen. Eine Momentaufnahme im wachsenden Frühstau ersetzt solche Durchschnittswerte nicht.",
+        "Zeit ist eines von vier Kriterien. Kosten je Auftrag zeigen den Verbrauch bewerteter Ressourcen. Reklamationen oder Erstfehlerquoten messen Qualitätsaspekte. Flexibilität zeigt sich etwa an der kurzfristig ohne Terminverlust möglichen Zusatzmenge. Eine Verbesserung muss die relevante Dimension stärken, ohne wichtige Nebenbedingungen zu verletzen."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Zeitaufteilung eines einzelnen Korbs",
+        "rows": [
+          [
+            "Bearbeitung",
+            "6 Minuten zum Sortieren und Packen"
+          ],
+          [
+            "Transport und Prüfung",
+            "4 Minuten Weg + 2 Minuten Kontrolle"
+          ],
+          [
+            "Warten",
+            "42 Minuten vor der noch verschlossenen Ladetür"
+          ],
+          [
+            "Durchlaufzeit",
+            "6 + 4 + 2 + 42 = 54 Minuten"
+          ]
+        ],
+        "note": "Das Warten macht 42 ÷ 54 ≈ 77,8 % aus. Die halbe Packzeit spart dagegen höchstens drei Minuten."
+      },
+      "recall": [
+        "Wie lange bleibt ein Auftrag bei 15 offenen Fällen und 5 Abschlüssen je Stunde?",
+        "Bei stabilem Betrieb im Mittel 15 ÷ 5 = 3 Stunden, sofern beide Messungen dieselbe Grenze verwenden."
+      ]
+    },
+    {
+      "head": "Lean aus Sicht des Kunden",
+      "body": [
+        "Lean Management beginnt bei dem Wert, den der Kunde erwartet. Zeichne den Wertstrom vom Auftrag bis zur Übergabe. Unterscheide Nutzen stiftende Schritte, derzeit notwendige Tätigkeiten ohne direkten Kundenwert und vermeidbare Arbeit. Dann gestalte einen möglichst gleichmäßigen Fluss, orientiere die Freigabe am Verbrauch und verbessere den Ablauf laufend.",
+        "Das Backen verändert den Teig so, wie es der Käufer wünscht. Eine nötige interne Freigabe kann eine Scheinleistung oder Muda Typ I sein. Sie erzeugt keinen unmittelbaren Nutzen, bleibt unter den gegebenen Bedingungen erforderlich. Eine doppelte Eingabe derselben Adresse ohne zusätzlichen Kontrollwert ist eine Blindleistung oder Muda Typ II.",
+        "Suche typische Quellen von Verschwendung wie Überproduktion, Bestände, Transporte, unnötige Bewegungen, Warten, überflüssige Bearbeitung und Fehler. Frage nach der Ursache. Vor einem Engpass wächst der Stapel oft durch zu frühe Freigabe. Ein besserer Takt kann mehr bewirken als ein zusätzliches Regal. Eine vorgeschriebene Kontrolle bleibt dagegen erhalten, solange ihr Zweck anders nicht gesichert ist."
+      ],
+      "visual": {
+        "type": "compare",
+        "title": "Wertstromanalyse am Packtisch",
+        "rows": [
+          [
+            "Wertschöpfung",
+            "Die bestellte Mischung für das Frühstück zusammenstellen."
+          ],
+          [
+            "Scheinleistung",
+            "Eine notwendige interne Chargenprüfung dokumentieren."
+          ],
+          [
+            "Blindleistung",
+            "Eine bereits erfasste Nummer grundlos erneut abtippen."
+          ],
+          [
+            "Verbesserung",
+            "Chargendaten einmal erfassen und zur Kontrolle weiterreichen."
+          ]
+        ],
+        "note": "Wert ergibt sich aus dem Auftrag. Bei einem Prüfdienst kann die Kontrolle selbst die verkaufte Leistung sein."
+      },
+      "recall": [
+        "Welche Verschwendung beseitigt ein gemeinsamer Datensatz?",
+        "Er vermeidet Doppelarbeit und vermindert Übertragungsfehler, sofern die Daten stimmen."
+      ]
+    },
+    {
+      "head": "Kleine Schritte oder neuer Ablauf?",
+      "body": [
+        "Kaizen verbessert den bestehenden Ablauf laufend mit kleinen, überprüfbaren Änderungen. Beschäftigte testen etwa eine griffgünstige Reihenfolge der Behälter. Business Process Reengineering, kurz BPR, hinterfragt den Ablauf grundsätzlich. Statt drei Freigabestellen zu beschleunigen, könnte ein verbindlicher digitaler Auftrag die bisherige Freigabekette ersetzen.",
+        "Ein Neuentwurf eignet sich besonders bei strukturellen Brüchen, trägt aber höhere Umstellungsrisiken. Kaizen nutzt Erfahrungswissen und ermöglicht kurze Lernzyklen. Beides kann zusammenwirken. Nach dem Neuentwurf verbessern die Teams das System mit kleinen Experimenten weiter. Wähle anhand der Problemursache und begründe den Aufwand.",
+        "Change Management sichert die Umsetzung. In der Initialisierung klärst du den Bedarf. In der Konzeption bestimmst du Ziele und Vorgehen. Mobilisierung schafft Bereitschaft und Fähigkeiten. Umsetzung erprobt und realisiert den neuen Ablauf. Verstetigung verankert ihn in Schulung, Verantwortungen und Alltag. Ein beschlossener Prozess verändert allein noch keine Gewohnheit."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Vom langen Warten zur neuen Routine",
+        "rows": [
+          [
+            "Initialisierung",
+            "Wartezeiten sichtbar machen und Verantwortliche gewinnen."
+          ],
+          [
+            "Konzeption",
+            "Ein Zeitfenster je Tour planen und am Zielwert messen."
+          ],
+          [
+            "Mobilisierung",
+            "Mit dem Frühdienst den Ablauf üben und Einwände prüfen."
+          ],
+          [
+            "Umsetzen und verstetigen",
+            "Pilot fahren, Fehler beheben, Regel fest in die Schicht nehmen."
+          ]
+        ],
+        "note": "Die letzten beiden Phasen haben eigene Ziele. Der Pilot beweist Machbarkeit, die Routine sichert Dauerhaftigkeit."
+      },
+      "recall": [
+        "Wann wäre BPR einem schnelleren Formular vorzuziehen?",
+        "Wenn unnötige Freigabestellen die Verzögerung verursachen und eine neue Zuständigkeitsregel sie ersetzen kann."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Die Ladetür bekommt einen Termin",
+    "lead": "Im Versand verlassen langfristig 30 Körbe pro Stunde den Betrieb. Ein Korb benötigt im Mittel 54 Minuten. Ein Pilot öffnet die Tür passend zur Bereitstellung. Das Warten sinkt von 42 auf 18 Minuten. Die übrigen Schritte, der Durchsatz und die Qualitätsprüfung bleiben unverändert.",
+    "steps": [
+      [
+        "Istzustand berechnen",
+        "54 Minuten sind 0,9 Stunden. Mit Little ergeben sich 30 Körbe/h × 0,9 h = 27 Körbe innerhalb der Prozessgrenze. Das ist der Mittelwert über viele vergleichbare Schichten."
+      ],
+      [
+        "Neue Zeit ableiten",
+        "Die unveränderten Schritte brauchen zusammen 12 Minuten. Mit 18 Minuten Warten ergeben sich 30 Minuten. Die Verkürzung beträgt 24 ÷ 54 × 100 = 44,44 % der Ausgangszeit."
+      ],
+      [
+        "Bestand nachrechnen",
+        "30 Minuten sind eine halbe Stunde. Bei konstanten 30 Körben/h sinkt der mittlere Bestand auf 15 Körbe. Es befinden sich durchschnittlich zwölf Körbe weniger im Ablauf."
+      ],
+      [
+        "Gegenprobe organisieren",
+        "Prüfe in der Folgewoche auch Fehlverladungen und Personalkosten. Schiebt das Team die Schlange nur vor den erfassten Eingang, muss die Prozessgrenze weiter nach vorne."
+      ]
+    ],
+    "result": "Die Kisten fließen schneller, die Zahl je Stunde bleibt im Modell gleich. Ein geringerer Bestand ist noch kein Beweis für mehr Durchsatz.",
+    "transfer": "Bei 36 Körben pro Stunde und 30 Minuten mittlerer Zeit lägen 18 Körbe im System. Die frühere Bestandssenkung schrumpft um drei Körbe."
+  },
+  "terms": [
+    [
+      "Geschäftsprozess",
+      "Verknüpfte Tätigkeiten mit definiertem Auslöser und Ergebnis für einen Empfänger."
+    ],
+    [
+      "Durchlaufzeit",
+      "Gesamte verstrichene Zeit eines Objekts zwischen festgelegtem Eintritt und Austritt."
+    ],
+    [
+      "Durchsatz",
+      "Anzahl fertiggestellter Flusseinheiten pro Zeiteinheit."
+    ],
+    [
+      "Gesetz von Little",
+      "Im stabilen System entspricht der mittlere Bestand dem Durchsatz mal mittlerer Durchlaufzeit."
+    ],
+    [
+      "Kaizen",
+      "Kontinuierliche Verbesserung des bestehenden Ablaufs in kleinen Schritten."
+    ],
+    [
+      "BPR",
+      "Business Process Reengineering bedeutet einen grundlegenden Neuentwurf des Geschäftsprozesses."
+    ]
+  ],
+  "summary": [
+    "Gemeinsame Grenzen und Zeiteinheiten sind Voraussetzung für Bestand = Durchsatz × Durchlaufzeit.",
+    "Muda I ist gegenwärtig nötig, Muda II vermeidbar. Erkläre immer den Kundennutzen.",
+    "Change verläuft über Initialisierung, Konzeption, Mobilisierung, Umsetzung und Verstetigung."
+  ]
+}

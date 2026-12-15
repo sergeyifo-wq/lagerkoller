@@ -1,0 +1,207 @@
+{
+  "id": 11,
+  "title": "Vom Marktziel zum Lieferplan",
+  "short": "Logistikstrategie",
+  "intro": "Kipferl & Co. plant den Sprung von Wien nach Graz. Der Vertrieb möchte jedes Café einzeln bedienen, die Disposition will genau eine Abfahrt täglich und die Chefin fragt nach dem Kapitalbedarf. Alle drei haben gute Gründe. Erst die Wahl des Geschäftsmodells zeigt, welche Lösung dazu passt.",
+  "problem": "Wie leitest du aus einem Wachstumsziel eine konkrete Entscheidung über Lieferzeiten, Standorte oder Kapazitäten ab?",
+  "goals": [
+    "Unternehmens-, Geschäftsfeld- und Funktionalstrategie verbinden.",
+    "Wachstumsrichtung und Geschäftsfeldportfolio mit passenden Modellen beurteilen.",
+    "Einen Wettbewerbsvorteil aus Sicht der Kundschaft begründen."
+  ],
+  "pit": "Ein Preisnachlass lässt sich schnell nachahmen. Kostenführerschaft setzt einen tragfähigen Kostenvorsprung gegenüber den Wettbewerbern voraus.",
+  "teach": "Denk an die Speisekarte. Welches Publikum willst du bewirten, weshalb soll es gerade zu dir kommen und was müssen Küche und Service dafür beherrschen?",
+  "sections": [
+    {
+      "head": "Drei Ebenen, ein Versprechen",
+      "body": [
+        "Ein Ziel nennt den gewünschten Zustand. Eine Strategie legt fest, mit welchen Entscheidungen und Ressourcen der Betrieb dorthin gelangen will. Auf Unternehmensebene entscheidest du, in welchen Geschäften du tätig bist. Kipferl & Co. kann etwa eigene Filialen ausbauen und die Belieferung von Kantinen aufgeben. Die Mischung der Geschäfte muss finanzierbar bleiben.",
+        "Ein Geschäftsfeld bündelt Angebote für einen abgrenzbaren Markt mit eigenen Wettbewerbern. Hier legst du fest, wie du dich durchsetzt. Für Hotels könnte die Bäckerei das verlässlichste Frühservice der Stadt anstreben. Auf Funktionsebene übersetzen Einkauf, Produktion und Logistik dieses Ziel in konkrete Vorgaben und stimmen sie aufeinander ab.",
+        "Ein externes Ziel wäre, 98 % der Lieferungen bis sieben Uhr abzugeben. Intern muss die letzte Kiste dafür etwa bis sechs Uhr verladebereit sein. Von der Funktionsstrategie führt der Weg auch zurück. Kann die Backstube diese Vorgabe selbst mit vertretbaren Investitionen nicht erreichen, muss die Geschäftsleitung das Versprechen oder die Wahl des Marktes überdenken."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Vier Rollen der Logistik nach Schulte",
+        "rows": [
+          [
+            "1 · Ausführen",
+            "Die Disposition arbeitet vorgegebene Aufträge ab."
+          ],
+          [
+            "2 · Gleichziehen",
+            "Die Lieferzeit erreicht das Niveau der wichtigsten Konkurrenz."
+          ],
+          [
+            "3 · Unterstützen",
+            "Die Frühschicht setzt die gewählte Hotelstrategie um."
+          ],
+          [
+            "4 · Prägen",
+            "Das starke Frühnetz macht das Hotelgeschäft erst möglich."
+          ]
+        ],
+        "note": "Die vier Stufen zeigen den strategischen Einfluss der Logistik. Die drei Strategieebenen bezeichnen die Art der Entscheidung."
+      },
+      "recall": [
+        "Wann ist die Logistik mehr als eine unterstützende Funktionalstrategie?",
+        "Wenn eigene Fähigkeiten die Wahl des Geschäftsfelds prägen oder ein Dienstleister die Logistikleistung selbst am Markt verkauft."
+      ]
+    },
+    {
+      "head": "Ansoff und die Richtung des Wachstums",
+      "body": [
+        "Bevor du einen weiteren Lieferwagen bestellst, kläre die Entwicklungsrichtung. Das Unternehmen kann wachsen, das Erreichte stabilisieren oder schrumpfen. Bei der Konsolidierung nach starkem Wachstum bereinigt es etwa sein Sortiment und baut Überkapazitäten ab. Beim Rückzug aus einem Geschäft können langfristige Lagermieten den Ausstieg verteuern.",
+        "Für Wachstum ordnet die Produkt-Markt-Matrix von Ansoff zwei Fragen. Ist die Leistung für das Unternehmen neu? Ist der Zielmarkt neu? Lege vorher fest, wie du den Markt abgrenzt. Im Beispiel gilt das Wiener Hotelgeschäft als bestehender Markt. Ein weiteres Hotel desselben Segments in Wien zählt zur Marktdurchdringung. Die erste Lieferung an Grazer Hotels erschließt einen neuen regionalen Markt. Diese Richtung heißt auch Marktentwicklung.",
+        "Die Logistikfolgen unterscheiden sich erheblich. Mehr Absatz auf einer bekannten Tour füllt freie Plätze. Eine neue Region braucht passende Linien und Übergabepunkte. Ein neues Produkt kann besondere Lagerbedingungen verlangen. Ändern sich Produkt und Markt zugleich, fehlt Erfahrung auf beiden Seiten. Ein kleiner Versuch begrenzt das Risiko vor einer großen Investition. Horizontale Diversifikation ergänzt verwandte Angebote auf derselben Stufe. Vertikale bezieht eine vor- oder nachgelagerte Stufe ein. Laterale führt in ein fachfremdes Geschäft."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Vier Felder aus Sicht der Wiener Bäckerei",
+        "rows": [
+          [
+            "Marktdurchdringung",
+            "Bestehende Kipferl an mehr Hotels im Wiener Zielmarkt liefern."
+          ],
+          [
+            "Markterschließung",
+            "Dieselben Kipferl erstmals an Grazer Hotels liefern."
+          ],
+          [
+            "Produktentwicklung",
+            "Neu entwickelte Eistorten an die Wiener Stammhotels verkaufen."
+          ],
+          [
+            "Diversifikation",
+            "Erstmals Tiefkühlpizza für Grazer Supermärkte produzieren."
+          ]
+        ],
+        "note": "Ein Produktwechsel und ein Markteintritt sind zwei verschiedene Achsen. Begründe jeweils, was für das Unternehmen neu ist."
+      },
+      "recall": [
+        "Ein Stammhotel bestellt erstmals Eistorten aus dem neuen Sortiment. Wie ordnest du das ein?",
+        "Produktentwicklung. Das Angebot ist neu und der Zielmarkt bekannt. Für den Transport ist jetzt eine Tiefkühllösung erforderlich."
+      ]
+    },
+    {
+      "head": "Wohin mit dem nächsten investierten Euro?",
+      "body": [
+        "Das BCG-Portfolio vergleicht Geschäftsfelder anhand von Marktwachstum und relativem Marktanteil. Die erste Achse beschreibt die Umwelt. Für die zweite teilst du den eigenen Marktanteil durch den des stärksten Konkurrenten im selben Markt und Zeitraum. Bei 30 % gegenüber 20 % erhältst du 1,5. Du verkaufst das Eineinhalbfache des stärksten Rivalen.",
+        "Die Idee verbindet Produktlebenszyklus und Erfahrungskurve. Ein schnell wachsender Markt kann erhebliche Mittel für neue Kapazität erfordern. Mit steigender kumulierter Produktionsmenge kann ein Betrieb durch Übung und bessere Abläufe seine Stückkosten senken. Ein starkes Geschäft in einem reifen Markt kann deshalb Mittel für ein junges Geschäft freisetzen. Ob diese Annahmen zutreffen, musst du im Einzelfall prüfen.",
+        "Ziehe die Grenze beim relativen Marktanteil im Beispiel bei 1. Für hohes Wachstum brauchst du eine begründete Schwelle. Normstrategien liefern erste Empfehlungen. Ein schwaches Produkt kann etwa eine Tour für andere Produkte wirtschaftlich machen. Rechne vor dem Ausstieg die verbleibenden Kosten neu. Das BCG-Portfolio erfasst solche Verbundeffekte kaum. Die englischen Feldnamen Question Mark, Cash Cow und Dog stehen auch für Nachwuchsprodukt, Milchkuh und Problemprodukt."
+      ],
+      "visual": {
+        "type": "grid",
+        "title": "Marktwachstum und relativer Marktanteil",
+        "rows": [
+          [
+            "Star",
+            "Hohes Wachstum, hoher Anteil. Kapazität gezielt mitentwickeln."
+          ],
+          [
+            "Question Mark",
+            "Hohes Wachstum, niedriger Anteil. Ausbau selektiv prüfen."
+          ],
+          [
+            "Cash Cow",
+            "Geringes Wachstum, hoher Anteil. Service sichern, Mittel nutzen."
+          ],
+          [
+            "Dog",
+            "Geringes Wachstum, niedriger Anteil. Rückzug prüfen."
+          ]
+        ],
+        "note": "Bei 0,7 erreichst du 70 % des Marktanteils des stärksten Rivalen. Dein eigener absoluter Marktanteil bleibt unbekannt."
+      },
+      "recall": [
+        "Der eigene Absatz steigt um 20 %. Kennst du damit die Wachstumsachse?",
+        "Nein. Du brauchst die Entwicklung des gesamten abgegrenzten Marktes. Der eigene Absatz kann sich ganz anders entwickeln."
+      ]
+    },
+    {
+      "head": "Porter und der verteidigbare Vorsprung",
+      "body": [
+        "Im strategischen Dreieck untersuchst du Unternehmen, Kundschaft und Wettbewerb. Ein Vorteil muss für den Kauf bedeutsam sein, vom Kunden wahrgenommen werden und dauerhaft gegenüber Rivalen bestehen. Eine um fünf Minuten schnellere Anlieferung bringt einem Hotel wenig, wenn der Empfang erst eine halbe Stunde später öffnet.",
+        "Porter unterscheidet drei Grundstrategien. Kostenführerschaft nutzt etwa große Mengen und standardisierte Touren. Differenzierung schafft eine für Kunden besondere Leistung, etwa kurzfristig änderbare Liefermengen. Konzentration beschränkt sich auf ein Segment und strebt dort einen Kosten- oder Leistungsvorteil an. Eine hybride Strategie kann beides verbinden, wenn ein Betrieb Standardware günstig fertigt und erst spät kundenspezifisch verpackt.",
+        "Erstelle ein Stärken-Schwächen-Profil. Wie wichtig ist ein Merkmal, wie gut ist die eigene Leistung und wie schneidet die Konkurrenz ab? Prüfe, welche Kosten und Leistungen du beeinflussen kannst. Vergleiche im Logistikportfolio die Attraktivität der Leistung mit deiner Kompetenz. Ist sie wichtig und die Fähigkeit schwach, kommen Aufbau oder Kooperation infrage. Gewichte die Kriterien nach ihrer Bedeutung. Multipliziere jeden Punktwert mit seinem Anteil und addiere die Produkte. Alle Gewichte zusammen ergeben 100 %."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Vom Vergleich zur Priorität",
+        "rows": [
+          [
+            "Termintreue",
+            "Sehr wichtig. Wir erreichen 92 %, der Rivale 98 %. Zuerst klären."
+          ],
+          [
+            "Sendungsstatus",
+            "Wichtig. Beide melden die Abfahrt. Den Standard halten."
+          ],
+          [
+            "Sonderverpackung",
+            "Selten gefragt. Vor zusätzlichen Investitionen Nutzen testen."
+          ]
+        ],
+        "note": "Eine gute Position kann auf eingespielten Abläufen und Beziehungen beruhen. Diese lassen sich oft schwerer kopieren als Preise."
+      },
+      "recall": [
+        "Wie unterscheidest du Konzentration von Differenzierung?",
+        "Konzentration grenzt die Zielgruppe ein. Differenzierung beschreibt die Art des Vorteils. Eine Nische kann beides verbinden."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Ein Frühstücksservice auf Probe",
+    "lead": "Der Markt für Hotelfrühstück in einer Region wächst von 600.000 auf 690.000 Portionen pro Jahr. Kipferl & Co. liefert zuletzt 103.500, der stärkste Rivale 172.500 Portionen. Hohes Wachstum beginnt in dieser Analyse bei 10 %. Die Hotels nennen Pünktlichkeit als wichtigstes Kaufkriterium.",
+    "steps": [
+      [
+        "Gesamtmarkt messen",
+        "Die Region kauft 90.000 Portionen mehr. Teile diese Zunahme durch den früheren Absatz von 600.000. Das ergibt 0,15 oder 15 % Marktwachstum. Der Wert liegt über der gewählten Schwelle."
+      ],
+      [
+        "Marktstellung vergleichen",
+        "Der eigene Anteil beträgt 103.500 / 690.000 = 15 %, der größte Konkurrent hält 25 %. Der relative Anteil ist 15 / 25 = 0,60. Zur Kontrolle kannst du direkt 103.500 durch 172.500 teilen."
+      ],
+      [
+        "Position deuten",
+        "Hohes Wachstum und ein relativer Marktanteil unter 1 kennzeichnen ein Question Mark. Prüfe, ob ein verlässlicher Frühdienst zu vertretbaren Kosten Marktanteile gewinnen kann."
+      ],
+      [
+        "Pilotversuch auswerten",
+        "Von 200 Lieferungen treffen bisher 188 pünktlich ein, also 94 %. Für das Pilotziel von 98 % müssen 196 rechtzeitig da sein. Das sind bei unveränderter Gesamtzahl acht zusätzliche Treffer."
+      ]
+    ],
+    "result": "Teste eine frühere Freigabe und vergleiche Termintreue, Zusatzkosten und gewonnene Aufträge. Eine größere Flotte lässt sich aus dem Marktwachstum allein kaum rechtfertigen.",
+    "transfer": "Und wenn der Rivale bereits 99 % schafft? Dann bleibt das Pilotziel hinter ihm zurück. Für eine Differenzierung braucht das Hotel einen zusätzlichen, erkennbaren Vorteil."
+  },
+  "terms": [
+    [
+      "Geschäftsfeld",
+      "Abgrenzbarer Teil der Geschäftstätigkeit mit bestimmten Produkten, Kundengruppen und Wettbewerbern."
+    ],
+    [
+      "Funktionalstrategie",
+      "Aus den übergeordneten Strategien abgeleiteter Handlungsrahmen eines Bereichs, etwa der Logistik."
+    ],
+    [
+      "Ansoff-Matrix",
+      "Schema für Wachstumsrichtungen anhand bestehender oder neuer Produkte und Märkte."
+    ],
+    [
+      "Relativer Marktanteil",
+      "Eigener Marktanteil im Verhältnis zum Anteil des stärksten Konkurrenten auf demselben Markt."
+    ],
+    [
+      "Normstrategie",
+      "Aus einer typischen Position in einem Portfolio abgeleitete, im Einzelfall zu prüfende Handlungsempfehlung."
+    ],
+    [
+      "Differenzierung",
+      "Aufbau eines für die Zielgruppe wahrnehmbaren besonderen Nutzens gegenüber konkurrierenden Angeboten."
+    ]
+  ],
+  "summary": [
+    "Unternehmensstrategie wählt Geschäfte. Wettbewerbsstrategie bestimmt den Vorteil. Funktionen setzen ihn um.",
+    "Ansoff ordnet Produkte und Märkte. Das BCG-Portfolio vergleicht Marktwachstum und relativen Marktanteil.",
+    "Ein strategischer Vorsprung muss bedeutsam, wahrnehmbar und dauerhaft sein."
+  ]
+}

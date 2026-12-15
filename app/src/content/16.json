@@ -1,0 +1,207 @@
+{
+  "id": 16,
+  "title": "Kann ein Ofen ewig wachsen?",
+  "short": "Zins und Oikos",
+  "intro": "Der neue Ofen braucht pro Kipferl ein Fünftel weniger Strom. Zum Feiern startet die Bäckerei eine Aktion. Der Absatz steigt um ein Drittel. Am Monatsende ist die Stromrechnung höher. „So ein sparsamer Ofen kommt mir teuer“, sagt die Chefin. Der Techniker holt einen Bleistift.",
+  "problem": "Wie unterscheiden sich Geldbeträge, reale Leistung und Naturverbrauch, wenn alle drei mit unterschiedlichen Raten wachsen?",
+  "goals": [
+    "Kapital, Gewinne, Zinsen und den Geldumlauf an einer Lieferkette erklären.",
+    "Einfache Zinsen, Endkapital und den zusätzlichen Zinseszinseffekt berechnen.",
+    "Prüfen, ob ein Effizienzgewinn trotz höherer Menge den Gesamtverbrauch senkt."
+  ],
+  "pit": "Die Formel mit der Potenz liefert zunächst das Endkapital. Für den gesamten Zinsertrag musst du das Anfangskapital einmal abziehen.",
+  "teach": "Ein Schneeball nimmt beim Rollen immer mehr Schnee auf. Legst du den Zuwachs nach jeder Runde beiseite, bleibt der Startball gleich groß. So unterscheiden sich Wiederanlage und Entnahme.",
+  "sections": [
+    {
+      "head": "Oikos und die zwei Seiten des Geschäfts",
+      "body": [
+        "Oikos bedeutet Haushalt. Stell dir die Bäckerei als Haushalt vor, der mit begrenzten Mitteln Bedürfnisse erfüllt. Wirtschaftlich fragt sie nach Ertrag und Aufwand. Ökologisch fragt sie, wo Energie und Rohstoffe herkommen und was nach der Nutzung übrig bleibt. Ein Preis auf der Rechnung erfasst nicht zwingend alle Folgen für andere Menschen oder für die Natur.",
+        "In einem einfachen Modell des Kapitalismus sind Produktionsmittel überwiegend in privater Hand. Unternehmen investieren Kapital, um am Markt Leistungen anzubieten und Gewinn zu erzielen. Angebot, Nachfrage und Konkurrenz beeinflussen die Entscheidungen. Investiert die Bäckerei Überschüsse über den Ersatz abgenutzter Anlagen hinaus, wächst ihr Kapitalbestand. Diese Anhäufung heißt Akkumulation.",
+        "Verfolge die Herstellung eines Frühstücks. Der Landwirtschaftsbetrieb liefert Getreide, die Mühle verarbeitet es, die Bäckerei backt und der Zusteller erbringt eine Dienstleistung. Material bewegt sich zum Kunden, Zahlungen fließen den Anbietern zu. Jede Stufe braucht eigene Mittel. Ein weiterer Ofen bringt erst dann Einnahmen, wenn sich das zusätzliche Gebäck auch verkaufen lässt."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Ein Frühstück durch drei Wirtschaftssektoren",
+        "rows": [
+          [
+            "Primärer Sektor",
+            "Ein Hof erntet Getreide und nutzt dafür Boden, Wasser und Energie."
+          ],
+          [
+            "Sekundärer Sektor",
+            "Mühle und Backstube verarbeiten das Getreide zu Mehl und Brot."
+          ],
+          [
+            "Tertiärer Sektor",
+            "Der Zustelldienst bringt die Bestellung zum Café."
+          ],
+          [
+            "Verwendung",
+            "Der Gast frühstückt. Verpackung und Reste gelangen in den Rücklauf."
+          ]
+        ],
+        "note": "Verfolge zusätzlich den Energieeinsatz über alle Stufen. Die Steckdose in der Backstube zeigt nur einen Teil der Kette."
+      },
+      "recall": [
+        "Worin unterscheiden sich Kapitalbestand und Gewinn zeitlich?",
+        "Der Bestand gilt für einen Stichtag. Gewinn entsteht über eine Periode als Differenz zwischen Erträgen und Aufwendungen."
+      ]
+    },
+    {
+      "head": "Kredit, Zins und der Umlauf von Geld",
+      "body": [
+        "Im vereinfachten Modell vergibt eine Bank der Bäckerei einen Kredit über 10.000 € und schreibt den Betrag auf ihrem Konto gut. Die Bank hat eine Forderung, die Bäckerei ein Guthaben und eine gleich hohe Schuld. Durch die Gutschrift entsteht Buchgeld. Die Bäckerei kann nun einen Ofen bezahlen. Die Kreditaufnahme selbst ist noch kein Gewinn.",
+        "Die Tilgung reduziert die offene Kreditsumme. Zinsen sind das Entgelt für die zeitweise Überlassung des Kapitals. Bei 4 % für ein Jahr auf unverändert ausstehende 10.000 € fallen 400 € Zinsen an. Die Bank hat bei Kreditvergabe nur 10.000 € gutgeschrieben. Woher können die zusätzlichen 400 € kommen? Die Bäckerei nimmt Geld durch Verkäufe ein.",
+        "Im Kreislauf kann derselbe Geldbetrag nacheinander mehrere Zahlungen ermöglichen. Auch die Bank gibt Einnahmen etwa für Löhne aus. Zinsforderungen können den Druck erhöhen, Erlöse zu erwirtschaften. Ob deshalb die gesamte Wirtschaft dauerhaft mehr Güter herstellen muss, ist eine eigene Frage. Dafür müsstest du unter anderem Geldumlauf, Preise und die Verwendung der Einnahmen kennen."
+      ],
+      "visual": {
+        "type": "flow",
+        "title": "Wie aus 50 € drei Zahlungen werden",
+        "rows": [
+          [
+            "Frühstück",
+            "Ein Büro zahlt der Bäckerei 50 € für eine Besprechung."
+          ],
+          [
+            "Mehl",
+            "Die Bäckerei überweist davon 50 € an die Mühle."
+          ],
+          [
+            "Zustellung",
+            "Die Mühle bezahlt mit diesen 50 € eine Transportrechnung."
+          ]
+        ],
+        "note": "Die 50 € begleichen Rechnungen über insgesamt 150 €. Die Summe aller Zahlungen ist kein Maß für die neu geschaffenen Werte."
+      },
+      "recall": [
+        "Beweist ein höherer Zahlungsumsatz, dass die Geldmenge gewachsen ist?",
+        "Nein. Dasselbe Geld kann im betrachteten Zeitraum öfter den Besitzer wechseln. Der Zahlungsumsatz allein trennt beide Effekte nicht."
+      ]
+    },
+    {
+      "head": "Zinsen entnehmen oder wieder anlegen",
+      "body": [
+        "Bezeichne das Anfangskapital mit K, den Zinssatz je Jahr als Dezimalzahl mit i und die Zahl der Jahre mit n. Bei 5 % setzt du i = 0,05 ein. Angenommen, der Satz bleibt fest und die Zinsen werden am Jahresende gutgeschrieben. Weitere Einzahlungen, Gebühren und Steuern lassen wir im Rechenmodell weg. Für heutige und künftige Werte gilt die umgekehrte Rechnung. Beim Abzinsen teilst du den künftigen Betrag durch (1 + i)^n.",
+        "Bei jährlicher Entnahme bleibt die verzinste Basis gleich. Der gesamte Ertrag wächst linear nach K × i × n. Nach drei Jahren mit 1.000 € und 5 % wurden insgesamt 150 € entnommen. Auf dem Konto stehen nach der letzten Entnahme weiterhin 1.000 €. Rechnet man das unverzinst beiseitegelegte Geld dazu, ergeben sich 1.150 €.",
+        "Bleiben die Zinsen liegen, wächst die Basis jedes Jahr um den Faktor 1 + i. Diese Wiederanlage heißt Thesaurierung. Das Endkapital ist K × (1 + i)^n. Der gesamte Zinsertrag ergibt sich nach Abzug von K. Der reine Mehrertrag durch Zinseszins ist die Differenz zum einfachen Zinsertrag. Runde erst das Ergebnis, besonders bei langen Laufzeiten. Die Potenz steht für wiederholtes Multiplizieren."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Wiederanlage von 1.000 € zu 5 % jährlich",
+        "rows": [
+          [
+            "Ende Jahr 1",
+            "1.000 € × 1,05 = 1.050 €. Die Zinsen betragen 50 €."
+          ],
+          [
+            "Ende Jahr 2",
+            "1.050 € × 1,05 = 1.102,50 €. Nun kommen 52,50 € hinzu."
+          ],
+          [
+            "Ende Jahr 3",
+            "1.102,50 € × 1,05 = 1.157,625 €, gerundet 1.157,63 €."
+          ],
+          [
+            "Zusätzlicher Ertrag",
+            "1.157,625 € − 1.000 € − 150 € = 7,625 €, gerundet 7,63 €."
+          ]
+        ],
+        "note": "Im ersten Jahr stimmen die Erträge überein. Ab dem zweiten Jahr bringt auch der bisherige Zuwachs Zinsen."
+      },
+      "recall": [
+        "Wie viel ergeben 100 € nach 150 Jahren bei 2 % jährlich mit und ohne Wiederanlage?",
+        "Mit Wiederanlage rund 1.949,96 € einschließlich Startbetrag. Ohne Wiederanlage sind es 100 € plus 300 € entnommene Zinsen."
+      ]
+    },
+    {
+      "head": "Wenn Sparen pro Stück nicht ausreicht",
+      "body": [
+        "Ein Café verkauft gleich viele Frühstücke wie im Vorjahr, erhöht aber die Preise um 6 %. Der Umsatz steigt nominal um 6 %, real bleibt die Menge unverändert. Für eine ganze Volkswirtschaft misst man reales Wachstum etwa über die Veränderung des preisbereinigten Bruttoinlandsprodukts. Dabei vermeidet man die Mehrfachzählung von Vorleistungen wie Mehl im Brot.",
+        "Für die ökologische Bilanz genügt die Geldgröße nicht. Wähle eine physische Größe wie Kilowattstunden. Der Gesamtverbrauch ergibt sich aus der Stückzahl mal Verbrauch je Stück. Sinkt der Einsatz je Stück, steigt die Ressourceneffizienz. Wächst der Verbrauch langsamer als die reale Leistung, spricht man von relativer Entkopplung. Sinkt er trotz steigender Leistung, gelingt absolute Entkopplung.",
+        "Ein Rebound-Effekt liegt vor, wenn die Effizienzsteigerung selbst zusätzliche Nutzung anregt und damit einen Teil der Einsparung aufzehrt. Vielleicht ermöglicht der sparsame Ofen eine Preisaktion. Eine zufällige Großbestellung wäre eine andere Ursache. Prüfe außerdem die Systemgrenze. Mehr Auslieferungen können einen Teil des Vorteils aus der Backstube kosten. Langfristig setzen die verfügbare Menge endlicher Rohstoffe und die Belastbarkeit von Ökosystemen dem materiellen Wachstum Grenzen."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Gleiche Ofentechnik, drei Absatzszenarien",
+        "rows": [
+          [
+            "Ausgangslage",
+            "900 Kipferl × 0,10 kWh je Stück = 90 kWh."
+          ],
+          [
+            "Gleiche Menge",
+            "900 × 0,08 kWh = 72 kWh. Das spart 20 %."
+          ],
+          [
+            "Ein Drittel mehr",
+            "1.200 × 0,08 kWh = 96 kWh. Das sind 6 kWh mehr als zuvor."
+          ],
+          [
+            "Grenze",
+            "90 kWh / (0,08 kWh je Stück) = 1.125 Stück, also 25 % mehr."
+          ]
+        ],
+        "note": "Multipliziere die Änderungsfaktoren. Bei konstantem Strompreis und ohne Grundgebühr steigen die Kosten im dritten Fall um 6,67 %."
+      },
+      "recall": [
+        "Weshalb reicht ein geringerer Verbrauch je Stück als Nachweis für eine Entlastung nicht?",
+        "Die Menge kann stärker wachsen, als der Stückverbrauch fällt. Vergleiche deshalb den Gesamtverbrauch innerhalb derselben Systemgrenze."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Zehn Jahre auf der Zustelltour",
+    "lead": "Ein Wiener Zusteller fährt heute 100.000 km pro Jahr mit 8 Litern Diesel je 100 km. Die Strecke wächst jedes Jahr um 3 % gegenüber dem Vorjahr. Im zehnten Jahr benötigt die Flotte nur noch 6 Liter je 100 km. Reicht das für eine absolute Einsparung im zehnten Jahr gegenüber dem Ausgangsjahr?",
+    "steps": [
+      [
+        "Ausgangswert bestimmen",
+        "100.000 km entsprechen 1.000 Abschnitten zu je 100 km. Bei 8 Litern pro Abschnitt sind das 1.000 × 8 Liter = 8.000 Liter Diesel für alle Fahrzeuge zusammen im Ausgangsjahr."
+      ],
+      [
+        "Strecke fortschreiben",
+        "Die Fahrleistung wächst mit dem Faktor 1,03 pro Jahr. Nach zehn Steigerungen sind es 100.000 km × 1,03^10 = rund 134.392 km. Für die nächste Rechnung bleibt der Wert ungerundet."
+      ],
+      [
+        "Mengenwirkung prüfen",
+        "Die Flotte benötigt 100.000 × 1,03^10 × 6 / 100 = rund 8.063,50 Liter im zehnten Jahr. Das sind etwa 63,50 Liter mehr, obwohl der Verbrauch je 100 km um ein Viertel sinkt."
+      ],
+      [
+        "Grenze berechnen",
+        "Für höchstens 8.000 Liter darf die Flotte bei 6 Litern je 100 km höchstens 8.000 / 6 × 100 = rund 133.333 km fahren. Für eine echte Einsparung muss sie unter der Grenze bleiben."
+      ]
+    ],
+    "result": "Der Gesamtverbrauch wächst um rund 0,79 %. Das ist relative Entkopplung von der Fahrleistung. Über die Summe aller zehn Jahresverbräuche ist damit noch nichts entschieden.",
+    "transfer": "Was gilt bei 5,8 Litern je 100 km im zehnten Jahr? Dann fallen rund 7.794,72 Liter an. Trotz längerer Strecke sind es rund 205,28 Liter weniger als im Ausgangsjahr."
+  },
+  "terms": [
+    [
+      "Kapitalakkumulation",
+      "Aufbau eines größeren Kapitalbestands durch die erneute Verwendung von Überschüssen für Investitionen."
+    ],
+    [
+      "Tilgung",
+      "Rückzahlung des geliehenen Kapitals. Sie verringert die noch offene Schuld."
+    ],
+    [
+      "Thesaurierung",
+      "Einbehaltung und erneute Anlage von Erträgen, im Zinsmodell die Gutschrift auf die verzinste Basis."
+    ],
+    [
+      "Zinseszinseffekt",
+      "Zusätzlicher Ertrag dadurch, dass bereits gutgeschriebene Zinsen in späteren Perioden selbst Zinsen bringen."
+    ],
+    [
+      "Reales Wirtschaftswachstum",
+      "Zunahme der preisbereinigten Wirtschaftsleistung einer Volkswirtschaft über einen Zeitraum."
+    ],
+    [
+      "Rebound-Effekt",
+      "Durch höhere Effizienz ausgelöste Mehrnutzung, die erwartete Einsparungen mindern oder aufheben kann."
+    ]
+  ],
+  "summary": [
+    "Kreditaufnahme schafft im Modell zugleich Guthaben und Schulden. Erlöse, Gewinn und Kapitalbestand sind zu trennen.",
+    "Einfacher Zinsertrag = K × i × n. Bei Wiederanlage ist der gesamte Zinsertrag K × (1 + i)^n − K.",
+    "Mengenfaktor mal Verbrauchsfaktor je Stück ergibt den Faktor für den gesamten Ressourceneinsatz."
+  ]
+}

@@ -1,0 +1,163 @@
+/* One switch beside Express. Theme preferences never modify study progress. */
+.wl-quick{display:flex;gap:14px;align-items:center}
+.wl-theme{display:inline-grid;flex:none;place-items:center;width:42px;height:42px;border-radius:50%;border:1.5px solid #bfbaa8;background:var(--paper);color:var(--ink);padding:0;cursor:pointer;touch-action:manipulation}
+.wl-theme:hover{color:var(--teal);border-color:currentColor}
+.wl-theme:active{transform:translateY(1px)}
+.wl .wl-appearance{margin-top:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.wl .wl-appearance .mini{margin:6px 0 0}
+.wl .wl-appearance .tabset{flex:none}
+@media(min-width:781px) and (max-width:845px){
+ .wl-top{gap:15px}.wl-top .wl-brand{font-size:21px;gap:7px}.wl-mainlinks{gap:11px;font-size:14px}
+ .wl-top .wl-express{padding:10px 12px}.wl-quick{gap:10px}
+}
+@media(max-width:780px){.wl-quick{gap:9px}.wl-top{gap:10px}}
+@media(min-width:536px) and (max-width:581px){.wl-mainlinks{gap:9px;font-size:13px}.wl-top .wl-brand img{width:37px}.wl-top{gap:6px}}
+@media(max-width:535px){
+ .wl-quick{gap:7px}.wl-top{gap:5px}.wl-mainlinks{gap:clamp(7px,3vw,16px)}.wl-theme{width:40px;height:40px}
+ .wl .wl-appearance{gap:12px;padding:20px 14px}.wl .wl-appearance .tabset{width:100%}.wl .wl-appearance .tabset button{padding:7px;gap:5px}
+}
+@media(max-width:398px){.wl-mainlinks{gap:7px}.wl-quick{gap:6px}.wl-top .wl-brand img{width:34px}.wl-top .wl-express{padding:10px 8px}.wl-top .wl-express svg{display:none}}
+@media(max-width:353px){
+ .wl-top{width:calc(100% - 14px);gap:3px}.wl-quick{gap:4px}.wl-mainlinks{gap:4px}
+ .wl-top .wl-express{padding:10px 6px}.wl-top .wl-brand img{width:30px}
+ .wl .wl-appearance .tabset button{padding-inline:6px;font-size:12px;gap:3px}
+}
+
+/* Keep all four destinations, Express and the theme switch in reach. */
+@media(min-width:781px) and (max-width:1020px){
+ .wl-top{gap:17px;width:calc(100% - 44px)}.wl-top .wl-brand{font-size:22px;gap:7px}.wl-mainlinks{gap:14px;font-size:14px}.wl-top .wl-express{padding:10px 11px}.wl-quick{gap:10px}
+}
+@media(min-width:781px) and (max-width:904px){
+ .wl-top .wl-wide{display:none}.wl-top{gap:11px}.wl-mainlinks{gap:11px}.wl-top .wl-brand{font-size:21px}
+}
+@media(min-width:536px) and (max-width:675px){
+ .wl-mainlinks a{flex-direction:column;justify-content:center;gap:2px;font-size:12px}.wl-mainlinks{gap:17px}
+}
+@media(max-width:453px){
+ .wl-top{gap:5px}.wl-mainlinks{gap:clamp(6px,1.5vw,9px)}.wl-quick{gap:6px}
+ .wl-top .wl-express{padding:10px 8px}.wl-top .wl-express svg{display:none}
+}
+@media(max-width:389px){.wl-mein{display:none}.wl-top .wl-brand img{width:30px}.wl-mainlinks{gap:5px}.wl-top{width:calc(100% - 16px);gap:3px}}
+@media(max-width:350px){.wl-top .wl-brand{display:none}.wl-top{justify-content:space-between}.wl-mainlinks{margin:0;gap:6px}.wl-quick{gap:5px}}
+@media print{.wl-appearance{display:none!important}}
+
+/* The light palette remains available to printers regardless of screen mode. */
+@media screen{
+ :root[data-theme=dark]{
+  color-scheme:dark;
+  --ink:#f5f0e2;--cream:#0c1822;--paper:#162a38;--line:#3a5564;--soft:#bbccd2;
+  --red:#ff917a;--teal:#78dfca;--mint:#163e40;--gold:#ffcb64;
+  --bright:#e4edf1;--page:#0c1822;--bar:#112330;--softbar:#142936;--under:#0e202e;
+  --inset:#0d202d;--raised:#203847;--hover:#2a4859;--edge:#76919e;--rule:#496473;
+  --copper:#482f2e;--ochre:#3d3426;--onbright:#101f29;--tomato:#ba392a;
+  --promo:#183849;--cover:#172f3d;
+  --route-1:#ff917a;--route-2:#6cdbc4;--route-3:#93caff;--route-4:#ffcc78;
+  --chart-1:#69dfc8;--chart-2:#ff917a;--chart-3:#ffcc78;--chart-4:#92c8ff;
+  --lab-grid:#395667;--lab-marker:#f0d47a;--lab-dot:#0e2534;
+  --route-grid:#263f4c;--route-zone:#264942;--route-soil:#19313f;--route-river:#246679;--route-road:#375262;
+  --kc-track-on:#65dac4;--kc-track-off:#536e79;
+ }
+ html[data-theme=dark] body{background:var(--page)}
+ html[data-theme=dark] :focus-visible{outline-color:var(--gold)}
+ html[data-theme=dark] ::selection{color:#081c28;background:#8ee4da}
+ html[data-theme=dark] .wl-skip,html[data-theme=dark] .wl-nav{background:var(--bar);border-color:var(--line)}
+ html[data-theme=dark] .wl-brand img,html[data-theme=dark] .wl-foot img{filter:drop-shadow(0 1px 0 #f4bf7280)}
+ html[data-theme=dark] .wl-theme{background:#203948;border-color:#516e7c;color:var(--gold)}
+ html[data-theme=dark] .wl-theme:hover{border-color:var(--gold);background:#294958}
+ html[data-theme=dark] .wl-top .wl-express{background:var(--tomato);color:#fffdf6;box-shadow:0 2px 0 #722117}
+ html[data-theme=dark] .wl-top .wl-express:is(:hover,.current){background:#a73024}
+ html[data-theme=dark] .wl-sub,html[data-theme=dark] .wl-foot{background:var(--under);border-color:var(--line)}
+ html[data-theme=dark] .wl-sub a{color:var(--soft)}
+ html[data-theme=dark] .wl-sub a:hover{color:var(--red)}
+ html[data-theme=dark] .wl-sub a[aria-current]{background:transparent;color:var(--teal)}
+ html[data-theme=dark] .wl-alert{background:var(--ochre);color:var(--gold)}
+ @media(max-width:900px){html[data-theme=dark] .wl-sub a[aria-current]{background:var(--mint)}}
+
+ /* Controls, callouts and study navigation */
+ html[data-theme=dark] .wl .btn{color:var(--onbright)}
+ html[data-theme=dark] .wl .btn.red{box-shadow:0 3px 0 #a64b3a}
+ html[data-theme=dark] .wl .btn.line{color:var(--ink);border-color:#a3b8c2;box-shadow:0 1px 0 #8096a1}
+ html[data-theme=dark] .wl .btn.line:hover:not(:disabled){background:var(--ink);color:var(--onbright)}
+ html[data-theme=dark] .wl .btn:disabled{opacity:.58}
+ html[data-theme=dark] .wl .tabset{background:var(--inset)}
+ html[data-theme=dark] .wl .tabset button{color:var(--soft)}
+ html[data-theme=dark] .wl .tabset button:hover{color:var(--teal)}
+ html[data-theme=dark] .wl .tabset button[aria-pressed=true]{background:var(--hover);color:var(--ink)}
+ html[data-theme=dark] .wl :is(.intro p,.sectiontop p,.lessonfig p,.statsgrid small){color:var(--soft)}
+ html[data-theme=dark] .wl .tip{background:var(--mint)}
+ html[data-theme=dark] .wl :is(.tip.danger,.explain.oops,.trouble .switches a){background:var(--copper)}
+ html[data-theme=dark] .wl :is(.tip.danger strong,.tip.danger svg,.explain.oops h3,.invalid,.trouble .switches a){color:var(--red)}
+ html[data-theme=dark] .wl :where(input:not([type=range],[type=radio],[type=checkbox],[type=file]),select,textarea){
+  background:var(--inset);color:var(--ink);border-color:var(--edge);caret-color:var(--gold)
+ }
+ html[data-theme=dark] .wl :is(input,textarea)::placeholder{color:#a7bbc2;opacity:1}
+ html[data-theme=dark] .wl .meter{background:var(--rule)}
+ html[data-theme=dark] .wl .academy{background:var(--cover);border-color:var(--line)}
+ html[data-theme=dark] .wl .poster::after{background:linear-gradient(90deg,var(--cover),#172f3dca 7%,#142e3d30 35%,transparent 65%)}
+ html[data-theme=dark] .wl img{filter:brightness(.79) saturate(.91)}
+ html[data-theme=dark] .wl .poster img{filter:none}
+ @media(max-width:750px){
+  html[data-theme=dark] .wl .poster{height:auto;aspect-ratio:1.56;max-height:398px;width:100%}
+  html[data-theme=dark] .wl .poster img{object-position:center 10%}
+  html[data-theme=dark] .wl .poster::after{background:linear-gradient(0deg,var(--cover),transparent 16%)}
+ }
+ html[data-theme=dark] .wl .summaryline{background:var(--paper)}
+ html[data-theme=dark] .wl .summaryline a{color:var(--soft)}
+ html[data-theme=dark] .wl .summaryline a.results{color:var(--ink)}
+ html[data-theme=dark] .wl .summaryline a:nth-child(3) svg{color:var(--gold)}
+ html[data-theme=dark] .wl :is(.routegrid,.selected,.catalog a,.selected img){border-color:var(--line)}
+ html[data-theme=dark] .wl .routegrid button b{background:var(--page);box-shadow:0 3px 0 #050f17a8}
+ html[data-theme=dark] .wl .routegrid button span{background:#0b1c29ea}
+ html[data-theme=dark] .wl .routegrid button[aria-pressed=true] b{color:#0a1e2b;outline-color:var(--ink);background:var(--gold)}
+ html[data-theme=dark] .wl .routegrid button[aria-pressed=true] span{color:var(--onbright);background:var(--gold)}
+ html[data-theme=dark] .wl :is(.expressband,.sprint){background:var(--promo);color:var(--ink)}
+ html[data-theme=dark] .wl .speedpic::after{background:linear-gradient(90deg,var(--promo),transparent 48%)}
+ html[data-theme=dark] .wl .pglist button b{border-color:var(--rule)}
+ html[data-theme=dark] .wl .pglist button:hover{background:var(--raised)}
+ @media(max-width:750px){html[data-theme=dark] .wl .pglist button{background:var(--raised)}}
+ html[data-theme=dark] .wl .pglist button[aria-current]{background:var(--teal);color:var(--onbright)}
+ html[data-theme=dark] .wl :is(blockquote,.explain.model,.quickcard){background:var(--ochre)}
+ html[data-theme=dark] .wl :is(.lessonfig,.labplot,.stackplot,.capacity,.mininets,.roitree,.recap,.yourtext){background:var(--under)}
+ html[data-theme=dark] .wl .lessonfig>div button{border-color:var(--rule);background:var(--raised)}
+ html[data-theme=dark] .wl .lessonfig>div button:is(:hover,.hl){background:#36342b;border-color:#d8aa49}
+ html[data-theme=dark] .wl .lessonfig button:nth-child(even) strong{color:var(--red)}
+ html[data-theme=dark] .wl .lessonfig.flow b,html[data-theme=dark] .wl .stepwise section>b{color:var(--onbright)}
+ html[data-theme=dark] .wl .lessonfig .concealed{color:var(--soft)}
+ html[data-theme=dark] .wl :is(.quizbox,.explain){background:var(--mint)}
+
+ /* Drills, instant feedback, study records and mock exams */
+ html[data-theme=dark] .wl .choices button{background:var(--raised);border-color:#62808f}
+ html[data-theme=dark] .wl .choices button:hover:not(:disabled){background:var(--hover)}
+ html[data-theme=dark] .wl .choices button[aria-pressed=true]:not(:disabled){background:#2e4754;border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+ html[data-theme=dark] .wl .choices button[aria-pressed=true] b{color:var(--onbright);background:var(--gold);border-color:var(--gold)}
+ html[data-theme=dark] .wl .choices .right{color:#a1f2d9;background:var(--mint);border-color:var(--teal)}
+ html[data-theme=dark] .wl .choices .wrong{background:var(--copper);color:#ffb5a3;border-color:var(--red)}
+ html[data-theme=dark] .wl .timebox{background:#264858;color:var(--ink)}
+ html[data-theme=dark] .wl .timebox.hurry{background:#a83426;color:white}
+ html[data-theme=dark] .wl .durations button{background:var(--page);border-color:var(--edge)}
+ html[data-theme=dark] .wl .durations button:hover{border-color:var(--gold)}
+ html[data-theme=dark] .wl .durations button[aria-pressed=true]{background:var(--gold);color:var(--onbright);border-color:var(--gold)}
+ html[data-theme=dark] .wl .expresslist b{color:var(--onbright)}
+ html[data-theme=dark] .wl .papertrack button{border-color:var(--edge)}
+ html[data-theme=dark] .wl .papertrack button.solved{background:var(--mint);color:var(--teal);border-color:var(--teal)}
+ html[data-theme=dark] .wl .papertrack button[aria-current]{background:var(--gold);border-color:var(--gold);color:var(--onbright)}
+ html[data-theme=dark] .wl :is(.deckart>div,.deckart::before,.deckart::after){border-color:var(--rule)}
+ html[data-theme=dark] .wl .deckart>div{background:var(--raised)}
+ html[data-theme=dark] .wl .flash{border-color:var(--rule);box-shadow:0 5px 0 var(--raised),0 6px 0 var(--rule),0 11px 0 var(--bar),0 12px 0 var(--rule)}
+
+ /* Formula workshop and the eight interactive experiments */
+ html[data-theme=dark]{--lab-house:#061c26;--lab-door:var(--paper)}
+ html[data-theme=dark] .wl .labtabs a[aria-current]{color:var(--onbright)}
+ html[data-theme=dark] .wl .dials input[type=text]{border-color:var(--edge)}
+ html[data-theme=dark] .wl .labplot svg text{fill:var(--bright)}
+ html[data-theme=dark] .wl .stackplot>div:first-child span{color:var(--onbright)}
+ html[data-theme=dark] .wl .capacity>div div{background:var(--rule)}
+ html[data-theme=dark] .wl .capacity .stop{color:var(--red)}
+ html[data-theme=dark] .wl .roitree>div>div{border-color:var(--rule);background:var(--raised)}
+ html[data-theme=dark] .wl .roitree>div:nth-child(2)>div{color:var(--ink);background:var(--mint);border-color:#368a84}
+ html[data-theme=dark] .wl .roitree>div:last-child>div{background:#253d50;color:var(--ink);border-color:#a47b3a}
+ html[data-theme=dark] .wl .roitree>div:not(:last-child)>div::after,
+ html[data-theme=dark] .wl .roitree>div:nth-child(2)>div::before,
+ html[data-theme=dark] .wl .roitree>div:nth-child(3)>div::before{background:#83aaa9}
+ html[data-theme=dark] .wl .mobileanswer{background:#125951;color:white;box-shadow:0 3px 10px #050e16b0}
+}

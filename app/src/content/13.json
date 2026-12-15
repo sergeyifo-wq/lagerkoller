@@ -1,0 +1,203 @@
+{
+  "id": 13,
+  "title": "Ein Lager oder vier?",
+  "short": "Netzwerkgestaltung",
+  "intro": "In der Donaustadt fehlen Sackerl, in Favoriten stapeln sie sich bis zum Fenster. Die Schichtleiterin wünscht sich einen Blick in alle Lager. Der Finanzchef würde am liebsten drei davon zusperren. Beide reden von Zentralisierung und meinen ziemlich verschiedene Dinge.",
+  "problem": "Wie veränderst du das Logistiknetz so, dass Kundennähe, Vorräte und Transportaufwand zusammenpassen?",
+  "goals": [
+    "Quellen, Senken, Knoten und Verbindungen eines Netzes einzeichnen.",
+    "Vertikale und horizontale Struktur an einem Lieferweg auseinanderhalten.",
+    "Die Wurzelregeln für Sicherheitsbestand und Entfernung mit Einheiten anwenden."
+  ],
+  "pit": "Die Wurzelformel für den Sicherheitsbestand ergibt die Summe über alle Lager. Wer das Ergebnis nochmals mit der Lagerzahl multipliziert, zählt mehrfach.",
+  "teach": "Bei vier Garderoben vor vier Sälen ist dein Mantel näher. Dafür braucht jeder Schalter eine eigene Reserve an Bügeln. Eine gemeinsame Garderobe teilt diese Reserve.",
+  "sections": [
+    {
+      "head": "Den Weg einer Kiste zeichnen",
+      "body": [
+        "Ein Netzwerk bildet die Grundstruktur eines Logistiksystems ab. Zeichne die Backstube als Quelle und das Kaffeehaus als Senke. Weitere Knoten sind etwa Lager und Umschlagplätze. Die Kanten verbinden die Knoten und tragen Güter- oder Informationsflüsse. Beim Rücklauf von Leerkisten wechseln Quelle und Senke ihre Rollen. Grenze deshalb zuerst den betrachteten Fluss ab.",
+        "Vertikal fragst du, über wie viele Stufen die Ware vom Versender zum Empfänger gelangt. Eine direkte Lieferung hat eine Stufe. Schiebt sich ein Verteilzentrum dazwischen, entstehen zwei Transportabschnitte. Horizontal zählst du die Standorte auf derselben Ebene. Drei regionale Auslieferungslager nebeneinander bilden eine dezentrale Stufe. Eine einzelne Sendung besucht normalerweise nur eines davon. Achte auf die Zählweise. Vom Werk über das Zentrallager und ein Regionallager zum Hotel sind es zwei Lagerstufen und drei Transportabschnitte.",
+        "Die Netzwerkstrategie bestimmt auch die Kapazität. Das Lager hat 500 Stellplätze, die Rampe bewältigt 60 Kisten pro Stunde und der Wagen fährt zweimal täglich. Die Daten müssen rechtzeitig vor der Abfahrt vorliegen. Die Grundfrequenz gehört zum Netzkonzept. Welche Gasse der Fahrer am Dienstag zuerst anfährt, ist eine operative Entscheidung."
+      ],
+      "visual": {
+        "type": "compare",
+        "title": "Zähle Stufen und Standorte getrennt",
+        "rows": [
+          [
+            "Direkt",
+            "Backstube → Café. Ein Transportabschnitt ohne Zwischenknoten."
+          ],
+          [
+            "Indirekt",
+            "Backstube → Depot → Café. Zwei Transportabschnitte."
+          ],
+          [
+            "Zentral",
+            "Ein Depot versorgt auf dieser Ebene das gesamte Absatzgebiet."
+          ],
+          [
+            "Dezentral",
+            "Vier parallele Depots teilen das Absatzgebiet untereinander."
+          ]
+        ],
+        "note": "Auch ein einziges zentrales Depot kann auf einem indirekten Lieferweg liegen. Zeichne den Weg und die parallelen Orte ein."
+      },
+      "recall": [
+        "Vier regionale Lager beliefern je zehn Filialen. Muss jede Sendung über vier Lager?",
+        "Nein. Vier ist die Zahl paralleler Lager auf einer Ebene. Die Stufenzahl liest du entlang des konkreten Versandwegs ab."
+      ]
+    },
+    {
+      "head": "Die richtige Struktur hängt vom Bedarf ab",
+      "body": [
+        "Beginne bei den Märkten. Wo wachsen Bevölkerung und Nachfrage, wo liegen die Kunden und wie schnell muss die Ware eintreffen? Ein Fluss auf dem Stadtplan ist ohne Brücke ein stattlicher Umweg. Prüfe deshalb Verkehrsinfrastruktur, Topografie, Abholmöglichkeiten und die tatsächlichen Fahrzeiten. Die geplante Wettbewerbsstrategie entscheidet mit, wie wichtig diese Faktoren sind.",
+        "Eine funktionale Standardware mit regelmäßigem Verbrauch verträgt oft ein kostengünstiges, gut ausgelastetes Netz. Bei einer innovativen Sorte mit schwer vorhersehbarem Absatz zählt schnelles Reagieren. Kurze Haltbarkeit kann zusätzlich den Lieferweg begrenzen. Bilde Gruppen mit ähnlichen Anforderungen, bevor du allen Produkten dasselbe Netz verordnest.",
+        "Prüfe neben Kosten und Lieferservice auch die Anpassungsfähigkeit bei dauerhaften Veränderungen und die Störanfälligkeit bei Ausfällen. Transparenz bedeutet hier, dass etwa Bestände und freie Kapazitäten rechtzeitig bekannt sind. Die Zeit für Planung und Errichtung kann eine technisch gute Lösung ausschließen. Berücksichtige außerdem die sozialen und ökologischen Folgen."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Sieben Merkmale für unterschiedliche Netze",
+        "rows": [
+          [
+            "Volume und Value",
+            "Platzbedarf und Wert beeinflussen Fläche und Kapitalbindung."
+          ],
+          [
+            "Variability und Variety",
+            "Bedarfsschwankungen und Vielfalt erschweren die Vorratsplanung."
+          ],
+          [
+            "Versatility",
+            "Austauschbarkeit erleichtert die Versorgung bei Fehlmengen."
+          ],
+          [
+            "Vulnerability und Velocity",
+            "Kritikalität und Umschlag prägen die nötige Verfügbarkeit."
+          ]
+        ],
+        "note": "Im 7-V-Modell meint Vulnerability die Abhängigkeit von einem Gut. Ein billiges, fehlendes Ventil kann den Ofen stilllegen."
+      },
+      "recall": [
+        "Was unterscheidet Anpassungsfähigkeit und geringe Störanfälligkeit?",
+        "Das Netz kann sich langfristig mit dem Markt verändern. Im zweiten Fall hält es den Betrieb trotz einer Störung aufrecht."
+      ]
+    },
+    {
+      "head": "Was der gemeinsame Vorrat verändert",
+      "body": [
+        "Zentralisierung bündelt Mengen, Fachwissen und Betriebsmittel. Wenn ein Bezirk weniger und der andere mehr als erwartet braucht, kann ein gemeinsamer Vorrat beide bedienen. Dieses Pooling gleicht Schwankungen aus. Große Standorte erlauben Spezialisierung und einheitliche Abläufe. Zu viel Einheitlichkeit kann lokale Besonderheiten überdecken.",
+        "Ein zentrales Lager braucht leistungsfähige Kommissionierung, raschen Umschlag, passende Transporte und gute Kommunikation. Sonst leidet der Lieferservice am Stadtrand. Virtuelle Zentralisierung verbindet getrennte Lager über gemeinsame Bestandsdaten. Die Disposition erkennt freie Mengen und löst Querlieferungen aus. Der zusätzliche Transport kostet weiterhin Zeit und Geld.",
+        "Vergleiche bei gleichem Gesamtabsatz und Serviceziel drei Kostenblöcke. Mehr Standorte erfordern meist zusätzliche Räume und Sicherheitsbestände. Die letzte Strecke zum Kunden wird oft kürzer. Im Hauptlauf vom Werk zu den Lagern können kleinere Sendungen die Auslastung verschlechtern. Deshalb können die gesamten Transportkosten erst fallen und dann wieder steigen. Lagerhauskosten sind oft sprungfix. Erst die nächste Halle löst bei voller Auslastung einen weiteren Fixkostenblock aus."
+      ],
+      "visual": {
+        "type": "table",
+        "title": "Was steckt in den Netzwerkkosten?",
+        "rows": [
+          [
+            "Lagerhauskosten",
+            "Fläche, Personal und Geräte. Ein Standort löst Fixkosten aus."
+          ],
+          [
+            "Bestandskosten",
+            "Gebundenes Kapital und Risiken wie Schwund oder Verderb."
+          ],
+          [
+            "Transportkosten",
+            "Anlieferung an Depots plus Auslieferung an Empfänger."
+          ]
+        ],
+        "note": "Bei unterschiedlichem Service können sich auch die Erlöse ändern. Vergleiche dann den Ergebnisbeitrag der Alternativen."
+      },
+      "recall": [
+        "Senkt eine gemeinsame Datenbank automatisch die physischen Bestände?",
+        "Nein. Erst geänderte Dispositionsregeln und rechtzeitig mögliche Querlieferungen erlauben den gemeinsamen Zugriff auf Reserven."
+      ]
+    },
+    {
+      "head": "Zwei Wurzelregeln mit entgegengesetztem Effekt",
+      "body": [
+        "Nenne den gemeinsamen Sicherheitsbestand für ein Lager S(1) und die Zahl der Lager n. Der gesamte Sicherheitsbestand bei n Lagern lässt sich mit S(n) = S(1) × √n abschätzen. Das Modell unterstellt gleichartige Gebiete mit unkorrelierten Nachfrageschwankungen, vergleichbarer Wiederbeschaffungszeit und gleichem Serviceziel. Eine Saisonspitze in allen Bezirken zugleich schwächt den Ausgleich. Auf mittlere Bestände lässt sich die Wurzelregel bei gleich großen Nachfrageanteilen und Anwendung der klassischen Bestellmengenformel übertragen.",
+        "Für die mittlere Entfernung vom Lager zum Kunden gilt näherungsweise D = k × √(F / n). F ist die Fläche des Marktes in Quadratkilometern. Ein geeigneter dimensionsloser Formfaktor k ergibt D in Kilometern. Der Wert sagt noch nichts über Euro aus. Für eine Kostenrechnung brauchst du zusätzlich gefahrene Strecken, Tourenzahl und Kostensätze.",
+        "Bei vier gleichmäßig verteilten Lagern verdoppelt sich im Modell die gemeinsame Sicherheitsreserve gegenüber einem Lager. Die mittlere Entfernung halbiert sich. Beim Wechsel von einer beliebigen alten zu einer neuen Lagerzahl multiplizierst du die bisherige Gesamtreserve mit der Wurzel aus neuer geteilt durch alte Lagerzahl. Für die Entfernung kehrst du den Bruch um."
+      ],
+      "visual": {
+        "type": "math",
+        "title": "Drei Netze bei 400 km² Fläche und k = 0,5",
+        "rows": [
+          [
+            "Ein Lager",
+            "S(1) = 80 Kisten. D = 0,5 × √400 = 10 km."
+          ],
+          [
+            "Vier Lager",
+            "S(4) = 80 × √4 = 160 Kisten. D = 0,5 × √100 = 5 km."
+          ],
+          [
+            "16 Lager",
+            "S(16) = 80 × √16 = 320 Kisten. D = 0,5 × √25 = 2,5 km."
+          ]
+        ],
+        "note": "Die Distanz ist ein räumlicher Durchschnitt. Ein Transport mit mehreren Stopps legt eine andere Strecke zurück."
+      },
+      "recall": [
+        "Was ergibt der Wechsel von vier auf neun Lager bei bisher 160 Kisten Reserve?",
+        "160 × √(9 / 4) = 160 × 1,5 = 240 Kisten insgesamt. Die bisherige Entfernung sinkt im Modell auf zwei Drittel."
+      ]
+    }
+  ],
+  "study": {
+    "title": "Die Rechnung für den Wiener Stadtrand",
+    "lead": "Ein, vier oder neun Depots könnten dieselben Filialen mit gleichem Service versorgen. In einem Depot braucht die Bäckerei 100 Kisten Sicherheitsbestand. Jede Reservekiste kostet 1 € pro Monat. Die Wurzelregel ist anwendbar. Alle übrigen relevanten Monatskosten stehen in den drei Angeboten.",
+    "steps": [
+      [
+        "Ein Depot",
+        "Der Hauptlauf und die Zustellung kosten zusammen 2.400 €, das Lagerhaus 400 €. Die Reserve kostet 100 × 1 € = 100 €. Insgesamt sind es 2.400 € + 400 € + 100 € = 2.900 € im Monat."
+      ],
+      [
+        "Vier Depots",
+        "Die Transporte sinken auf 1.500 €, die Gebäude kosten 880 €. Der Sicherheitsbestand beträgt insgesamt 100 × √4 = 200 Kisten. Daraus folgen Monatskosten von 1.500 € + 880 € + 200 € = 2.580 €."
+      ],
+      [
+        "Neun Depots",
+        "Kleinere Anlieferungen verteuern den Hauptlauf. Die Transporte kosten 2.000 €, die Gebäude 1.300 €. Die Reserve beträgt 100 × √9 = 300 Kisten. Die Summe ist 2.000 € + 1.300 € + 300 € = 3.600 €."
+      ],
+      [
+        "Vorteil quantifizieren",
+        "Gegenüber einem Depot sparen vier Depots 2.900 € − 2.580 € = 320 € monatlich. Das sind 320 / 2.900 × 100 = 11,03 %. Für neun Depots wären jeden Monat 1.020 € mehr als für vier fällig."
+      ]
+    ],
+    "result": "Vier Depots sind unter den drei geprüften Angeboten am günstigsten. Andere Lagerzahlen wurden nicht untersucht. Ein allgemeines Optimum ist damit noch nicht bewiesen.",
+    "transfer": "Ein IT-System kostet allein im Vierer-Netz 350 € monatlich. Was ändert sich? Mit 2.930 € wird es um 30 € teurer als das einzelne Depot, sofern der Nutzen gleich bleibt."
+  },
+  "terms": [
+    [
+      "Netzwerkstrategie",
+      "Langfristige Festlegung der logistischen Grundstruktur und der Kapazitäten für Güter- und Informationsflüsse."
+    ],
+    [
+      "Vertikale Logistikstruktur",
+      "Zahl und Anordnung der aufeinanderfolgenden Stufen einer Lieferbeziehung."
+    ],
+    [
+      "Horizontale Logistikstruktur",
+      "Zahl und Verteilung der parallelen Standorte auf einer bestimmten Stufe."
+    ],
+    [
+      "Pooling",
+      "Gemeinsame Nutzung von Ressourcen oder Beständen, durch die sich Bedarfsschwankungen ausgleichen können."
+    ],
+    [
+      "Virtuelle Zentralisierung",
+      "Koordination verteilter Bestände über eine gemeinsame Übersicht und die Möglichkeit gegenseitiger Belieferung."
+    ],
+    [
+      "Sicherheitsbestand",
+      "Reserve gegen Unsicherheit etwa bei der Nachfrage oder der Wiederbeschaffungszeit."
+    ]
+  ],
+  "summary": [
+    "Vertikal zählst du Stufen auf einem Weg. Horizontal zählst du Standorte derselben Ebene.",
+    "Im Wurzelmodell wächst die gesamte Reserve mit √n und die mittlere Entfernung sinkt mit 1 / √n.",
+    "Vergleiche Lagerhaus-, Bestands- und Transportkosten zusammen bei gleichem Service und Absatz."
+  ]
+}

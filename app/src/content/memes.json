@@ -1,0 +1,1282 @@
+[
+  {
+    "id": 1,
+    "ch": 1,
+    "part": 1,
+    "name": "Bedürfnis & Bedarf",
+    "top": "ICH HAB HUNGER",
+    "bottom": "MEIN KONTO HAT BEDENKEN",
+    "q": "Du willst ein Kipferl, hast Geld dabei und bestellst es. Ab wann zeigt sich deine Nachfrage am Markt?",
+    "options": [
+      "Beim ersten Magenknurren",
+      "Mit der Bestellung am Tresen",
+      "Sobald du den Preis kennst"
+    ],
+    "key": 1,
+    "joke": "Dein Bauch schreibt keine Bestellung. Leider.",
+    "explain": "Ein empfundenes Defizit ist ein Bedürfnis. Konkretisiert und mit Kaufkraft gedeckt wird es zum Bedarf. Mit dem Kaufentschluss am Markt wird die Nachfrage wirksam.",
+    "real": "Ein Wunsch allein ist noch kein Kauf am Markt.",
+    "cap": "Hunger löst automatisch eine Bestellung aus.",
+    "alt": "Ein schwarzes Kätzchen drückt seine Nase an die Auslage."
+  },
+  {
+    "id": 2,
+    "ch": 1,
+    "part": 2,
+    "name": "Sachziel & Formalziel",
+    "top": "CHEF SAGT HÖHERE MARGE",
+    "bottom": "ICH HAB DIE PORTION ANGEPASST",
+    "q": "Welches Ziel beschreibt das Angebot selbst, also ein spezielles Sachziel?",
+    "options": [
+      "8 % Umsatzrendite erzielen",
+      "Die Kosten pro Stück senken",
+      "100 vegane Kipferl für ein Hotel backen"
+    ],
+    "key": 2,
+    "joke": "Ein Kipferl in 4K. Die Portion in 144p.",
+    "explain": "Das Sachziel legt die zu erbringende Leistung und den Adressaten fest. Formalziele wie Gewinn oder Rentabilität bewerten den wirtschaftlichen Erfolg.",
+    "real": "Ein konkretes Leistungsangebot ist ein Sachziel.",
+    "cap": "Die angestrebte Rendite ist ein spezielles Sachziel.",
+    "alt": "Eine Katze im Anzug präsentiert ein winziges Kipferl auf einer riesigen Platte."
+  },
+  {
+    "id": 3,
+    "ch": 1,
+    "part": 3,
+    "name": "Nachhaltigkeit",
+    "top": "1 KISTE GESPART",
+    "bottom": "3 LEERFAHRTEN GEGÖNNT",
+    "q": "Was brauchst du für einen fairen Vergleich von Mehrweg und Einweg?",
+    "options": [
+      "Gleiche Lieferleistung samt Rückweg und Wäsche",
+      "Nur das Gewicht einer leeren Kiste",
+      "Den Stückpreis beim ersten Einkauf"
+    ],
+    "key": 0,
+    "joke": "Die Kiste hat mehr Reisetage als du.",
+    "explain": "Vergleiche etwa 1.000 intakte Lieferungen. Berücksichtige Umläufe, Rücktransport, Reinigung, Kosten und Arbeitsbelastung. Ein einzelner Umweltindikator deckt nur eine Dimension ab.",
+    "real": "Zusätzliche Rückfahrten können den Mehrwegvorteil schmälern.",
+    "cap": "Mehrweg gewinnt bei jeder Umlaufzahl und jedem Rückweg.",
+    "alt": "Ein Otter strampelt mit einem Turm aus grünen Kisten."
+  },
+  {
+    "id": 4,
+    "ch": 1,
+    "part": 4,
+    "name": "Funktionsübergreifende Planung",
+    "top": "ALLE WOLLEN DINKEL",
+    "bottom": "EINKAUF HAT DEN CHAT VERLASSEN",
+    "q": "Der Verkauf verspricht ab morgen dreimal so viel Dinkelbrot. Was sichert die Zusage am ehesten ab?",
+    "options": [
+      "Nur die billigste Mehlsorte einkaufen",
+      "Material, Ofenzeit und Tour gemeinsam prüfen",
+      "Dem Fahrer den Absatzplan am Morgen schicken"
+    ],
+    "key": 1,
+    "joke": "Vier Abteilungen tippen … niemand liefert.",
+    "explain": "Beschaffung, Produktion und Logistik greifen ineinander. Die Zusage ist nur tragfähig, wenn Material, Kapazität und Transport zum richtigen Termin zusammenpassen.",
+    "real": "Eine Kundenzusage kann mehrere Funktionsbereiche binden.",
+    "cap": "Freie Lieferwagen garantieren allein die Lieferfähigkeit.",
+    "alt": "Vier Tauben in Warnwesten verknoten sich im Telefonkabel."
+  },
+  {
+    "id": 5,
+    "ch": 2,
+    "part": 1,
+    "name": "Arbeitsteilung",
+    "top": "WAR EIGENTLICH KLAR",
+    "bottom": "DASS DAS WER ANDERER MACHT",
+    "q": "Jede Abteilung arbeitet schneller, doch die Aufträge warten länger. Wo schaust du zuerst nach?",
+    "options": [
+      "Bei der Farbe der Verpackung",
+      "Beim Jahreszins der Bank",
+      "Bei Wartezeiten an den Übergaben"
+    ],
+    "key": 2,
+    "joke": "Gruppenarbeit mit vier Gruppenleitern.",
+    "explain": "Spezialisierung kann Einzelaufgaben beschleunigen. Mehr Schnittstellen erhöhen aber den Koordinationsbedarf. Miss den gesamten Auftrag einschließlich der Liegezeiten.",
+    "real": "Kurze Bearbeitungszeiten schließen lange Wartezeiten nicht aus.",
+    "cap": "Ein Optimum in jeder Abteilung garantiert das Prozessoptimum.",
+    "alt": "Vier Hamster zeigen in einer Besprechung aufeinander."
+  },
+  {
+    "id": 6,
+    "ch": 2,
+    "part": 2,
+    "name": "Funktion & Prozess",
+    "top": "BITTE BLEIB IN DER LEITUNG",
+    "bottom": "DU BIST JETZT DER PROZESS",
+    "q": "Ein Sonderauftrag wandert von Verkauf über Einkauf und Backstube bis zum Versand. Was beschreibt diesen Ablauf?",
+    "options": [
+      "Ein bereichsübergreifender Geschäftsprozess",
+      "Ein einzelner Funktionsbereich",
+      "Eine reine Bilanzposition"
+    ],
+    "key": 0,
+    "joke": "Dein Auftrag hat gerade vier Abteilungen bereist.",
+    "explain": "Eine Funktion bündelt gleichartige Aufgaben. Ein Prozess verbindet Aktivitäten in ihrer zeitlichen und sachlichen Reihenfolge bis zum Ergebnis für den Kunden.",
+    "real": "Ein Prozess kann mehrere Funktionsbereiche durchqueren.",
+    "cap": "Ein Prozess endet zwingend an der Abteilungsgrenze.",
+    "alt": "Eine Callcenter-Katze jongliert mit mehreren Telefonen."
+  },
+  {
+    "id": 7,
+    "ch": 2,
+    "part": 3,
+    "name": "Transformationsebenen",
+    "top": "WARE SCHON DA",
+    "bottom": "GELD GERADE AM TIPPEN",
+    "q": "Die Kiste kommt am Dienstag, die Zahlung am Freitag. Wohin gehört die automatische Liefermeldung?",
+    "options": [
+      "Güterebene",
+      "Dispositive Ebene",
+      "Finanzebene"
+    ],
+    "key": 1,
+    "joke": "Paket, Push-Nachricht und Paycheck haben getrennte Kalender.",
+    "explain": "Das Gut bewegt sich physisch. Der Geldfluss gehört zur Finanzebene. Aufträge, Planung und Statusmeldungen bilden die dispositive Ebene. Diese Vorgänge dürfen zeitlich auseinanderfallen.",
+    "real": "Eine Versandmeldung ist ein Informationsfluss.",
+    "cap": "Eine digitale Versandmeldung ist dem Geldfluss zuzuordnen.",
+    "alt": "Ein Waschbär hält ein Paket und ein Bündel Geldscheine."
+  },
+  {
+    "id": 8,
+    "ch": 2,
+    "part": 4,
+    "name": "Managementebenen",
+    "top": "ICH PLANE NUR KURZ",
+    "bottom": "DIE NÄCHSTEN 15 JAHRE",
+    "q": "Die Bäckerei legt ein zentrales Werk für ganz Österreich fest. Auf welcher Ebene liegt der Beschluss?",
+    "options": [
+      "Operativ",
+      "Taktisch",
+      "Strategisch"
+    ],
+    "key": 2,
+    "joke": "Der Kollege hat im Tagesplan gerade ein Bundesland platziert.",
+    "explain": "Die strategische Ebene bestimmt langfristige Strukturen und Erfolgspotenziale. Taktische Planung übersetzt sie etwa in Saisonkapazitäten, die operative Ebene in die heutige Schicht.",
+    "real": "Die Standortwahl eines neuen Werks bindet langfristig Ressourcen.",
+    "cap": "Das Beladen der heutigen Tour ist strategische Netzplanung.",
+    "alt": "Ein Huhn mit Bauhelm untersucht ein Stadtmodell."
+  },
+  {
+    "id": 9,
+    "ch": 3,
+    "part": 1,
+    "name": "Produktionsfaktoren",
+    "top": "BRO ICH BIN KEIN INPUT",
+    "bottom": "ICH BIN DER GANZE MEHLSTAUB",
+    "q": "Welche Zuordnung passt zum Produktionsfaktor Betriebsmittel?",
+    "options": [
+      "Mehl im Teig",
+      "Der wiederverwendbare Backofen",
+      "Die Arbeitszeit der Bäckerin"
+    ],
+    "key": 1,
+    "joke": "Der Ofen kommt nach dem Backen nicht ins Sackerl.",
+    "explain": "Betriebsmittel stellen ihre Leistung mehrfach bereit. Werkstoffe werden verbraucht oder verarbeitet. Arbeitskraft und dispositive Tätigkeiten ergänzen den Faktoreinsatz.",
+    "real": "Ein mehrfach verwendeter Scanner ist ein Betriebsmittel.",
+    "cap": "Das Mehl im Brot ist ein dauerhaftes Betriebsmittel.",
+    "alt": "Eine Bäckerkatze verschwindet in einer Mehlwolke."
+  },
+  {
+    "id": 10,
+    "ch": 3,
+    "part": 2,
+    "name": "Werkstoffe",
+    "top": "DU SOLLST DEN TEIG RÜHREN",
+    "bottom": "NICHT DER TEIG SEIN",
+    "q": "Der Ofen verbraucht Strom. Wie ordnest du ihn im Werkstoffschema ein?",
+    "options": [
+      "Betriebsstoff",
+      "Hilfsstoff im Produkt",
+      "Rohstoff im Produkt"
+    ],
+    "key": 0,
+    "joke": "Strom steckt in der Rechnung. Im Kipferl hoffentlich keiner.",
+    "explain": "Energie wird zur Leistungserstellung verbraucht, ohne als stofflicher Bestandteil ins Gebäck einzugehen. Rohstoffe sind Hauptbestandteile, Hilfsstoffe Nebenbestandteile des Erzeugnisses.",
+    "real": "Ein Betriebsstoff kann verbraucht werden, ohne ins Produkt einzugehen.",
+    "cap": "Betriebsstoff und Betriebsmittel bezeichnen denselben Faktortyp.",
+    "alt": "Ein weißer Hund sitzt zwischen Zutaten in einer Rührschüssel."
+  },
+  {
+    "id": 11,
+    "ch": 3,
+    "part": 3,
+    "name": "Faktorbeziehungen",
+    "top": "NOCH EIN GYMBRO",
+    "bottom": "ERSETZT KEIN TISCHBEIN",
+    "q": "Du hast zehn Platten und 38 Beine. Ein Tisch braucht vier Beine und eine Platte. Wie viele ganze Tische gehen?",
+    "options": [
+      "Zehn",
+      "Neuneinhalb",
+      "Neun"
+    ],
+    "key": 2,
+    "joke": "Auf dem halben Tisch wackelt der Proteinshake.",
+    "explain": "Bei festen Einsatzverhältnissen begrenzt das kleinste Mengenverhältnis den Output. Das Minimum aus 10 und 38 ÷ 4 beträgt 9,5. Für ganze Tische wird abgerundet.",
+    "real": "Bei festem Rezept können sich fehlende Beine und übrige Platten nicht ersetzen.",
+    "cap": "38 Beine reichen bei genügend Platten für zehn vierbeinige Tische.",
+    "alt": "Zwei sportliche Wasserschweine halten einen unvollständigen Stuhl."
+  },
+  {
+    "id": 12,
+    "ch": 3,
+    "part": 4,
+    "name": "Engpass",
+    "top": "OFEN AUF TURBO",
+    "bottom": "PACKTISCH AUF FLUGMODUS",
+    "q": "Formen schafft 120, Backen 150 und Packen 100 Stück pro Stunde. Was bringt ein Ofen mit 200 Stück pro Stunde für den laufenden Durchsatz?",
+    "options": [
+      "+50 Stück pro Stunde",
+      "Keine Steigerung",
+      "+20 Stück pro Stunde"
+    ],
+    "key": 1,
+    "joke": "Du hast den Stau jetzt in einer schöneren Schlange.",
+    "explain": "Die kleinste Stationsrate begrenzt eine serielle Linie im eingeschwungenen Zustand. Ohne Ausschuss bleiben es 100 Stück pro Stunde. Erst eine Entlastung des Packtischs bringt mehr Output.",
+    "real": "Eine schnellere Station vor dem Engpass kann den Zwischenbestand erhöhen.",
+    "cap": "Bei einer seriellen Linie bestimmt die schnellste Station den Durchsatz.",
+    "alt": "Ein Faultier packt vor einem riesigen Kartonstapel."
+  },
+  {
+    "id": 13,
+    "ch": 4,
+    "part": 1,
+    "name": "Effektivität & Effizienz",
+    "top": "REKORDZEIT GEFAHREN",
+    "bottom": "FALSCHES LAND",
+    "q": "Ziel war Salzburg bis zehn Uhr. Die Tour endet um acht in Split. Was ist sicher?",
+    "options": [
+      "Das Lieferziel wurde verfehlt.",
+      "Die Lieferung war effizient, weil sie früh war.",
+      "Die Kosten waren minimal."
+    ],
+    "key": 0,
+    "joke": "Speedrun Any% mit falschem Endgegner.",
+    "explain": "Effektivität misst die Zielerreichung. Für Effizienz muss man Ergebnis und Mitteleinsatz in Beziehung setzen. Eine kurze Fahrzeit allein belegt kein gutes Verhältnis für die geforderte Leistung.",
+    "real": "Eine schnelle Falschlieferung verfehlt das Lieferziel.",
+    "cap": "Bei einer Lieferung an die falsche Adresse sichert Pünktlichkeit die Effektivität.",
+    "alt": "Eine Gans liefert am falschen Strand aus."
+  },
+  {
+    "id": 14,
+    "ch": 4,
+    "part": 2,
+    "name": "Arbeitsproduktivität",
+    "top": "WIR WAREN ZU VIERT",
+    "bottom": "EXCEL ZÄHLT NUR MICH",
+    "q": "Vier Personen backen in drei Stunden 600 Kipferl. Wie hoch ist die Arbeitsproduktivität?",
+    "options": [
+      "200 Stück pro Personenstunde",
+      "150 Stück pro Personenstunde",
+      "50 Stück pro Personenstunde"
+    ],
+    "key": 2,
+    "joke": "Alle vier kriegen Stunden. Auch der mit dem Energy.",
+    "explain": "Die Arbeitsproduktivität ist Output je Arbeitsinput. 4 × 3 = 12 Personenstunden. 600 ÷ 12 = 50 Stück pro Personenstunde. 200 wäre die Stundenleistung des Teams.",
+    "real": "Bei vier Personen über drei Stunden fallen zwölf Personenstunden an.",
+    "cap": "600 Stück in zwölf Personenstunden ergeben 200 Stück je Personenstunde.",
+    "alt": "Ein Hamster rennt im Rad neben einem Energydrink."
+  },
+  {
+    "id": 15,
+    "ch": 4,
+    "part": 3,
+    "name": "Wirtschaftlichkeit",
+    "top": "600 REIN 500 RAUS",
+    "bottom": "BIN ICH JETZT REICH",
+    "q": "600 € bewertete Leistung treffen auf 500 € Kosten. Welche Wirtschaftlichkeit ergibt sich?",
+    "options": [
+      "16,67 %",
+      "1,20",
+      "0,83"
+    ],
+    "key": 1,
+    "joke": "Der Nenner hat wieder die Gruppe gewechselt.",
+    "explain": "Wirtschaftlichkeit = bewertete Leistung ÷ Kosten = 1,20. Wenn 600 € zugleich Umsatz und 100 € Gewinn sind, beträgt die Umsatzrentabilität dagegen 100 ÷ 600 = 16,67 %.",
+    "real": "Leistung von 600 € bei 500 € Kosten ergibt eine Wirtschaftlichkeit von 1,2.",
+    "cap": "Umsatzrendite ist grundsätzlich Leistung geteilt durch Kosten.",
+    "alt": "Ein Ferkel mit Brille zählt Münzen am Taschenrechner."
+  },
+  {
+    "id": 16,
+    "ch": 4,
+    "part": 4,
+    "name": "Verkehrsleistung",
+    "top": "RÜCKTOUR VOLL BELADEN",
+    "bottom": "MIT LUFT",
+    "q": "Ein Lkw fährt 100 km mit 8 t und 50 km leer zurück. Wie viel Verkehrsleistung erbringt er in Tonnenkilometern?",
+    "options": [
+      "800 tkm",
+      "1.200 tkm",
+      "150 tkm"
+    ],
+    "key": 0,
+    "joke": "Luft zahlt keine Fracht. Diesel will trotzdem Geld.",
+    "explain": "Addiere für jede Strecke Ladungsmasse × Entfernung. 8 × 100 + 0 × 50 = 800 tkm. Für die kilometerabhängigen Fahrzeugkosten zählen alle 150 gefahrenen Kilometer.",
+    "real": "Leerkilometer verursachen variable Fahrzeugkosten.",
+    "cap": "Eine Leerfahrt erhöht die beförderten Tonnenkilometer.",
+    "alt": "Ein Kätzchen schaut in einen leeren Laderaum."
+  },
+  {
+    "id": 17,
+    "ch": 5,
+    "part": 1,
+    "name": "Bilanz & Kapitalbindung",
+    "top": "GELD IST EH DA",
+    "bottom": "LIEGT IN DER TIEFKÜHLTRUHE",
+    "q": "Wo stehen 8.000 € an verkaufsfertigen TK-Kipferln in der Bilanz der Bäckerei?",
+    "options": [
+      "Auf der Passivseite als Kredit",
+      "Im Anlagevermögen",
+      "Im Umlaufvermögen"
+    ],
+    "key": 2,
+    "joke": "Du kannst dein Vermögen aufbacken. Die Miete eher nicht.",
+    "explain": "Die Aktivseite zeigt die Mittelverwendung. Vorräte gehören zum Umlaufvermögen und binden Kapital bis zum Abbau des Bestands. Die langfristig genutzte Tiefkühlanlage gehört zum Anlagevermögen.",
+    "real": "Verkaufsfertige Ware gehört zum Umlaufvermögen.",
+    "cap": "Ein Vorrat ist allein wegen seiner langen Lagerdauer Anlagevermögen.",
+    "alt": "Eine angefrorene Katze hütet einen Tiefkühlraum voller Kipferl."
+  },
+  {
+    "id": 18,
+    "ch": 5,
+    "part": 2,
+    "name": "Gewinnermittlung",
+    "top": "UMSATZ WIE EIN KAISER",
+    "bottom": "GEWINN WIE EIN LEHRLING",
+    "q": "Vereinfachte GuV in Tsd. €. Umsatz 1.200, Warenaufwand 500, weitere variable Kosten 350, Fixkosten 250, Steuern 15. Was bleibt nach Steuern?",
+    "options": [
+      "85",
+      "100",
+      "700"
+    ],
+    "key": 0,
+    "joke": "Ein Bon bis zum Mond, eine Münze für dich.",
+    "explain": "1.200 − 500 = 700 Bruttomarge. Nach weiteren variablen Kosten bleiben 350, nach Fixkosten 100 und nach Steuern 85. Jede Kostenposition darf nur einmal abgezogen werden.",
+    "real": "Bereits berücksichtigter Warenaufwand darf nicht nochmals abgezogen werden.",
+    "cap": "Die Bruttomarge entspricht immer dem Jahresüberschuss.",
+    "alt": "Eine Ente im Anzug verschwindet in einer Kassenbonrolle."
+  },
+  {
+    "id": 19,
+    "ch": 5,
+    "part": 3,
+    "name": "DuPont-ROI",
+    "top": "ICH HAB ALLES VERBUNDEN",
+    "bottom": "DER UMSATZ KÜRZT SICH WEG",
+    "q": "4 % Umsatzrentabilität und zehn Kapitalumschläge im Jahr. Wie hoch ist der ROI im DuPont-Modell?",
+    "options": [
+      "14 %",
+      "40 %",
+      "0,4 %"
+    ],
+    "key": 1,
+    "joke": "Der Umsatz kam zweimal zum Meeting und ist dann gegangen.",
+    "explain": "Gewinn ÷ Umsatz × Umsatz ÷ eingesetztes Kapital = Gewinn ÷ Kapital. Bei positiven Bezugsgrößen ergeben 0,04 × 10 = 0,40 und damit 40 % ROI. Beide Äste müssen denselben Umsatz verwenden.",
+    "real": "Im DuPont-System multiplizierst du Marge und Kapitalumschlag.",
+    "cap": "Vier Prozent Marge plus zehn Umschläge ergeben 14 Prozent ROI.",
+    "alt": "Ein Chihuahua hat ein chaotisches Fadendiagramm an die Tafel gebaut."
+  },
+  {
+    "id": 20,
+    "ch": 5,
+    "part": 4,
+    "name": "ROI-Hebel",
+    "top": "MARGE KLEIN",
+    "bottom": "UMSCHLAG IM BEAST MODE",
+    "q": "Der Gewinn bleibt bei 30. Das eingesetzte Kapital sinkt von 300 auf 200. Was passiert mit dem ROI?",
+    "options": [
+      "Er bleibt bei 10 %.",
+      "Er fällt auf 6,67 %.",
+      "Er steigt von 10 % auf 15 %."
+    ],
+    "key": 2,
+    "joke": "Gleicher Zähler, kleinerer Nenner, großer Auftritt.",
+    "explain": "30 ÷ 300 = 10 %, 30 ÷ 200 = 15 %. Das sind fünf Prozentpunkte oder 50 % relativer Zuwachs. Der Lagerabbau hilft nur, soweit dadurch keine relevanten Gewinne verloren gehen.",
+    "real": "Kapitalfreisetzung erhöht bei konstant positivem Gewinn die Rendite.",
+    "cap": "Ein kleinerer Bestand erhöht die Rendite unabhängig von Fehlmengenkosten.",
+    "alt": "Ein Hamster dreht in einem Rad aus Goldmünzen seine Runden."
+  },
+  {
+    "id": 21,
+    "ch": 6,
+    "part": 1,
+    "name": "Prozesslandkarte",
+    "top": "HAB DEN PROZESS VISUALISIERT",
+    "bottom": "JETZT HABEN WIR PASTA",
+    "q": "Was ist ein Unterstützungsprozess in einer Bäckerei, die Gebäck verkauft?",
+    "options": [
+      "Die Personalabrechnung erstellen",
+      "Kundengebäck backen",
+      "Bestellungen an Hotels ausliefern"
+    ],
+    "key": 0,
+    "joke": "Wenn die Prozesslandkarte al dente ist.",
+    "explain": "Kernprozesse erzeugen die Marktleistung für den Kunden. Unterstützungsprozesse stellen Voraussetzungen bereit. Führungsprozesse geben Ziele und Regeln vor. Entscheidend ist die Rolle des Ablaufs.",
+    "real": "Die Lohnabrechnung kann ein Unterstützungsprozess sein.",
+    "cap": "Eine Abteilungsbezeichnung reicht zur Prozessklassifikation aus.",
+    "alt": "Ein verwirrter Corgi hält ein Organigramm aus Spaghetti."
+  },
+  {
+    "id": 22,
+    "ch": 6,
+    "part": 2,
+    "name": "Little & Durchlaufzeit",
+    "top": "BIN GLEICH DRAN",
+    "bottom": "SEIT DREI GENERATIONEN",
+    "q": "Im stabilen System sind im Mittel 15 Körbe. Fünf Körbe verlassen es pro Stunde. Wie lange bleibt ein Korb im Mittel?",
+    "options": [
+      "75 Stunden",
+      "3 Stunden",
+      "20 Minuten"
+    ],
+    "key": 1,
+    "joke": "Durchsatz ist, wie viele rauskommen. Du bist noch drin.",
+    "explain": "Little verbindet Mittelwerte an derselben Systemgrenze. Bestand = Durchsatz × Durchlaufzeit. Umgestellt ergibt das 15 Körbe ÷ 5 Körbe je Stunde = 3 Stunden.",
+    "real": "Im stabilen System gilt im Mittel Bestand gleich Durchsatz mal Durchlaufzeit.",
+    "cap": "Bei unverändertem Durchsatz halbiert doppelter Bestand die Durchlaufzeit.",
+    "alt": "Eine Schildkröte wartet unter einem Dutzend Uhren."
+  },
+  {
+    "id": 23,
+    "ch": 6,
+    "part": 3,
+    "name": "Lean",
+    "top": "DIGITALISIERUNG LÄUFT",
+    "bottom": "ICH DRUCK DAS PDF ZWEIMAL",
+    "q": "Welche Änderung beseitigt hier direkt unnötige Bearbeitung?",
+    "options": [
+      "Ein dritter Ausdruck zur Kontrolle",
+      "Ein schnellerer Drucker für alle Kopien",
+      "Auftragsdaten einmal erfassen und weiterverwenden"
+    ],
+    "key": 2,
+    "joke": "Jedes Mal, wenn du kopierst, bekommt ein Ordner Nachwuchs.",
+    "explain": "Lean betrachtet den Wert aus Kundensicht. Doppelerfassung bindet Zeit und erzeugt Fehler. Ein gemeinsamer verlässlicher Datensatz kann die Wiederholung vermeiden.",
+    "real": "Doppelte Dateneingabe kann Verschwendung sein.",
+    "cap": "Jede schnellere Ausführung einer unnötigen Tätigkeit entfernt deren Ursache.",
+    "alt": "Ein Kugelfisch geht in doppelten Formularen unter."
+  },
+  {
+    "id": 24,
+    "ch": 6,
+    "part": 4,
+    "name": "Kaizen & BPR",
+    "top": "CHEF SAGT KLEINE ÄNDERUNG",
+    "bottom": "ICH HOL DEN BAGGER",
+    "q": "Fünf Freigaben entfallen. Ein Team verantwortet den ganzen Auftrag von Grund auf neu. Welcher Ansatz passt eher?",
+    "options": [
+      "Kaizen",
+      "Business Process Reengineering",
+      "Bestandsbündelung"
+    ],
+    "key": 1,
+    "joke": "Die alte Freigabekette wurde zuletzt beim Sperrmüll gesehen.",
+    "explain": "BPR gestaltet einen Prozess grundlegend neu. Kaizen verbessert ihn fortlaufend in kleineren Schritten. Für beide Ansätze sind Zuständigkeiten und die Einbindung der Betroffenen wichtig.",
+    "real": "Kaizen setzt auf fortlaufende Verbesserungen.",
+    "cap": "Ein kompletter Neuentwurf ist das typische Merkmal von Kaizen.",
+    "alt": "Eine schwarze Katze räumt mit einem Mini-Bulldozer das Büro um."
+  },
+  {
+    "id": 25,
+    "ch": 7,
+    "part": 1,
+    "name": "Supply Chain",
+    "top": "WIR SIND NUR KOLLEGEN",
+    "bottom": "AUCH WIR",
+    "q": "Bauer, Mühle, Bäckerei und Hotel teilen Absatzdaten und planen die Mengen gemeinsam. Was machen sie?",
+    "options": [
+      "Supply Chain Management",
+      "Nur innerbetriebliche Fertigungssteuerung",
+      "Ausschließlich externes Rechnungswesen"
+    ],
+    "key": 0,
+    "joke": "Die Chain ist echt. Der Gruppenchat leider auch.",
+    "explain": "Die Supply Chain ist das Netzwerk beteiligter Akteure. Supply Chain Management koordiniert ihre Prozesse, Informationen und Entscheidungen über Unternehmensgrenzen hinweg.",
+    "real": "Gemeinsame Absatzdaten können die unternehmensübergreifende Planung verbessern.",
+    "cap": "Eine Supply Chain endet grundsätzlich am Werkstor.",
+    "alt": "Ziege, Bäckerkatze und Hotelhund hängen an derselben Kette."
+  },
+  {
+    "id": 26,
+    "ch": 7,
+    "part": 2,
+    "name": "Gesamtkosten",
+    "top": "MEIN LKW IST VOLL",
+    "bottom": "DEIN LAGER JETZT AUCH",
+    "q": "Gebündelte Fahrten sparen 300 €. Beim Hotel entstehen 420 € zusätzliche Lagerkosten. Was gilt für die Kette bei sonst gleichen Bedingungen?",
+    "options": [
+      "Sie spart 300 €.",
+      "Sie spart 120 €.",
+      "Ihre Kosten steigen um 120 €."
+    ],
+    "key": 2,
+    "joke": "Mein KPI glänzt. Euer Keller ist ein Escape Room.",
+    "explain": "Rechne über dieselbe Periode und alle betroffenen Stufen. Die Veränderung der Gesamtkosten beträgt −300 € + 420 € = +120 €. Die lokale Ersparnis reicht für eine Gesamtbeurteilung nicht aus.",
+    "real": "Ein Transportkostenvorteil kann durch zusätzliche Lagerkosten überkompensiert werden.",
+    "cap": "Voll ausgelastete Lkw reichen als Nachweis minimaler Gesamtkosten aus.",
+    "alt": "Ein glücklicher Papagei liefert einem überfüllten Café noch mehr Kartons."
+  },
+  {
+    "id": 27,
+    "ch": 7,
+    "part": 3,
+    "name": "Lean oder agil",
+    "top": "ALLE WOLLTEN PINK",
+    "bottom": "BIS HEUTE FRÜH",
+    "q": "Gestern Himbeere, heute Matcha. Welche Kette passt zum schwer vorhersehbaren Sortenmix?",
+    "options": [
+      "Maximale Vorproduktion jeder fertigen Sorte",
+      "Flexible Basisproduktion mit später Sortenwahl",
+      "Starre Jahreslose ohne Absatzdaten"
+    ],
+    "key": 1,
+    "joke": "Der Algorithmus hat über Nacht die Glasur gewechselt.",
+    "explain": "Eine agile Kette reagiert flexibel auf unsichere Nachfrage. Eine gemeinsame Basis mit später Variantenbildung reduziert das Sortimentsrisiko. Bei stabiler Standardnachfrage kann eine schlanke Auslegung genügen.",
+    "real": "Eine späte Variantenwahl kann bei unsicherem Sortenmix helfen.",
+    "cap": "Sehr volatile Nachfrage spricht immer für starre Jahreslose.",
+    "alt": "Eine Katze sitzt zwischen Bergen rosafarbener Donuts und einem leeren Tablett."
+  },
+  {
+    "id": 28,
+    "ch": 7,
+    "part": 4,
+    "name": "Bullwhip-Effekt",
+    "top": "ICH BESTELL EIN KIPFERL MEHR",
+    "bottom": "DIE LIEFERKETTE SO",
+    "q": "Im Café schwankt der Absatz kaum. Bei der Mühle explodieren die Bestellschwankungen. Was ist da los?",
+    "options": [
+      "Ein Engpass",
+      "Der Bullwhip-Effekt",
+      "Der Rebound-Effekt"
+    ],
+    "key": 1,
+    "joke": "Das Café niest. Die Mühle bestellt einen neuen Kontinent.",
+    "explain": "Beim Bullwhip-Effekt schwanken Bestellungen stromaufwärts stärker als der Endabsatz. Bündelung, Prognosekorrekturen und doppelte Sicherheitszuschläge verstärken das Signal. Geteilte Abverkaufsdaten können es dämpfen.",
+    "real": "Stärkere Bestellschwankungen stromaufwärts kennzeichnen den Bullwhip-Effekt.",
+    "cap": "Bullwhip erfordert einen dauerhaften Anstieg der Endnachfrage.",
+    "alt": "Eine panische orange Staplerkatze flieht vor einer Lawine von Kipferln."
+  },
+  {
+    "id": 29,
+    "ch": 8,
+    "part": 1,
+    "name": "Bäckereifall",
+    "top": "NUR EINE KLEINE TORTE",
+    "bottom": "MIT UNSERER GANZEN LORE",
+    "q": "Bei „Der Mann“ wird Standardgebäck nach Prognose gebacken. Eine individuelle Festtagstorte startet erst nach dem Auftrag. Welche Reihenfolge passt?",
+    "options": [
+      "Make to Stock, dann Make to Order",
+      "Make to Order, dann Make to Stock",
+      "Zweimal Make to Stock"
+    ],
+    "key": 0,
+    "joke": "Die Filiale kennt ihren Montag. Deine Hochzeit kennt sie nicht.",
+    "explain": "Make to Stock produziert für erwarteten Absatz. Make to Order startet auf konkreten Kundenauftrag. Die personalisierte Torte ist ein Transferbeispiel für die zweite Logik.",
+    "real": "Standardgebäck für erwarteten Filialabsatz kann Make to Stock sein.",
+    "cap": "Fertigung erst nach einem konkreten Auftrag ist Make to Stock.",
+    "alt": "Eine anspruchsvolle Katzenbraut erwartet eine individuelle Torte."
+  },
+  {
+    "id": 30,
+    "ch": 8,
+    "part": 2,
+    "name": "Expedit",
+    "top": "600 SEMMELN GEZÄHLT",
+    "bottom": "ALLE IN DER FALSCHEN FILIALE",
+    "q": "Welche Tätigkeit gehört im Bäckereifall zum Expedit?",
+    "options": [
+      "Getreide im Jahresvertrag sichern",
+      "Finanzierung des Ofens festlegen",
+      "Gebäck den Filialaufträgen zuordnen und bereitstellen"
+    ],
+    "key": 2,
+    "joke": "Die Gesamtmenge hat eine Eins. Die Zuordnung wiederholt das Semester.",
+    "explain": "Im Expedit laufen Kommissionierung und Versandvorbereitung zusammen. Prüfe je Auftrag die richtigen Sorten, Mengen und Termine. Eine richtige Gesamtmenge reicht dafür nicht aus.",
+    "real": "Kommissioniergenauigkeit misst die korrekte Zusammenstellung.",
+    "cap": "Die richtige Gesamtsumme garantiert richtige Filialkisten.",
+    "alt": "Ein Waschbär versucht Brötchen auf drei Kisten zu verteilen."
+  },
+  {
+    "id": 31,
+    "ch": 8,
+    "part": 3,
+    "name": "Druckerlogistik",
+    "top": "ICH BIN EIN DRUCKER",
+    "bottom": "MEINE NATIONALITÄT KOMMT SPÄTER",
+    "q": "Kühne + Nagel ergänzt beim Grundgerät spät das länderspezifische Zubehör. Wie heißt diese Logik?",
+    "options": [
+      "Vollständige Spekulation",
+      "Postponement",
+      "Reine Transportbündelung"
+    ],
+    "key": 1,
+    "joke": "Das Gerät hat den Server schon betreten. Die Region wird später gewählt.",
+    "explain": "Späte Länderausstattung ist ein zusätzlicher Wertschöpfungsdienst. Der gemeinsame Grundbestand bleibt länger flexibel verwendbar. Das verringert das Risiko übrig gebliebener Ländervarianten.",
+    "real": "Späte Länderausstattung kann ein Value Added Service sein.",
+    "cap": "Das frühe Festlegen aller Landesversionen ist Postponement.",
+    "alt": "Ein Drucker mit Schnurrbart sitzt im Kabelsalat."
+  },
+  {
+    "id": 32,
+    "ch": 8,
+    "part": 4,
+    "name": "Perfect Order",
+    "top": "PÜNKTLICH DA",
+    "bottom": "TORTE JETZT ZWEIDIMENSIONAL",
+    "q": "100 Aufträge kommen pünktlich. Drei davon sind beschädigt. Alles andere passt. Wie hoch ist die Perfect-Order-Quote bei geforderter Unversehrtheit?",
+    "options": [
+      "100 %",
+      "3 %",
+      "97 %"
+    ],
+    "key": 2,
+    "joke": "Die Torte ist jetzt eine PDF. Das SLA ist trotzdem verletzt.",
+    "explain": "Zähle nur Aufträge, die alle vereinbarten Kriterien gemeinsam erfüllen. 97 von 100 erfüllen Pünktlichkeit und Unversehrtheit. Einzelquoten darfst du ohne zusätzliche Annahmen nicht einfach multiplizieren.",
+    "real": "Ein perfekter Auftrag muss jedes im SLA verlangte Kriterium erfüllen.",
+    "cap": "Pünktlichkeit allein garantiert eine perfekte Lieferung.",
+    "alt": "Ein stolzer Hund überreicht eine plattgedrückte Torte."
+  },
+  {
+    "id": 33,
+    "ch": 9,
+    "part": 1,
+    "name": "Pfohls 4r",
+    "top": "VANILLEEIS BESTELLT",
+    "bottom": "VANILLESUPPE BEKOMMEN",
+    "q": "Dein Eis kommt pünktlich an die richtige Adresse, ist aber geschmolzen. Welches der vier r ist verletzt?",
+    "options": [
+      "Der richtige Ort",
+      "Der richtige Zustand",
+      "Die richtige Zeit"
+    ],
+    "key": 1,
+    "joke": "Zugestellt ist ein Status. Flüssig auch.",
+    "explain": "Pfohls 4r verlangen das richtige Produkt im richtigen Zustand zur richtigen Zeit am richtigen Ort. Die Kühlung ist Teil der geforderten Zustandsqualität. Erst bei erfüllter Leistung vergleichst du die Kosten.",
+    "real": "Der Zustand gehört zu Pfohls vier r.",
+    "cap": "Die vier r sind schon erfüllt, wenn nur Zeit und Ort stimmen.",
+    "alt": "Ein Pinguin serviert einem Kamel geschmolzenes Eis in der Wüste."
+  },
+  {
+    "id": 34,
+    "ch": 9,
+    "part": 2,
+    "name": "Gesamtkostendenken",
+    "top": "TRANSPORT SPART 45 EURO",
+    "bottom": "LAGER UND ABSCHRIFTEN SO",
+    "q": "Pro Tag sparst du 45 € Fahrtkosten. Lagerung kostet 12 € mehr, Abschriften 40 € mehr. Was macht die Summe?",
+    "options": [
+      "Sie sinkt um 45 €",
+      "Sie sinkt um 7 €",
+      "Sie steigt um 7 €"
+    ],
+    "key": 2,
+    "joke": "Die Abteilung feiert. Der Betrieb zahlt die Party.",
+    "explain": "Bei gleichem Service zählt die Änderung aller betroffenen Kosten. Pro Tag ergeben −45 + 12 + 40 = +7 €. Die Sammelfahrt spart lokal Geld und erhöht die Gesamtkosten.",
+    "real": "Eine lokale Ersparnis kann den Gesamtbetrieb mehr kosten.",
+    "cap": "Eine billigere Fahrt senkt automatisch die Gesamtkosten.",
+    "alt": "Ein Frettchen feiert ein winziges Paket im Laster, nebenan stapeln sich Kartons."
+  },
+  {
+    "id": 35,
+    "ch": 9,
+    "part": 3,
+    "name": "Logistiktreiber",
+    "top": "DER SHOP SAGT WELTWEIT",
+    "bottom": "DISPO ENTDECKT DEN PLANETEN",
+    "q": "Die Bäckerei kauft in drei neuen Ländern ein. Grenzen und lange Vorlaufzeiten werden wichtig. Welcher Treiber passt am besten?",
+    "options": [
+      "Globalisierung",
+      "Konzentration auf einen Bezirk",
+      "Kürzere Rüstzeiten im Ofen"
+    ],
+    "key": 0,
+    "joke": "„Wir liefern überall“ ist ein kurzer Satz mit sehr langem Versandweg.",
+    "explain": "Globalisierung erweitert Beschaffungs- und Absatzräume. Räumliche Distanzen, Grenzabwicklung und zusätzliche Schnittstellen verändern die Anforderungen an den Güter- und Informationsfluss.",
+    "real": "Internationale Beschaffung kann neue Schnittstellen erzeugen.",
+    "cap": "Globalisierung verkürzt jede Wiederbeschaffungszeit.",
+    "alt": "Ein Lama blickt entsetzt auf Lkw und Schiffe rund um den Globus."
+  },
+  {
+    "id": 36,
+    "ch": 9,
+    "part": 4,
+    "name": "Logistikführung",
+    "top": "CHEF SAGT PLAN DEN REGEN UM",
+    "bottom": "ICH FINDE DEN BUTTON NICHT",
+    "q": "Der Starkregen dauert an. Die Dispo verschiebt die Abfahrt. Welche Größe gestaltet sie direkt?",
+    "options": [
+      "Die Niederschlagsmenge",
+      "Die Abfahrtszeit",
+      "Die Topografie"
+    ],
+    "key": 1,
+    "joke": "Der Wetterbericht hat leider keine Bearbeitungsrechte vergeben.",
+    "explain": "Kontextvariablen setzen Rahmenbedingungen. Gestaltungsvariablen kann die Führung innerhalb ihres Entscheidungsspielraums verändern. Hier passt sie den Ablauf an die Wetterlage an.",
+    "real": "Eine disponierbare Abfahrtszeit lässt sich gestalten.",
+    "cap": "Die Niederschlagsmenge ist eine Gestaltungsvariable der Disposition.",
+    "alt": "Eine Eule starrt im strömenden Regen durch die Windschutzscheibe."
+  },
+  {
+    "id": 37,
+    "ch": 10,
+    "part": 1,
+    "name": "Gebrauchswert",
+    "top": "DIE TORTE GEHÖRT MIR",
+    "bottom": "DER SCHLÜSSEL IST IN DER TORTE",
+    "q": "Die passende, bereits übereignete Torte steht hinter einer verschlossenen Tür. Was fehlt dem Geburtstagskind?",
+    "options": [
+      "Die rechtliche Verfügung",
+      "Die Eignung als Torte",
+      "Die tatsächliche Verfügbarkeit"
+    ],
+    "key": 2,
+    "joke": "Besitzurkunde schmeckt nach Papier.",
+    "explain": "Gebrauchswert setzt Eignung sowie rechtliche und tatsächliche Verfügbarkeit voraus. Transport und Bereitstellung können den tatsächlichen Zugang im benötigten Zeitfenster schaffen.",
+    "real": "Eigentum allein garantiert keinen physischen Zugriff.",
+    "cap": "Bei rechtlicher Verfügung ist der tatsächliche Zugriff immer gesichert.",
+    "alt": "Ein Mops mit Partyhut starrt durch eine verschlossene Glastür auf eine Torte."
+  },
+  {
+    "id": 38,
+    "ch": 10,
+    "part": 2,
+    "name": "Leistungsgrad",
+    "top": "ACHT STUNDEN GERANNT",
+    "bottom": "EXCEL WILL EINEN NENNER",
+    "q": "Von 10 verfügbaren Stunden nutzt der Bär 8. In diesen 8 sind 240 Kisten geplant, 216 schafft er. Wie hoch ist der Leistungsgrad?",
+    "options": [
+      "90 %",
+      "80 %",
+      "72 %"
+    ],
+    "key": 0,
+    "joke": "Zeit durch Zeit ist Auslastung. Kisten durch Sollkisten ist hier der Leistungsgrad.",
+    "explain": "Leistungsgrad = Istmenge / Sollmenge der genutzten Zeit = 216 / 240 = 90 %. Die Auslastung beträgt 8 / 10 = 80 %. Je verfügbarer Stunde entstehen 216 / 10 = 21,6 Kisten.",
+    "real": "216 von 240 Sollkisten entsprechen 90 % Leistungsgrad.",
+    "cap": "8 genutzte von 10 verfügbaren Stunden belegen 80 % Leistungsgrad.",
+    "alt": "Ein Bär im Büro rennt mit Stirnband auf dem Laufband."
+  },
+  {
+    "id": 39,
+    "ch": 10,
+    "part": 3,
+    "name": "Economic Value Added",
+    "top": "7.000 EURO ÜBRIG",
+    "bottom": "KAPITALKOSTEN SIND IM CHAT",
+    "q": "Operatives Ergebnis nach Steuern 7.000 €, gebundenes Kapital 100.000 €, Kostensatz 8 % im Jahr. Wie hoch ist der jährliche EVA?",
+    "options": [
+      "+7.000 €",
+      "−1.000 €",
+      "+1.000 €"
+    ],
+    "key": 1,
+    "joke": "Das Sparschwein hat den Staubsauger übersehen.",
+    "explain": "EVA = operatives Ergebnis nach Steuern minus Kapitalkosten. 100.000 × 0,08 = 8.000 € Kapitalkosten. 7.000 − 8.000 = −1.000 €. Das Ergebnis deckt die Kapitalanforderung nicht.",
+    "real": "Trotz positivem operativem Ergebnis kann der EVA negativ sein.",
+    "cap": "Für den EVA addiert man die Kapitalkosten zum Ergebnis.",
+    "alt": "Ein Staubsauger saugt einem Sparschwein mit Sonnenbrille die Münzen ab."
+  },
+  {
+    "id": 40,
+    "ch": 10,
+    "part": 4,
+    "name": "Strategischer Vorteil",
+    "top": "ICH KENN EINE ABKÜRZUNG",
+    "bottom": "DIE KONKURRENZ LÄUFT NOCH",
+    "q": "Die Taubenpost bietet dauerhaft engere Zeitfenster als die Rivalen. Kunden schätzen das. Was ist der relative Vorteil?",
+    "options": [
+      "Der realisierte Jahresgewinn",
+      "Die interne Routenkenntnis",
+      "Eine Erfolgsposition"
+    ],
+    "key": 2,
+    "joke": "Die Abkürzung kennen ist Potenzial. Vorne sein ist Position. Mehr verdienen ist Erfolg.",
+    "explain": "Die Fähigkeit der Disposition ist ein Erfolgspotenzial. Ein wahrnehmbarer Vorteil im Wettbewerb schafft eine Erfolgsposition. Der erzielte Ertrag zeigt den wirtschaftlichen Erfolg.",
+    "real": "Ein geschätzter Vorsprung gegenüber Rivalen ist eine Erfolgsposition.",
+    "cap": "Die bloße Anschaffung einer Software beweist schon einen Marktvorsprung.",
+    "alt": "Eine Taube in Laufschuhen huscht an den anderen Läufern vorbei."
+  },
+  {
+    "id": 41,
+    "ch": 11,
+    "part": 1,
+    "name": "Strategieebenen",
+    "top": "ICH SPIELE 4D SCHACH",
+    "bottom": "MIT ZWEI LIEFERWAGEN",
+    "q": "Die Marktstrategie steht. Die Logistik legt dazu ihr langfristiges Depotnetz fest. Welche Ebene ist angesprochen?",
+    "options": [
+      "Funktionalstrategie",
+      "Unternehmensportfolio",
+      "Heutige Tourendisposition"
+    ],
+    "key": 0,
+    "joke": "Eine Schachfigur schieben ist Tagesgeschäft. Entscheiden, wo die Depots stehen, hält länger.",
+    "explain": "Die Unternehmensstrategie wählt Geschäfte. Die Geschäftsbereichsstrategie bestimmt den Wettbewerb im Markt. Eine Funktionalstrategie wie die Logistikstrategie richtet die eigenen Ressourcen daran aus.",
+    "real": "Eine langfristige Logistikstrategie kann eine Funktionalstrategie sein.",
+    "cap": "Die Reihenfolge der heutigen Stopps ist die Unternehmensstrategie.",
+    "alt": "Eine Chefkatze zieht auf einem Schachbrett einen kleinen Lkw."
+  },
+  {
+    "id": 42,
+    "ch": 11,
+    "part": 2,
+    "name": "Ansoff-Matrix",
+    "top": "DAS GLEICHE KIPFERL",
+    "bottom": "JETZT AUCH AUF DEM MARS",
+    "q": "Du verkaufst das bisherige Kipferl erstmals auf einem neuen geografischen Markt. Wo liegt das bei Ansoff?",
+    "options": [
+      "Produktentwicklung",
+      "Marktentwicklung",
+      "Diversifikation"
+    ],
+    "key": 1,
+    "joke": "Der Planet ist neu. Das Rezept ist von Oma.",
+    "explain": "Marktentwicklung verbindet bestehende Produkte mit neuen Märkten. Produktentwicklung bringt Neues in den bisherigen Markt. Diversifikation verändert beides. Marktdurchdringung bleibt bei bisherigem Produkt und Markt.",
+    "real": "Neuer Markt und bisheriges Produkt bedeuten Marktentwicklung.",
+    "cap": "Ein neuer Markt allein bedeutet bei Ansoff schon Diversifikation.",
+    "alt": "Ein Murmeltier im Raumanzug verkauft Gebäck auf dem Mars."
+  },
+  {
+    "id": 43,
+    "ch": 11,
+    "part": 3,
+    "name": "BCG-Matrix",
+    "top": "MARKT WÄCHST KAUM",
+    "bottom": "KUH ZAHLT TROTZDEM MIETE",
+    "q": "Dein Marktanteil beträgt 30 %, der des stärksten Rivalen 20 %. Das Marktwachstum ist niedrig. Wie heißt das Feld bei Trennwert 1?",
+    "options": [
+      "Star",
+      "Question Mark",
+      "Cash Cow"
+    ],
+    "key": 2,
+    "joke": "Die Kuh kaut langsam. Der relative Anteil ist trotzdem groß.",
+    "explain": "Der relative Marktanteil ist 30 / 20 = 1,5. Hoher relativer Anteil und niedriges Wachstum führen im BCG-Modell zur Cash Cow. Ein Star hat zusätzlich hohes Marktwachstum.",
+    "real": "30 % eigener Anteil geteilt durch 20 % des stärksten Rivalen ergeben 1,5.",
+    "cap": "Eine Cash Cow hat definitionsgemäß hohes Marktwachstum.",
+    "alt": "Eine Kuh mit Sonnenbrille kaut auf Geldscheinen."
+  },
+  {
+    "id": 44,
+    "ch": 11,
+    "part": 4,
+    "name": "Porter",
+    "top": "ANDERE LIEFERN BROT",
+    "bottom": "WIR LIEFERN EIN ERLEBNIS",
+    "q": "Im gesamten Markt zahlen Kunden mehr für ein garantiertes Zeitfenster und besonderen Service. Welche Grundstrategie passt?",
+    "options": [
+      "Differenzierung",
+      "Kostenführerschaft",
+      "Fokus auf eine enge Nische"
+    ],
+    "key": 0,
+    "joke": "Goldfolie zählt erst, wenn jemand dafür zahlen will.",
+    "explain": "Wahrgenommene und relevante Einzigartigkeit kann eine höhere Zahlungsbereitschaft schaffen. Differenzierung im breiten Markt unterscheidet sich vom Fokus auf ein enges Segment.",
+    "real": "Ein verlässlich besserer Service kann ein Differenzierungsmerkmal sein.",
+    "cap": "Porters Fokusstrategie zielt auf den gesamten breiten Markt.",
+    "alt": "Ein elegantes Lama serviert einer Taubengesellschaft Gebäck im Luxushotel."
+  },
+  {
+    "id": 45,
+    "ch": 12,
+    "part": 1,
+    "name": "Logistikdienstleister",
+    "top": "ICH BACKE GAR NICHT",
+    "bottom": "ICH BIN DIE LIEFERUNG",
+    "q": "Die Gans verkauft die Beförderung fremder Waren und fährt sie selbst. Welche Rolle übernimmt sie dabei?",
+    "options": [
+      "Reine Lagerhalterin",
+      "Frachtführerin",
+      "Reine Vermittlerin"
+    ],
+    "key": 1,
+    "joke": "Bei der Bäckerei kommt die Lieferung dazu. Bei der Gans steht sie auf der Speisekarte.",
+    "explain": "Ein Logistikdienstleister verkauft die logistische Leistung selbst. Der Frachtführer befördert, der Spediteur organisiert die Versendung und der Lagerhalter verwahrt. Ein Anbieter kann mehrere Rollen verbinden.",
+    "real": "Ein Frachtführer übernimmt die Beförderung von Gütern.",
+    "cap": "Ein reiner Lagerhalter muss jede eingelagerte Sendung selbst zustellen.",
+    "alt": "Eine Gans posiert selbstbewusst in Kuriermontur."
+  },
+  {
+    "id": 46,
+    "ch": 12,
+    "part": 2,
+    "name": "Lieferbereitschaft",
+    "top": "99 KLEINE AUFTRÄGE GESCHAFFT",
+    "bottom": "DER EINE WAR EIN UMZUG",
+    "q": "99 Aufträge mit je 1 Stück sind sofort vollständig verfügbar. Beim 100. fehlen alle 101 Stück. Wie hoch ist die stückbezogene Bereitschaft?",
+    "options": [
+      "99 %",
+      "50 %",
+      "49,5 %"
+    ],
+    "key": 2,
+    "joke": "Der Nenner hat den Umzugswagen gesehen.",
+    "explain": "Die Stückquote ist 99 / (99 + 101) = 49,5 %. Auftragsbezogen sind 99 / 100 = 99 % vollständig verfügbar. Eine Servicevereinbarung muss die Bezugsgröße festlegen.",
+    "real": "Auftragsquote und Stückquote können stark voneinander abweichen.",
+    "cap": "99 % vollständig verfügbare Aufträge bedeuten immer 99 % verfügbare Stück.",
+    "alt": "Ein Roter Panda schaut zwischen kleinen Sendungen und einem riesigen Karton hervor."
+  },
+  {
+    "id": 47,
+    "ch": 12,
+    "part": 3,
+    "name": "Kaufverhalten",
+    "top": "ICH BRAUCH JETZT WASSER",
+    "bottom": "LIEFERZEIT 3 BIS 5 WERKTAGE",
+    "q": "Ein Läufer braucht am Ziel sofort Wasser und nimmt irgendeine Marke. Welche Kaufart passt am besten?",
+    "options": [
+      "Dringlichkeitskauf",
+      "Intensiver Vergleichskauf",
+      "Gezielter Spezialitätenkauf"
+    ],
+    "key": 0,
+    "joke": "Bei akutem Durst ist die Markenloyalität im Ruhepuls.",
+    "explain": "Der Dringlichkeitskauf gehört zu den Convenience Goods. Geringer Suchaufwand und unmittelbarer Bedarf machen Verfügbarkeit am Verbrauchsort wichtig. Bei Fehlbestand drohen Substitution oder Kaufabbruch.",
+    "real": "Bei Dringlichkeitskäufen ist schnelle Verfügbarkeit besonders wichtig.",
+    "cap": "Ein akuter Dringlichkeitskauf verlangt typischerweise lange Markenvergleiche.",
+    "alt": "Ein durstiger Mops in Sportkleidung findet am Ziel einen leeren Kühler."
+  },
+  {
+    "id": 48,
+    "ch": 12,
+    "part": 4,
+    "name": "Serviceniveau",
+    "top": "FRÜHER ALS VERSPROCHEN",
+    "bottom": "ES IST DREI UHR FRÜH",
+    "q": "Eine zusätzliche Nachttour bringt 10 weitere Verkäufe mit je 2 € Deckungsbeitrag vor Servicekosten. Die Tour kostet 50 €. Wie verändert sich das Ergebnis?",
+    "options": [
+      "+20 €",
+      "−30 €",
+      "+70 €"
+    ],
+    "key": 1,
+    "joke": "Eine frühere Lieferung kann auch ein sehr teurer Wecker sein.",
+    "explain": "Der zusätzliche Deckungsbeitrag beträgt 10 × 2 € = 20 €. Nach 50 € Zusatzkosten sinkt das Ergebnis um 30 €. Jenseits der Sättigung kann mehr Service seinen Preis kaum noch einspielen.",
+    "real": "Zusätzlicher Service kann das Ergebnis trotz höherer Verkaufszahlen senken.",
+    "cap": "Das wirtschaftliche Serviceoptimum liegt bei der technisch kürzesten Lieferzeit.",
+    "alt": "Eine verschlafene weiße Katze in rosa Schlafmütze nimmt nachts ein Kipferl entgegen."
+  },
+  {
+    "id": 49,
+    "ch": 13,
+    "part": 1,
+    "name": "Netzstruktur",
+    "top": "WIR BRAUCHEN MEHR LAGER",
+    "bottom": "IN WELCHE RICHTUNG",
+    "q": "Unter einem Zentrallager arbeiten vier parallele Regionallager. Ein fünftes kommt auf derselben Ebene dazu. Was ändert sich?",
+    "options": [
+      "Die Zahl der Lagerstufen",
+      "Die Flussrichtung der Ware",
+      "Die horizontale Breite"
+    ],
+    "key": 2,
+    "joke": "Mehr Geschwister sind keine neue Generation.",
+    "explain": "Die vertikale Struktur zählt aufeinanderfolgende Stufen. Die horizontale Struktur erfasst Zahl und Lage der Knoten auf einer Stufe. Hier bleiben es zwei Lagerstufen mit nun fünf Regionallagern.",
+    "real": "Zwei parallele Regionallager liegen auf derselben Stufe.",
+    "cap": "Jedes zusätzliche Regionallager bildet zwingend eine weitere Stufe.",
+    "alt": "Ein Erdmännchen vermisst einen Turm aus Modelllagern."
+  },
+  {
+    "id": 50,
+    "ch": 13,
+    "part": 2,
+    "name": "Netzgestaltung",
+    "top": "ALLES UNTER WASSER",
+    "bottom": "DAS PAKET BLEIBT TROCKEN",
+    "q": "Die hochgelegene Rampe funktioniert auch bei Hochwasser unverändert. Welche Eigenschaft siehst du hier?",
+    "options": [
+      "Robustheit gegen diese Störung",
+      "Anpassung an einen neuen Absatzmarkt",
+      "Hohe Umschlagshäufigkeit"
+    ],
+    "key": 0,
+    "joke": "Die Ente hat Spaß. Die Rampe macht einfach weiter.",
+    "explain": "Robustheit bedeutet hier, die Funktion trotz einer bestimmten Störung zu erhalten. Anpassungsfähigkeit betrifft den Umbau bei geänderten Anforderungen. Prüfe beides getrennt von den laufenden Kosten.",
+    "real": "Ein Netz kann gegen eine Störung robust und gegen andere anfällig sein.",
+    "cap": "Wer heute bei Hochwasser liefert, ist gegen jede künftige Störung geschützt.",
+    "alt": "Eine Katze sitzt zwischen Gummienten auf trockenen Paketen im gefluteten Lager."
+  },
+  {
+    "id": 51,
+    "ch": 13,
+    "part": 3,
+    "name": "Risk Pooling",
+    "top": "WENN ALLE GLEICHZEITIG BADEN",
+    "bottom": "IST DER POOL AUCH LEER",
+    "q": "Zwei Bezirke teilen eine Reserve. Wann verschwindet im einfachen Modell der Ausgleichseffekt der Nachfrage?",
+    "options": [
+      "Bei unabhängigen Schwankungen",
+      "Bei perfekt positiv korrelierten Schwankungen",
+      "Wenn ein Bezirk mehr und der andere weniger braucht"
+    ],
+    "key": 1,
+    "joke": "Poolen hilft, wenn die Enten zu verschiedenen Zeiten abtauchen.",
+    "explain": "Pooling gleicht Abweichungen zwischen Gebieten aus. Schwanken alle Bedarfe perfekt positiv korreliert, addieren sich die Ausschläge. Ein gemeinsamer Bestand kann diese Gleichzeitigkeit nicht ausgleichen.",
+    "real": "Gegenläufige Nachfrage kann Pooling besonders wertvoll machen.",
+    "cap": "Perfekt synchrone positive Nachfrageschwankungen liefern den größten Ausgleich.",
+    "alt": "Ein Otter in Sonnenbrille entspannt im Pool auf gelben Gummienten."
+  },
+  {
+    "id": 52,
+    "ch": 13,
+    "part": 4,
+    "name": "Wurzelgesetz",
+    "top": "VIER LAGER WERDEN NEUN",
+    "bottom": "DIE WURZEL ZIEHT MIT",
+    "q": "Vier Lager halten gemeinsam 160 Kisten Sicherheitsbestand. Wie viel brauchen neun unter gleichen Modellbedingungen?",
+    "options": [
+      "360 Kisten",
+      "106,7 Kisten",
+      "240 Kisten"
+    ],
+    "key": 2,
+    "joke": "Neun durch vier ist der Trailer. Die Wurzel ist der Film.",
+    "explain": "Die Gesamtreserve wird mit √(9 / 4) = 1,5 multipliziert. 160 × 1,5 = 240. Bei gleicher Fläche sinkt die modellierte mittlere Entfernung auf 2/3. Vergleiche Serviceziel, Lieferzeiten und unabhängige Schwankungen.",
+    "real": "Von vier auf neun Lager steigt die Gesamtreserve im Wurzelmodell um 50 %.",
+    "cap": "Von vier auf neun Lager muss sich die Gesamtreserve im Wurzelmodell mehr als verdoppeln.",
+    "alt": "Ein Biber entdeckt ein leuchtendes Wurzelzeichen zwischen Modelllagern."
+  },
+  {
+    "id": 53,
+    "ch": 14,
+    "part": 1,
+    "name": "Entkopplungspunkt",
+    "top": "TORTENBODEN IST FERTIG",
+    "bottom": "WARTE NOCH AUF DEN NAMEN",
+    "q": "Die Bäckerei macht neutrale Böden auf Vorrat und verziert erst nach Bestellung. Wo liegt der Kundenauftragsentkopplungspunkt?",
+    "options": [
+      "Beim Bestand neutraler Böden",
+      "Erst beim Servieren",
+      "Immer beim Mehleinkauf"
+    ],
+    "key": 0,
+    "joke": "Das Internet darf den Namen erst verraten, wenn die Torte bestellt ist.",
+    "explain": "Vor dem Entkopplungspunkt steuert die Prognose den Push-Teil. Danach löst der konkrete Auftrag den Pull-Teil aus. Hier wird der neutrale Boden erst nach Auftrag einer Variante zugeordnet.",
+    "real": "Die Verzierung einer Torte nach konkretem Kundenauftrag gehört zum Pull-Teil.",
+    "cap": "Prognosebasiert auf Vorrat gebackene Tortenböden zählen zum Pull-Teil.",
+    "alt": "Eine Bulldogge mit Spritzbeutel wartet neben einer blanken Torte auf den Anruf."
+  },
+  {
+    "id": 54,
+    "ch": 14,
+    "part": 2,
+    "name": "Postponement",
+    "top": "ZEHNTAUSEND PINK BESTELLT",
+    "bottom": "DER TREND IST JETZT BEIGE",
+    "q": "Die rosa Hüte sind fertig, warten aber zentral auf die regionale Zuteilung. Was wurde aufgeschoben?",
+    "options": [
+      "Die Fertigung, also Manufacturing Postponement",
+      "Die Verteilung, also Logistics Postponement",
+      "Fertigung und Verteilung, also Full Postponement"
+    ],
+    "key": 1,
+    "joke": "Die Farbe steht fest. Nur die Postleitzahl ist noch Single.",
+    "explain": "Bei Logistics Postponement liegen fertige Varianten zentral. Die Verteilung wartet auf Bedarf. Das Mengen- und Variantenrisiko der Vorproduktion bleibt. Bei Full Postponement bleiben Variante und Ziel offen.",
+    "real": "Bei Logistics Postponement kann die Variante schon feststehen.",
+    "cap": "Bei Logistics Postponement wird die Fertigstellung der Variante aufgeschoben.",
+    "alt": "Ein Hamster verschwindet unter einem Berg identischer rosa Hüte."
+  },
+  {
+    "id": 55,
+    "ch": 14,
+    "part": 3,
+    "name": "Konsolidierung",
+    "top": "ALLE WEGE FÜHREN ZU MIR",
+    "bottom": "ICH BIN DER HUB",
+    "q": "Drei Quellen beliefern vier Ziele. Wie viele gerichtete Verbindungen braucht ein gemeinsamer Hub, wenn jede Quelle und jedes Ziel genau einmal angebunden ist?",
+    "options": [
+      "12",
+      "24",
+      "7"
+    ],
+    "key": 2,
+    "joke": "Flamingo in der Mitte spart Linien. Er muss halt auch sortieren.",
+    "explain": "Direkt ergeben sich 3 × 4 = 12 mögliche Relationen. Mit einem Hub genügen 3 Zuläufe + 4 Abläufe = 7 Verbindungen. Das spart Netzverbindungen, kann aber Wege, Wartezeit und Umschlag erhöhen.",
+    "real": "Drei Quellen und vier Ziele brauchen über einen Hub sieben gerichtete Teilverbindungen.",
+    "cap": "Weniger Netzverbindungen über einen Hub garantieren kürzere Fahrstrecken.",
+    "alt": "Flamingos regeln den Lkw-Verkehr in einem großen Kreisverkehr."
+  },
+  {
+    "id": 56,
+    "ch": 14,
+    "part": 4,
+    "name": "Störungsrisiko",
+    "top": "FÜNF PROZENT REGEN",
+    "bottom": "ACHTTAUSEND EURO NASS",
+    "q": "Eine Störung tritt mit 5 % Wahrscheinlichkeit einmal im Jahr ein, sonst gar nicht. Schaden im Ereignisfall 8.000 €. Wie hoch ist der erwartete Jahresschaden?",
+    "options": [
+      "400 €",
+      "40 €",
+      "8.000 €"
+    ],
+    "key": 0,
+    "joke": "Der Schirm muss im Ernstfall mehr als den Durchschnitt aushalten.",
+    "explain": "Bei einem einzelnen möglichen Schaden beträgt der Erwartungswert 0,05 × 8.000 € = 400 € je Jahr. Der mögliche Einzelschaden bleibt 8.000 €. Für eine Maßnahme zählen auch Restschaden und Tragfähigkeit.",
+    "real": "Ein erwarteter Jahresschaden von 400 € schließt einen Einzelschaden von 8.000 € nicht aus.",
+    "cap": "Ein Erwartungswert von 400 € begrenzt den Schaden im Ernstfall auf 400 €.",
+    "alt": "Ein Elefant beschirmt im Platzregen ein winziges Paket."
+  },
+  {
+    "id": 57,
+    "ch": 15,
+    "part": 1,
+    "name": "Dual Sourcing",
+    "top": "ZWEI LIEFERANTEN",
+    "bottom": "DIESELBE GESPERRTE BRÜCKE",
+    "q": "Zwei unabhängige Firmen nutzen den einzigen Zugang zum Werk. Welches Risiko bleibt trotz Dual Sourcing besonders kritisch?",
+    "options": [
+      "Es gibt nur einen Vertragspartner",
+      "Der gemeinsame Transportengpass",
+      "Die Zahl der Angebote ist null"
+    ],
+    "key": 1,
+    "joke": "Zwei Waschbären im selben Stau ergeben keinen Plan B.",
+    "explain": "Dual Sourcing verteilt den Bezug auf zwei Lieferanten. Gemeinsame Vorlieferanten oder Verkehrswege schaffen abhängige Ausfälle. Prüfe alternative Routen und tatsächliche Ersatzkapazitäten.",
+    "real": "Zwei Lieferanten können vom Ausfall derselben Brücke betroffen sein.",
+    "cap": "Dual Sourcing beseitigt automatisch jedes Versorgungsrisiko.",
+    "alt": "Zwei Waschbären mit Bauhelmen stehen gemeinsam auf einer Brücke im Stau."
+  },
+  {
+    "id": 58,
+    "ch": 15,
+    "part": 2,
+    "name": "Nettobedarf",
+    "top": "BRAUCHE 120 KILO",
+    "bottom": "DER LIEFERANT KENNT NUR SÄCKE",
+    "q": "200 kg Bruttobedarf, 50 kg frei verfügbar, 30 kg rechtzeitig bestätigt. Wie viele ganze 25-kg-Säcke musst du mindestens neu bestellen?",
+    "options": [
+      "4 Säcke",
+      "8 Säcke",
+      "5 Säcke"
+    ],
+    "key": 2,
+    "joke": "4,8 Säcke klingen präzise. Der fünfte kommt trotzdem ganz.",
+    "explain": "Nettobedarf = 200 − 50 − 30 = 120 kg. 120 / 25 = 4,8. Aufgerundet auf fünf Gebinde bestellst du 125 kg. Bedarf und Bestellmenge unterscheiden sich um 5 kg.",
+    "real": "Bei 120 kg Nettobedarf reichen fünf Säcke zu je 25 kg.",
+    "cap": "Bei 120 kg Nettobedarf und ganzen 25-kg-Säcken genügen vier Säcke.",
+    "alt": "Eine Schutzbrillenkatze taucht aus einer Mehlwolke zwischen Mehlsäcken auf."
+  },
+  {
+    "id": 59,
+    "ch": 15,
+    "part": 3,
+    "name": "Make or Buy",
+    "top": "FRÜHER SELBST GEBACKEN",
+    "bottom": "JETZT HAB ICH EINEN DACKEL",
+    "q": "Der Betrieb vergibt seine bisher interne Backstufe vollständig an einen Partner. Was passiert bei sonst gleichem Ablauf?",
+    "options": [
+      "Outsourcing senkt die eigene Fertigungstiefe",
+      "Die eigene Fertigungstiefe steigt",
+      "Der Betrieb fertigt nun mehr Stufen selbst"
+    ],
+    "key": 0,
+    "joke": "Der Thron ist bequem. Das Rezept versteht jetzt jemand anders.",
+    "explain": "Outsourcing überträgt bisher intern erstellte Leistungen an Dritte. Hier sinkt die eigene Fertigungstiefe. Freie Kapazität und Spezialisierung sind gegen Know-how-Verlust, Kontrollaufwand und Abhängigkeit abzuwägen.",
+    "real": "Ein erstmaliger Fremdbezug war nicht zwingend vorher intern.",
+    "cap": "Jeder Fremdbezug ist zwingend die Auslagerung einer früher internen Stufe.",
+    "alt": "Ein gekrönter Hund bekommt vom Dackelkoch auf einem Tablett Kipferl serviert."
+  },
+  {
+    "id": 60,
+    "ch": 15,
+    "part": 4,
+    "name": "Kritische Menge",
+    "top": "MAKE ODER BUY",
+    "bottom": "BEI WIE VIEL IST ES EGAL",
+    "q": "Jahreskosten in Euro. Make = 4.200 + 0,60 × x. Buy = 600 + 1,00 × x. Bei welcher Stückzahl herrscht Kostengleichheit?",
+    "options": [
+      "6.000",
+      "9.000",
+      "10.500"
+    ],
+    "key": 1,
+    "joke": "Erst Fixkosten auf die eine Seite. Dann bleibt das Drama überschaubar.",
+    "explain": "4.200 − 600 = (1,00 − 0,60) × x. Damit x = 3.600 / 0,40 = 9.000 Stück. Beide kosten 9.600 €. Darüber ist Make im linearen Modell günstiger, sofern die Kapazität reicht.",
+    "real": "Bei höheren Fixkosten und niedrigeren Stückkosten kann sich Make ab hoher Menge lohnen.",
+    "cap": "Die Alternative mit niedrigeren Fixkosten ist bei jeder Menge günstiger.",
+    "alt": "Ein Bär vergleicht eine kleine Fabrik mit Goldmünzen auf der Waage."
+  },
+  {
+    "id": 61,
+    "ch": 16,
+    "part": 1,
+    "name": "Bestand und Strom",
+    "top": "DU FRAGST WAS DRIN IST",
+    "bottom": "ICH SAG WAS PRO MINUTE REINKOMMT",
+    "q": "Was ist eine Bestandsgröße im Haushalt der Bäckerei?",
+    "options": [
+      "300 Liter Wasser pro Tag",
+      "50 € Einnahmen pro Stunde",
+      "900 € Kassenstand um 18 Uhr"
+    ],
+    "key": 2,
+    "joke": "Foto ist Bestand. Video über einen Zeitraum zeigt die Bewegung.",
+    "explain": "Ein Bestand wird zu einem Zeitpunkt gemessen. Zu- und Abflüsse beziehen sich auf eine Periode. Endbestand = Anfangsbestand + Zuflüsse − Abflüsse. Das gilt bei passender Abgrenzung für Wasser wie für Geld.",
+    "real": "Ein Kassenstand zum Stichtag ist eine Bestandsgröße.",
+    "cap": "Der Wasserverbrauch pro Tag ist ein Bestand zu einem Zeitpunkt.",
+    "alt": "Ein Murmeltier verfolgt, wie sich die Badewanne mit Münzen füllt."
+  },
+  {
+    "id": 62,
+    "ch": 16,
+    "part": 2,
+    "name": "Tilgung und Zins",
+    "top": "1.000 EURO ÜBERWIESEN",
+    "bottom": "SCHULD NUR UM 900 KLEINER",
+    "q": "Eine Rate von 1.000 € enthält 100 € Zinsen. Es gibt keine Gebühren. Um wie viel sinkt die Restschuld?",
+    "options": [
+      "900 €",
+      "1.000 €",
+      "100 €"
+    ],
+    "key": 0,
+    "joke": "Die Bankgans hat die Zinsen ausgesondert.",
+    "explain": "Nur der Tilgungsanteil mindert die Kreditschuld. 1.000 − 100 = 900 € Tilgung. Die 100 € Zinsen sind das Entgelt für die zeitweise Überlassung des Kapitals.",
+    "real": "Die Tilgung reduziert die Restschuld.",
+    "cap": "Der gesamte Zinsanteil einer Rate reduziert die Restschuld.",
+    "alt": "Ein Pelikan überreicht der zufriedenen Bankgans eine große Münze."
+  },
+  {
+    "id": 63,
+    "ch": 16,
+    "part": 3,
+    "name": "Zinseszins",
+    "top": "DIE ZINSEN HABEN",
+    "bottom": "JETZT SELBST ZINSEN",
+    "q": "1.000 € bleiben zwei Jahre bei 5 % pro Jahr angelegt. Alle Zinsen werden am Jahresende wieder angelegt. Wie viel liegt am Ende auf dem Konto?",
+    "options": [
+      "1.100,00 €",
+      "1.102,50 €",
+      "1.050,00 €"
+    ],
+    "key": 1,
+    "joke": "Der Schneeball nimmt ab Runde zwei seinen eigenen Nachwuchs mit.",
+    "explain": "Bei jährlicher Wiederanlage gilt Kₙ = K₀ × (1 + i)ⁿ. 1.000 × 1,05² = 1.102,50 €. Im zweiten Jahr werden auch die ersten 50 € mitverzinst. Das bringt 2,50 € zusätzlich.",
+    "real": "5 % auf 1.050 € ergeben im zweiten Jahr 52,50 €.",
+    "cap": "Bei 5 % pro Jahr und Wiederanlage bringen 1.000 € in zwei Jahren genau 100 € Zinsen.",
+    "alt": "Ein Kaninchen schiebt einen riesigen Schneeball aus Goldmünzen."
+  },
+  {
+    "id": 64,
+    "ch": 16,
+    "part": 4,
+    "name": "Rebound-Effekt",
+    "top": "DIE LAMPE SPART STROM",
+    "bottom": "ALSO KAUF ICH VIERZIG MEHR",
+    "q": "Jede Lampe verbraucht 20 % weniger Energie. Wegen der Ersparnis laufen 40 % mehr Lampen gleich lange. Wie ändert sich der Gesamtverbrauch?",
+    "options": [
+      "−20 %",
+      "+20 %",
+      "+12 %"
+    ],
+    "key": 2,
+    "joke": "Effizienz pro Lampe. Stadionbeleuchtung im Wohnzimmer.",
+    "explain": "Gesamtverbrauch = Energie je Lampe × Anzahl. 0,80 × 1,40 = 1,12. Der Verbrauch steigt also um 12 %. Weil die Effizienzsteigerung die Mehrnutzung auslöst und diese die Ersparnis überkompensiert, liegt ein Backfire vor.",
+    "real": "20 % weniger je Einheit und 40 % mehr Einheiten ergeben 12 % mehr insgesamt.",
+    "cap": "Höhere Effizienz je Einheit senkt zwingend den Gesamtverbrauch.",
+    "alt": "Ein Shiba Inu mit Sonnenbrille sitzt zwischen Dutzenden leuchtenden Schreibtischlampen."
+  }
+]

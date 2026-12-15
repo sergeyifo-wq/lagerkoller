@@ -1,0 +1,21 @@
+# Local output and verification captures
+app/node_modules/
+app/dist/
+app/offline/
+app/.vite/
+app/.vercel/
+build/
+*.log
+__pycache__/
+*.pyc
+check/*
+!check/webbilder/
+check/webbilder/*
+!check/webbilder/*.jpg
+!check/webqa.py
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
